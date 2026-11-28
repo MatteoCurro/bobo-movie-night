@@ -1,5 +1,9 @@
 name: "Bobo · Newsletter settimanale"
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/weekly-newsletter.yml"
   schedule:
     # Friday 18:00 Europe/Rome = 16:00 UTC (summer), 17:00 UTC (winter).
     # Run both UTC hours; the Europe/Rome guard below permits one delivery.
@@ -18,15 +22,23 @@ jobs:
     name: Send opted-in newsletter through Gandi + Resend
     runs-on: ubuntu-latest
     steps:
-      - name: Respect Friday 18:00 Europe/Rome (manual dispatch remains available)
+      - name: Allow Friday evening, late GitHub schedules and an explicitly tagged catch-up
         id: schedule_gate
         shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(TZ=Europe/Rome date +%u-%H)" = "5-18" ]; then
+          set -euo pipefail
+          local_day="$(TZ=Europe/Rome date +%u)"
+          local_hour="$(TZ=Europe/Rome date +%H)"
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] || \
+             { [ "$EVENT_NAME" = "push" ] && [[ "$COMMIT_MESSAGE" == *"[send-newsletter-catchup]"* ]]; } || \
+             { [ "$EVENT_NAME" = "schedule" ] && { { [ "$local_day" = "5" ] && [ "$local_hour" -ge 18 ]; } || [ "$local_day" = "6" ]; }; }; then
             echo "enabled=true" >> "$GITHUB_OUTPUT"
           else
             echo "enabled=false" >> "$GITHUB_OUTPUT"
-            echo "Not 18:00 on Friday in Europe/Rome; skip."
+            echo "Outside the safe Friday/Saturday sending window; skip."
           fi
       - name: Send only if newsletter secret was configured
         if: steps.schedule_gate.outputs.enabled == 'true'
@@ -36,8 +48,8 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "${BOBO_NEWSLETTER_SECRET}" ]; then
-            echo "::notice::BOBO_NEWSLETTER_SECRET not configured. Weekly email remains disabled."
-            exit 0
+            echo "::error::BOBO_NEWSLETTER_SECRET not configured. Configure the identical 40+ character secret in GitHub Actions and the backend."
+            exit 1
           fi
           # Small HTTP batches keep each PHP execution below shared-host timeouts.
           # At most 40 batches x 2 emails = 80 Resend sends/day (Free cap: 100).
