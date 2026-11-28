@@ -1,13 +1,9 @@
 name: "Bobo · Newsletter settimanale"
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/weekly-newsletter.yml"
   schedule:
-    # Friday 18:00 Europe/Rome = 16:00 UTC (summer), 17:00 UTC (winter).
-    # Run both UTC hours; the Europe/Rome guard below permits one delivery.
-    - cron: "0 16,17 * * 5"
+    # Friday about 18:07 Europe/Rome = 16:07 UTC (summer), 17:07 UTC (winter).
+    # Use minute 7 to avoid top-of-hour congestion. Late Friday/Saturday runs may send; user-level weekly idempotency prevents duplicates.
+    - cron: "7 16,17 * * 5"
   workflow_dispatch:
 
 permissions:
@@ -22,18 +18,16 @@ jobs:
     name: Send opted-in newsletter through Gandi + Resend
     runs-on: ubuntu-latest
     steps:
-      - name: Allow Friday evening, late GitHub schedules and an explicitly tagged catch-up
+      - name: Allow Friday evening, delayed schedule or manual dispatch
         id: schedule_gate
         shell: bash
         env:
           EVENT_NAME: ${{ github.event_name }}
-          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           set -euo pipefail
           local_day="$(TZ=Europe/Rome date +%u)"
           local_hour="$(TZ=Europe/Rome date +%H)"
           if [ "$EVENT_NAME" = "workflow_dispatch" ] || \
-             { [ "$EVENT_NAME" = "push" ] && [[ "$COMMIT_MESSAGE" == *"[send-newsletter-catchup]"* ]]; } || \
              { [ "$EVENT_NAME" = "schedule" ] && { { [ "$local_day" = "5" ] && [ "$local_hour" -ge 18 ]; } || [ "$local_day" = "6" ]; }; }; then
             echo "enabled=true" >> "$GITHUB_OUTPUT"
           else
