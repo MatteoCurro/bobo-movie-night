@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:35:05+00:00",
+  "generated_at": "2026-11-28T21:07:37+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -11212,22 +11212,6 @@
       "items": [
         {
           "genres": [
-            "Action & Adventure",
-            "Commedia",
-            "Animazione"
-          ],
-          "overview": "Un ragazzo con un cappello di paglia e dal corpo interamente fatto di gomma parte per l'avventura con un unico sogno: diventare il Re dei pirati. Ma per farlo, come prima cosa dovrà raggruppare una valida ciurma...",
-          "poster": "https://image.tmdb.org/t/p/w342/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
-          "runtime": 0,
-          "title": "One Piece",
-          "tmdb_id": 37854,
-          "type": "tv",
-          "vote": 8.8,
-          "vote_count": 5672,
-          "year": 1999
-        },
-        {
-          "genres": [
             "Animazione",
             "Famiglia",
             "Fantasy",
@@ -11258,6 +11242,22 @@
           "vote": 8.5,
           "vote_count": 13239,
           "year": 2016
+        },
+        {
+          "genres": [
+            "Action & Adventure",
+            "Commedia",
+            "Animazione"
+          ],
+          "overview": "Un ragazzo con un cappello di paglia e dal corpo interamente fatto di gomma parte per l'avventura con un unico sogno: diventare il Re dei pirati. Ma per farlo, come prima cosa dovrà raggruppare una valida ciurma...",
+          "poster": "https://image.tmdb.org/t/p/w342/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
+          "runtime": 0,
+          "title": "One Piece",
+          "tmdb_id": 37854,
+          "type": "tv",
+          "vote": 8.8,
+          "vote_count": 5672,
+          "year": 1999
         },
         {
           "genres": [
@@ -11866,21 +11866,6 @@
         {
           "genres": [
             "Crime",
-            "Dramma"
-          ],
-          "overview": "Due famiglie criminali si affrontano in una guerra che minaccia di far crollare imperi e distruggere vite. Nel mezzo dello scontro c'è Harry Da Souza, un astuto uomo di strada che conosce fin troppo bene quanto la lealtà possa essere instabile quando le forze opposte si scontrano",
-          "poster": "https://image.tmdb.org/t/p/w342/krnGTw7BggkLu1MOxnQy1CEyVdm.jpg",
-          "runtime": 0,
-          "title": "MobLand",
-          "tmdb_id": 247718,
-          "type": "tv",
-          "vote": 8.7,
-          "vote_count": 1326,
-          "year": 2025
-        },
-        {
-          "genres": [
-            "Crime",
             "Dramma",
             "Commedia"
           ],
@@ -11893,6 +11878,21 @@
           "vote": 8.3,
           "vote_count": 2982,
           "year": 2022
+        },
+        {
+          "genres": [
+            "Crime",
+            "Dramma"
+          ],
+          "overview": "Due famiglie criminali si affrontano in una guerra che minaccia di far crollare imperi e distruggere vite. Nel mezzo dello scontro c'è Harry Da Souza, un astuto uomo di strada che conosce fin troppo bene quanto la lealtà possa essere instabile quando le forze opposte si scontrano",
+          "poster": "https://image.tmdb.org/t/p/w342/krnGTw7BggkLu1MOxnQy1CEyVdm.jpg",
+          "runtime": 0,
+          "title": "MobLand",
+          "tmdb_id": 247718,
+          "type": "tv",
+          "vote": 8.7,
+          "vote_count": 1326,
+          "year": 2025
         },
         {
           "genres": [

@@ -113,6 +113,13 @@
       "vote_average": 8.129,
       "vote_count": 21253
     },
+    "movie:1072751": {
+      "observed_at": "2026-11-28",
+      "popularity": 0.2782,
+      "source": "TMDB",
+      "vote_average": 8.0,
+      "vote_count": 2
+    },
     "movie:1091": {
       "observed_at": "2026-11-28",
       "popularity": 17.2081,
@@ -259,6 +266,13 @@
       "source": "TMDB",
       "vote_average": 8.383,
       "vote_count": 1247
+    },
+    "movie:1251717": {
+      "observed_at": "2026-11-28",
+      "popularity": 3.2467,
+      "source": "TMDB",
+      "vote_average": 6.012,
+      "vote_count": 329
     },
     "movie:128": {
       "observed_at": "2026-11-28",
@@ -2863,6 +2877,13 @@
       "source": "TMDB",
       "vote_average": 7.875,
       "vote_count": 7049
+    },
+    "tv:72844": {
+      "observed_at": "2026-11-28",
+      "popularity": 25.2034,
+      "source": "TMDB",
+      "vote_average": 8.101,
+      "vote_count": 2936
     },
     "tv:75006": {
       "observed_at": "2026-11-28",
