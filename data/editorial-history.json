@@ -15,24 +15,24 @@
         "movie:378064",
         "movie:508965",
         "movie:10494",
+        "movie:13398",
         "movie:466420",
         "movie:866398",
         "movie:1022256",
+        "movie:838240",
         "movie:664280",
         "movie:396194",
         "movie:359364",
         "movie:576712",
-        "movie:1291559",
-        "movie:721656",
         "tv:60625",
         "tv:66732",
         "tv:87108",
         "tv:1399",
         "tv:60059",
+        "tv:94605",
         "tv:60574",
         "tv:63174",
         "tv:71712",
-        "tv:94605",
         "tv:76479",
         "tv:69050",
         "tv:75006",
@@ -64,16 +64,16 @@
         "movie:496243",
         "movie:120",
         "movie:550",
-        "movie:27205",
-        "movie:769",
         "movie:121",
-        "movie:807",
+        "movie:769",
+        "movie:27205",
         "movie:637",
+        "movie:807",
         "movie:1891",
         "movie:244786",
+        "movie:105",
         "movie:274",
         "movie:510",
-        "movie:105",
         "tv:124364",
         "tv:247718",
         "tv:153312",
@@ -321,6 +321,17 @@
       ],
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-28",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:13398": {
+      "categories": [
+        "hidden"
+      ],
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -864,6 +875,17 @@
         "classics"
       ],
       "first_seen": "2026-11-25",
+      "last_seen": "2026-11-29",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:838240": {
+      "categories": [
+        "hidden"
+      ],
+      "first_seen": "2026-11-29",
       "last_seen": "2026-11-29",
       "sources": [
         "bobo-editorial",
