@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:01:20+00:00",
+  "generated_at": "2026-12-05T03:39:50+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -3341,6 +3341,21 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma"
+        ],
+        "overview": "Due famiglie criminali si affrontano in una guerra che minaccia di far crollare imperi e distruggere vite. Nel mezzo dello scontro c'è Harry Da Souza, un astuto uomo di strada che conosce fin troppo bene quanto la lealtà possa essere instabile quando le forze opposte si scontrano",
+        "poster": "https://image.tmdb.org/t/p/w342/krnGTw7BggkLu1MOxnQy1CEyVdm.jpg",
+        "runtime": 0,
+        "title": "MobLand",
+        "tmdb_id": 247718,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1349,
+        "year": 2025
+      },
+      {
+        "genres": [
           "Commedia",
           "Dramma",
           "Crime"
@@ -3413,23 +3428,6 @@
         "type": "tv",
         "vote": 8.2,
         "vote_count": 19846,
-        "year": 2017
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Sci-Fi & Fantasy",
-          "Mistero"
-        ],
-        "overview": "La scomparsa di un bambino dà il via a una frenetica ricerca di risposte e quattro famiglie finiscono per svelare un incredibile mistero che dura da tre generazioni.",
-        "poster": "https://image.tmdb.org/t/p/w342/dXmLXRtjCUfkocm9aWVyqGjFAF4.jpg",
-        "runtime": 0,
-        "title": "Dark",
-        "tmdb_id": 70523,
-        "type": "tv",
-        "vote": 8.4,
-        "vote_count": 8042,
         "year": 2017
       }
     ],
@@ -3896,6 +3894,21 @@
       {
         "genres": [
           "Crime",
+          "Dramma"
+        ],
+        "overview": "Due famiglie criminali si affrontano in una guerra che minaccia di far crollare imperi e distruggere vite. Nel mezzo dello scontro c'è Harry Da Souza, un astuto uomo di strada che conosce fin troppo bene quanto la lealtà possa essere instabile quando le forze opposte si scontrano",
+        "poster": "https://image.tmdb.org/t/p/w342/krnGTw7BggkLu1MOxnQy1CEyVdm.jpg",
+        "runtime": 0,
+        "title": "MobLand",
+        "tmdb_id": 247718,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1349,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Crime",
           "Dramma",
           "Mistero"
         ],
@@ -3956,22 +3969,6 @@
         "vote": 8.3,
         "vote_count": 4239,
         "year": 2005
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Le indagini dell'Unità Vittime Speciali, una nuova squadra speciale della Polizia di New York che si occupa di crimini a sfondo sessuale. In ogni episodio si segue da una parte l'attività investigativa attuata dalla squadra e dall'altra l'aspetto giudiziario con l'iniziativa proc",
-        "poster": "https://image.tmdb.org/t/p/w342/ygRqQATWXSQLUN7CatZV4be0C2N.jpg",
-        "runtime": 0,
-        "title": "Law & Order - Unità vittime speciali",
-        "tmdb_id": 2734,
-        "type": "tv",
-        "vote": 8.0,
-        "vote_count": 4433,
-        "year": 1999
       }
     ],
     "movie:603": [
@@ -7042,6 +7039,21 @@
       },
       {
         "genres": [
+          "Animazione",
+          "Commedia"
+        ],
+        "overview": "Hanamichi Sakuragi è un giovane teppista attaccabrighe che si iscrive al primo anno della scuola superiore Shohoku, nella prefettura di Kanagawa. È particolarmente sfortunato con le ragazze e ciò lo rende il triste bersaglio delle ripetute prese in giro da parte dei suoi amici Mi",
+        "poster": "https://image.tmdb.org/t/p/w342/jabve6ukmlej2TQu2Q7DOm01DUk.jpg",
+        "runtime": 0,
+        "title": "Slam Dunk",
+        "tmdb_id": 42573,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 997,
+        "year": 1993
+      },
+      {
+        "genres": [
           "Famiglia",
           "Commedia",
           "Animazione",
@@ -7122,22 +7134,6 @@
         "vote": 8.8,
         "vote_count": 5679,
         "year": 1999
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Quando il rispetto viene meno nelle scuole, ispettori fuori dagli schemi arrivano per ristabilire l'ordine con lezioni incisive e concrete che non si trovano nei libri di testo.",
-        "poster": "https://image.tmdb.org/t/p/w342/44iAuz8HkEDCOxjBmF4oogaXjnI.jpg",
-        "runtime": 0,
-        "title": "Lezioni vere",
-        "tmdb_id": 276161,
-        "type": "tv",
-        "vote": 9.3,
-        "vote_count": 1037,
-        "year": 2026
       }
     ],
     "tv:19885": [
@@ -7402,6 +7398,136 @@
         "vote": 8.4,
         "vote_count": 6213,
         "year": 2002
+      }
+    ],
+    "tv:247718": [
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Quando un tredicenne è accusato dell'omicidio di una compagna di classe, la sua famiglia, la terapeuta e il detective incaricato del caso si chiedono: cosa è successo veramente?",
+        "poster": "https://image.tmdb.org/t/p/w342/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
+        "runtime": 0,
+        "title": "Adolescence",
+        "tmdb_id": 249042,
+        "type": "tv",
+        "vote": 7.8,
+        "vote_count": 1919,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Action & Adventure",
+          "Crime"
+        ],
+        "overview": "Matt Murdock, un avvocato cieco con abilità potenziate, lotta per la giustizia con il suo movimentato studio legale. Intanto, il boss criminale Wilson Fisk porta avanti i suoi impegni politici a New York. Quando le loro identità passate emergono, entrambi si ritrovano in un’inevi",
+        "poster": "https://image.tmdb.org/t/p/w342/ixvUubkN1Nlizw3N4zYcQnkZ3Pm.jpg",
+        "runtime": 0,
+        "title": "Daredevil: Rinascita",
+        "tmdb_id": 202555,
+        "type": "tv",
+        "vote": 8.1,
+        "vote_count": 1198,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Azione",
+          "Crime",
+          "Dramma",
+          "Thriller"
+        ],
+        "overview": "La polizia di Macao richiama in servizio un agente esperto nel tracciamento, attualmente in pensione, per aiutarli a catturare una pericolosa banda di ladri professionisti.",
+        "poster": "https://image.tmdb.org/t/p/w342/aTq2VZLuQzwfCPiBlWeJG8z6XKD.jpg",
+        "runtime": 142,
+        "title": "The Shadow's Edge - Colpo su colpo",
+        "tmdb_id": 1419406,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 1644,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Crime",
+          "Storia",
+          "Dramma"
+        ],
+        "overview": "All’inizio del XX secolo, la scoperta del petrolio trasformò l’esistenza degli Osage che diventarono da un giorno all’altro immensamente ricchi. L’improvviso benessere di questi nativi americani attirò l’interesse dei bianchi che iniziarono a manipolare, estorcere e sottrarre con",
+        "poster": "https://image.tmdb.org/t/p/w342/l7CXClIApqEWrUaaSNFBMvFtKQ2.jpg",
+        "runtime": 206,
+        "title": "Killers of the Flower Moon",
+        "tmdb_id": 466420,
+        "type": "movie",
+        "vote": 7.4,
+        "vote_count": 4527,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 2991,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Commedia",
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Quando l'aristocratico Eddie eredita le proprietà di famiglia, trova anche un enorme impero della marijuana... i cui proprietari non hanno nessuna intenzione di andarsene.",
+        "poster": "https://image.tmdb.org/t/p/w342/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
+        "runtime": 0,
+        "title": "The Gentlemen",
+        "tmdb_id": 236235,
+        "type": "tv",
+        "vote": 7.9,
+        "vote_count": 1098,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Ambientata una settimana dopo gli eventi del film, la miniserie esplora l'ascesa al potere dello sfigurato Oz Cobb/Pinguino, ex luogotenente del defunto boss del crimine Carmine Falcone, nel mondo criminale dell'oscura e pericolosa città che il vigilante Bruce Wayne/Batman si sfo",
+        "poster": "https://image.tmdb.org/t/p/w342/hNIyAf0jw4ZzcPC5kvtNsTt8uK4.jpg",
+        "runtime": 0,
+        "title": "The Penguin",
+        "tmdb_id": 194764,
+        "type": "tv",
+        "vote": 8.4,
+        "vote_count": 1623,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Thriller",
+          "Dramma",
+          "Azione",
+          "Crime"
+        ],
+        "overview": "Dopo il rapimento del figlio, un candidato a sindaco di Los Angeles e la moglie tentano di racimolare il riscatto affrontando scelte che rischiano di distruggere la loro vita.",
+        "poster": "https://image.tmdb.org/t/p/w342/2bSbPh4m29yW4vj3zLWFGou9E9K.jpg",
+        "runtime": 109,
+        "title": "Animals",
+        "tmdb_id": 1236045,
+        "type": "movie",
+        "vote": 6.8,
+        "vote_count": 785,
+        "year": 2026
       }
     ],
     "tv:276161": [
@@ -8825,6 +8951,21 @@
       {
         "genres": [
           "Crime",
+          "Dramma"
+        ],
+        "overview": "Due famiglie criminali si affrontano in una guerra che minaccia di far crollare imperi e distruggere vite. Nel mezzo dello scontro c'è Harry Da Souza, un astuto uomo di strada che conosce fin troppo bene quanto la lealtà possa essere instabile quando le forze opposte si scontrano",
+        "poster": "https://image.tmdb.org/t/p/w342/krnGTw7BggkLu1MOxnQy1CEyVdm.jpg",
+        "runtime": 0,
+        "title": "MobLand",
+        "tmdb_id": 247718,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1349,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Crime",
           "Dramma",
           "Mistero"
         ],
@@ -8868,21 +9009,6 @@
         "vote": 8.4,
         "vote_count": 8695,
         "year": 2002
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Dee Dee Blanchard si trasferisce in Missouri dopo che Katrina ha distrutto la precedente abitazione in Louisiana. Dee Dee vive con la figlia molto malata, Gipsy Rose, e la nuova casa è donata loro da un'associazione di beneficenza, inoltre la malattia della figlia porta alla fami",
-        "poster": "https://image.tmdb.org/t/p/w342/vb1sQLC2MqfCPOFqHd8SyVsyDVB.jpg",
-        "runtime": 0,
-        "title": "The Act",
-        "tmdb_id": 82883,
-        "type": "tv",
-        "vote": 7.6,
-        "vote_count": 5225,
-        "year": 2019
       }
     ],
     "tv:82856": [
@@ -11135,6 +11261,21 @@
           "vote": 8.3,
           "vote_count": 2991,
           "year": 2022
+        },
+        {
+          "genres": [
+            "Crime",
+            "Dramma"
+          ],
+          "overview": "Due famiglie criminali si affrontano in una guerra che minaccia di far crollare imperi e distruggere vite. Nel mezzo dello scontro c'è Harry Da Souza, un astuto uomo di strada che conosce fin troppo bene quanto la lealtà possa essere instabile quando le forze opposte si scontrano",
+          "poster": "https://image.tmdb.org/t/p/w342/krnGTw7BggkLu1MOxnQy1CEyVdm.jpg",
+          "runtime": 0,
+          "title": "MobLand",
+          "tmdb_id": 247718,
+          "type": "tv",
+          "vote": 8.7,
+          "vote_count": 1349,
+          "year": 2025
         },
         {
           "genres": [
