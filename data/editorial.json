@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:16:24+00:00",
+  "generated_at": "2026-12-06T15:42:23+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -32,7 +32,7 @@
         "tmdb_id": 664280,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 486,
+        "vote_count": 487,
         "year": 2020
       },
       {
@@ -46,7 +46,7 @@
         "tmdb_id": 1765072,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 407,
+        "vote_count": 418,
         "year": 2026
       },
       {
@@ -74,7 +74,7 @@
         "tmdb_id": 1044,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1339,
+        "vote_count": 1340,
         "year": 2006
       },
       {
@@ -89,7 +89,7 @@
         "tmdb_id": 936075,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 4845,
+        "vote_count": 4851,
         "year": 2026
       },
       {
@@ -106,7 +106,7 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 21986,
+        "vote_count": 21990,
         "year": 2017
       },
       {
@@ -122,7 +122,7 @@
         "tmdb_id": 244786,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 17529,
+        "vote_count": 17534,
         "year": 2014
       }
     ],
@@ -157,25 +157,8 @@
         "tmdb_id": 37854,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5681,
+        "vote_count": 5682,
         "year": 1999
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
       },
       {
         "genres": [
@@ -223,7 +206,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19351,
+        "vote_count": 19355,
         "year": 2001
       },
       {
@@ -239,7 +222,7 @@
         "tmdb_id": 615,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 4016,
+        "vote_count": 4020,
         "year": 1999
       },
       {
@@ -254,8 +237,23 @@
         "tmdb_id": 2190,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 5311,
+        "vote_count": 5315,
         "year": 1997
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia"
+        ],
+        "overview": "Nella fittizia cittadina di Quahog, nel Rhode Island, la dissacrante famiglia guidata da Peter Griffin e dalla moglie Lois vive assurde vicissitudini quotidiane. Tra i grotteschi problemi dei figli Meg e Chris, i piani di conquista del mondo del neonato Stewie e le ciniche rifles",
+        "poster": "https://image.tmdb.org/t/p/w342/6IwwpmNmOta9UDz5gfvSokPFELL.jpg",
+        "runtime": 0,
+        "title": "I Griffin",
+        "tmdb_id": 1434,
+        "type": "tv",
+        "vote": 7.4,
+        "vote_count": 5250,
+        "year": 1999
       }
     ],
     "movie:10681": [
@@ -273,7 +271,7 @@
         "tmdb_id": 1184918,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 6932,
+        "vote_count": 6939,
         "year": 2024
       },
       {
@@ -290,7 +288,7 @@
         "tmdb_id": 3854,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 959,
+        "vote_count": 960,
         "year": 2008
       },
       {
@@ -307,7 +305,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19313,
+        "vote_count": 19319,
         "year": 2007
       },
       {
@@ -324,7 +322,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22505,
+        "vote_count": 22508,
         "year": 2009
       },
       {
@@ -343,7 +341,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -359,7 +357,7 @@
         "tmdb_id": 8587,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 20510,
+        "vote_count": 20517,
         "year": 1994
       },
       {
@@ -392,7 +390,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18375,
+        "vote_count": 18385,
         "year": 2018
       }
     ],
@@ -410,7 +408,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7371,
+        "vote_count": 7385,
         "year": 2026
       },
       {
@@ -427,7 +425,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18375,
+        "vote_count": 18385,
         "year": 2018
       },
       {
@@ -443,7 +441,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33563,
+        "vote_count": 33574,
         "year": 2018
       },
       {
@@ -459,7 +457,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40572,
+        "vote_count": 40586,
         "year": 2012
       },
       {
@@ -475,7 +473,7 @@
         "tmdb_id": 1891,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 19233,
+        "vote_count": 19238,
         "year": 1980
       },
       {
@@ -491,7 +489,7 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25472,
+        "vote_count": 25481,
         "year": 2015
       },
       {
@@ -507,7 +505,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5020,
+        "vote_count": 5024,
         "year": 2024
       },
       {
@@ -523,7 +521,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5455,
+        "vote_count": 5458,
         "year": 2024
       }
     ],
@@ -541,7 +539,7 @@
         "tmdb_id": 567,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7544,
+        "vote_count": 7547,
         "year": 1954
       },
       {
@@ -557,7 +555,7 @@
         "tmdb_id": 210577,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20799,
+        "vote_count": 20806,
         "year": 2014
       },
       {
@@ -590,7 +588,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6931,
+        "vote_count": 6935,
         "year": 2010
       },
       {
@@ -606,7 +604,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25302,
+        "vote_count": 25313,
         "year": 2009
       },
       {
@@ -622,7 +620,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6771,
+        "vote_count": 6773,
         "year": 2011
       },
       {
@@ -638,7 +636,7 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6328,
+        "vote_count": 6330,
         "year": 2011
       },
       {
@@ -654,7 +652,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13101,
+        "vote_count": 13102,
         "year": 2021
       }
     ],
@@ -673,7 +671,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1496,
+        "vote_count": 1501,
         "year": 2026
       },
       {
@@ -723,7 +721,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 5839,
+        "vote_count": 5853,
         "year": 2026
       },
       {
@@ -741,7 +739,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9445,
+        "vote_count": 9449,
         "year": 2022
       },
       {
@@ -756,8 +754,8 @@
         "title": "Wildwood - I segreti del bosco proibito",
         "tmdb_id": 791523,
         "type": "movie",
-        "vote": 8.5,
-        "vote_count": 351,
+        "vote": 8.4,
+        "vote_count": 354,
         "year": 2026
       },
       {
@@ -774,7 +772,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2334,
+        "vote_count": 2338,
         "year": 2026
       },
       {
@@ -790,7 +788,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11742,
+        "vote_count": 11744,
         "year": 2004
       }
     ],
@@ -810,7 +808,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19695,
+        "vote_count": 19700,
         "year": 2001
       },
       {
@@ -828,7 +826,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9445,
+        "vote_count": 9449,
         "year": 2022
       },
       {
@@ -864,7 +862,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11390,
+        "vote_count": 11398,
         "year": 2023
       },
       {
@@ -881,7 +879,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2334,
+        "vote_count": 2338,
         "year": 2026
       },
       {
@@ -898,7 +896,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20620,
+        "vote_count": 20626,
         "year": 2001
       },
       {
@@ -914,7 +912,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11742,
+        "vote_count": 11744,
         "year": 2004
       },
       {
@@ -931,7 +929,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1496,
+        "vote_count": 1501,
         "year": 2026
       }
     ],
@@ -949,7 +947,7 @@
         "tmdb_id": 378064,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 4813,
+        "vote_count": 4814,
         "year": 2016
       },
       {
@@ -965,7 +963,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13266,
+        "vote_count": 13269,
         "year": 2016
       },
       {
@@ -980,7 +978,7 @@
         "tmdb_id": 597,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 28198,
+        "vote_count": 28209,
         "year": 1997
       },
       {
@@ -1011,7 +1009,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18836,
+        "vote_count": 18839,
         "year": 2016
       },
       {
@@ -1059,7 +1057,7 @@
         "tmdb_id": 13,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31043,
+        "vote_count": 31052,
         "year": 1994
       }
     ],
@@ -1080,7 +1078,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -1098,7 +1096,7 @@
         "tmdb_id": 61617,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1872,
+        "vote_count": 1873,
         "year": 2014
       },
       {
@@ -1115,8 +1113,24 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19351,
+        "vote_count": 19355,
         "year": 2001
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Mistero",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Uno studente delle scuole superiori che trova un quaderno dai poteri soprannaturali chiamato Death Note, gettato sulla Terra dallo shinigami Ryuk. L'oggetto dona all'utilizzatore il potere di uccidere chiunque, semplicemente scrivendo il suo nome sul quaderno mentre ci si raffigu",
+        "poster": "https://image.tmdb.org/t/p/w342/iigTJJskR1PcjjXqxdyJwVB3BoU.jpg",
+        "runtime": 0,
+        "title": "Death Note",
+        "tmdb_id": 13916,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 5313,
+        "year": 2006
       },
       {
         "genres": [
@@ -1131,7 +1145,7 @@
         "tmdb_id": 8587,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 20510,
+        "vote_count": 20517,
         "year": 1994
       },
       {
@@ -1147,7 +1161,7 @@
         "tmdb_id": 539,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11516,
+        "vote_count": 11520,
         "year": 1960
       },
       {
@@ -1181,24 +1195,8 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9445,
+        "vote_count": 9449,
         "year": 2022
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Famiglia",
-          "Fantascienza"
-        ],
-        "overview": "Dopo centinaia di anni passati a svolgere il compito per cui era stato costruito, WALL-E, un robot progettato per ripulire la Terra, scopre un nuovo scopo nella vita quando incontra un elegante robot esploratore di nome EVE. EVE si rende conto che WALL-E ha inavvertitamente scope",
-        "poster": "https://image.tmdb.org/t/p/w342/1ZkFCJwN6hNUdNZUIUCeugja06j.jpg",
-        "runtime": 97,
-        "title": "WALL•E",
-        "tmdb_id": 10681,
-        "type": "movie",
-        "vote": 8.1,
-        "vote_count": 21299,
-        "year": 2008
       }
     ],
     "movie:1339713": [
@@ -1215,7 +1213,7 @@
         "tmdb_id": 1233413,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 5674,
+        "vote_count": 5679,
         "year": 2025
       },
       {
@@ -1230,7 +1228,7 @@
         "tmdb_id": 694,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 19794,
+        "vote_count": 19801,
         "year": 1980
       },
       {
@@ -1246,7 +1244,7 @@
         "tmdb_id": 539,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11516,
+        "vote_count": 11520,
         "year": 1960
       },
       {
@@ -1322,28 +1320,11 @@
         "tmdb_id": 756999,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 6257,
+        "vote_count": 6259,
         "year": 2022
       }
     ],
     "movie:13398": [
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
-      },
       {
         "genres": [
           "Animazione",
@@ -1382,6 +1363,23 @@
           "Animazione",
           "Commedia",
           "Dramma",
+          "Action & Adventure"
+        ],
+        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
+        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
+        "runtime": 0,
+        "title": "Hajime no Ippo",
+        "tmdb_id": 42705,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1254,
+        "year": 2000
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Dramma",
           "Sci-Fi & Fantasy"
         ],
         "overview": "In questa serie animata musicale per adulti Charlie, la principessa dell’Inferno, persegue l’arduo scopo di riabilitare i demoni per ridurre in maniera pacifica la questione del sovrappopolamento nel suo regno. Per mettere fine allo sterminio annuale imposto dal Paradiso, apre un",
@@ -1409,7 +1407,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24273,
+        "vote_count": 24280,
         "year": 2015
       },
       {
@@ -1426,7 +1424,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -1478,7 +1476,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1496,
+        "vote_count": 1501,
         "year": 2026
       },
       {
@@ -1512,7 +1510,7 @@
         "tmdb_id": 639933,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5457,
+        "vote_count": 5460,
         "year": 2022
       },
       {
@@ -1528,7 +1526,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20437,
+        "vote_count": 20444,
         "year": 2012
       },
       {
@@ -1544,7 +1542,7 @@
         "tmdb_id": 453395,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 11245,
+        "vote_count": 11254,
         "year": 2022
       },
       {
@@ -1560,7 +1558,7 @@
         "tmdb_id": 297762,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 21445,
+        "vote_count": 21450,
         "year": 2017
       },
       {
@@ -1576,7 +1574,7 @@
         "tmdb_id": 284052,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 24321,
+        "vote_count": 24332,
         "year": 2016
       },
       {
@@ -1592,7 +1590,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23205,
+        "vote_count": 23210,
         "year": 2003
       }
     ],
@@ -1611,7 +1609,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18756,
+        "vote_count": 18761,
         "year": 2014
       },
       {
@@ -1627,7 +1625,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 26951,
+        "vote_count": 26962,
         "year": 2010
       },
       {
@@ -1643,7 +1641,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13061,
+        "vote_count": 13067,
         "year": 2023
       },
       {
@@ -1658,7 +1656,7 @@
         "tmdb_id": 423,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 10707,
+        "vote_count": 10710,
         "year": 2002
       },
       {
@@ -1674,7 +1672,7 @@
         "tmdb_id": 567,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7544,
+        "vote_count": 7547,
         "year": 1954
       },
       {
@@ -1689,7 +1687,7 @@
         "tmdb_id": 550,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 33529,
+        "vote_count": 33536,
         "year": 1999
       },
       {
@@ -1705,7 +1703,7 @@
         "tmdb_id": 496243,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 21863,
+        "vote_count": 21871,
         "year": 2019
       },
       {
@@ -1720,7 +1718,7 @@
         "tmdb_id": 49046,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 5131,
+        "vote_count": 5135,
         "year": 2022
       }
     ],
@@ -1752,7 +1750,7 @@
         "tmdb_id": 664280,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 486,
+        "vote_count": 487,
         "year": 2020
       },
       {
@@ -1780,7 +1778,7 @@
         "tmdb_id": 1044,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1339,
+        "vote_count": 1340,
         "year": 2006
       },
       {
@@ -1813,7 +1811,7 @@
         "tmdb_id": 769,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 15129,
+        "vote_count": 15134,
         "year": 1990
       },
       {
@@ -1844,7 +1842,7 @@
         "tmdb_id": 11216,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 5087,
+        "vote_count": 5088,
         "year": 1988
       },
       {
@@ -1877,7 +1875,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -1907,7 +1905,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5968,
+        "vote_count": 5972,
         "year": 2020
       },
       {
@@ -1921,7 +1919,7 @@
         "tmdb_id": 85552,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 11190,
+        "vote_count": 11193,
         "year": 2019
       }
     ],
@@ -1940,7 +1938,7 @@
         "tmdb_id": 70160,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 24221,
+        "vote_count": 24231,
         "year": 2012
       },
       {
@@ -1956,7 +1954,7 @@
         "tmdb_id": 68721,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 24276,
+        "vote_count": 24283,
         "year": 2013
       },
       {
@@ -1972,7 +1970,7 @@
         "tmdb_id": 1771,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 23620,
+        "vote_count": 23627,
         "year": 2011
       },
       {
@@ -1988,7 +1986,7 @@
         "tmdb_id": 101299,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 19232,
+        "vote_count": 19240,
         "year": 2013
       },
       {
@@ -2004,7 +2002,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7371,
+        "vote_count": 7385,
         "year": 2026
       },
       {
@@ -2021,7 +2019,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18375,
+        "vote_count": 18385,
         "year": 2018
       },
       {
@@ -2037,7 +2035,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33563,
+        "vote_count": 33574,
         "year": 2018
       },
       {
@@ -2053,7 +2051,7 @@
         "tmdb_id": 11,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 23277,
+        "vote_count": 23285,
         "year": 1977
       }
     ],
@@ -2072,7 +2070,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18375,
+        "vote_count": 18385,
         "year": 2018
       },
       {
@@ -2088,7 +2086,7 @@
         "tmdb_id": 284054,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 24347,
+        "vote_count": 24355,
         "year": 2018
       },
       {
@@ -2104,7 +2102,7 @@
         "tmdb_id": 315635,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 24358,
+        "vote_count": 24367,
         "year": 2017
       },
       {
@@ -2121,7 +2119,7 @@
         "tmdb_id": 284053,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 22874,
+        "vote_count": 22881,
         "year": 2017
       },
       {
@@ -2137,7 +2135,7 @@
         "tmdb_id": 283995,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 23863,
+        "vote_count": 23872,
         "year": 2017
       },
       {
@@ -2153,7 +2151,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7371,
+        "vote_count": 7385,
         "year": 2026
       },
       {
@@ -2169,7 +2167,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40572,
+        "vote_count": 40586,
         "year": 2012
       },
       {
@@ -2185,7 +2183,7 @@
         "tmdb_id": 11,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 23277,
+        "vote_count": 23285,
         "year": 1977
       }
     ],
@@ -2205,7 +2203,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11390,
+        "vote_count": 11398,
         "year": 2023
       },
       {
@@ -2223,7 +2221,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19695,
+        "vote_count": 19700,
         "year": 2001
       },
       {
@@ -2240,7 +2238,7 @@
         "tmdb_id": 508947,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 6164,
+        "vote_count": 6166,
         "year": 2022
       },
       {
@@ -2257,7 +2255,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19351,
+        "vote_count": 19355,
         "year": 2001
       },
       {
@@ -2274,7 +2272,7 @@
         "tmdb_id": 1022789,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 7225,
+        "vote_count": 7229,
         "year": 2024
       },
       {
@@ -2291,7 +2289,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20932,
+        "vote_count": 20938,
         "year": 1995
       },
       {
@@ -2326,7 +2324,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20620,
+        "vote_count": 20626,
         "year": 2001
       }
     ],
@@ -2345,7 +2343,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9646,
+        "vote_count": 9652,
         "year": 2023
       },
       {
@@ -2361,7 +2359,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33563,
+        "vote_count": 33574,
         "year": 2018
       },
       {
@@ -2377,7 +2375,7 @@
         "tmdb_id": 284054,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 24347,
+        "vote_count": 24355,
         "year": 2018
       },
       {
@@ -2393,7 +2391,7 @@
         "tmdb_id": 315635,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 24358,
+        "vote_count": 24367,
         "year": 2017
       },
       {
@@ -2410,7 +2408,7 @@
         "tmdb_id": 284053,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 22874,
+        "vote_count": 22881,
         "year": 2017
       },
       {
@@ -2426,7 +2424,7 @@
         "tmdb_id": 283995,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 23863,
+        "vote_count": 23872,
         "year": 2017
       },
       {
@@ -2443,7 +2441,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1496,
+        "vote_count": 1501,
         "year": 2026
       },
       {
@@ -2459,7 +2457,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7371,
+        "vote_count": 7385,
         "year": 2026
       }
     ],
@@ -2477,7 +2475,7 @@
         "tmdb_id": 98,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22005,
+        "vote_count": 22014,
         "year": 2000
       },
       {
@@ -2493,7 +2491,7 @@
         "tmdb_id": 929590,
         "type": "movie",
         "vote": 6.8,
-        "vote_count": 4782,
+        "vote_count": 4789,
         "year": 2024
       },
       {
@@ -2508,7 +2506,7 @@
         "tmdb_id": 911430,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 5115,
+        "vote_count": 5121,
         "year": 2025
       },
       {
@@ -2540,7 +2538,7 @@
         "tmdb_id": 346,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 4501,
+        "vote_count": 4503,
         "year": 1954
       },
       {
@@ -2556,7 +2554,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23646,
+        "vote_count": 23656,
         "year": 2005
       },
       {
@@ -2572,7 +2570,7 @@
         "tmdb_id": 263115,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 21177,
+        "vote_count": 21187,
         "year": 2017
       },
       {
@@ -2588,28 +2586,11 @@
         "tmdb_id": 14537,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 1347,
+        "vote_count": 1349,
         "year": 1962
       }
     ],
     "movie:37165": [
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
-      },
       {
         "genres": [
           "Commedia",
@@ -2622,7 +2603,7 @@
         "tmdb_id": 637,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 14466,
+        "vote_count": 14470,
         "year": 1997
       },
       {
@@ -2670,7 +2651,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 2996,
+        "vote_count": 2999,
         "year": 2022
       },
       {
@@ -2685,8 +2666,25 @@
         "tmdb_id": 77338,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 19163,
+        "vote_count": 19168,
         "year": 2011
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Dramma",
+          "Action & Adventure"
+        ],
+        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
+        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
+        "runtime": 0,
+        "title": "Hajime no Ippo",
+        "tmdb_id": 42705,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1254,
+        "year": 2000
       },
       {
         "genres": [
@@ -2736,7 +2734,7 @@
         "tmdb_id": 378064,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 4813,
+        "vote_count": 4814,
         "year": 2016
       },
       {
@@ -2768,7 +2766,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18836,
+        "vote_count": 18839,
         "year": 2016
       },
       {
@@ -2786,7 +2784,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24273,
+        "vote_count": 24280,
         "year": 2015
       },
       {
@@ -2803,7 +2801,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -2825,23 +2823,6 @@
       {
         "genres": [
           "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
-      },
-      {
-        "genres": [
-          "Animazione",
           "Action & Adventure",
           "Sci-Fi & Fantasy",
           "Dramma"
@@ -2853,8 +2834,24 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2659,
+        "vote_count": 2660,
         "year": 2009
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Famiglia",
+          "Dramma"
+        ],
+        "overview": "Convinto di essere responsabile della morte del padre re Mufasa, il piccolo leoncino Simba si allontana dalla sua terra. Accolto e allevato dal suricato Timon e dal facocero Pumbaa, Simba cresce cercando di dimenticare il passato. È ritrovato da Nala, sua vecchia compagna di gioc",
+        "poster": "https://image.tmdb.org/t/p/w342/1KiMOx6msn45G0J5h6UWUpPrvBo.jpg",
+        "runtime": 85,
+        "title": "Il re leone",
+        "tmdb_id": 8587,
+        "type": "movie",
+        "vote": 8.2,
+        "vote_count": 20517,
+        "year": 1994
       }
     ],
     "movie:378064": [
@@ -2871,7 +2868,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13266,
+        "vote_count": 13269,
         "year": 2016
       },
       {
@@ -2903,7 +2900,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18836,
+        "vote_count": 18839,
         "year": 2016
       },
       {
@@ -2921,7 +2918,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24273,
+        "vote_count": 24280,
         "year": 2015
       },
       {
@@ -2938,7 +2935,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -2960,23 +2957,6 @@
       {
         "genres": [
           "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
-      },
-      {
-        "genres": [
-          "Animazione",
           "Action & Adventure",
           "Sci-Fi & Fantasy",
           "Dramma"
@@ -2988,8 +2968,24 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2659,
+        "vote_count": 2660,
         "year": 2009
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Famiglia",
+          "Dramma"
+        ],
+        "overview": "Convinto di essere responsabile della morte del padre re Mufasa, il piccolo leoncino Simba si allontana dalla sua terra. Accolto e allevato dal suricato Timon e dal facocero Pumbaa, Simba cresce cercando di dimenticare il passato. È ritrovato da Nala, sua vecchia compagna di gioc",
+        "poster": "https://image.tmdb.org/t/p/w342/1KiMOx6msn45G0J5h6UWUpPrvBo.jpg",
+        "runtime": 85,
+        "title": "Il re leone",
+        "tmdb_id": 8587,
+        "type": "movie",
+        "vote": 8.2,
+        "vote_count": 20517,
+        "year": 1994
       }
     ],
     "movie:389": [
@@ -3023,7 +3019,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -3053,7 +3049,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5968,
+        "vote_count": 5972,
         "year": 2020
       },
       {
@@ -3067,7 +3063,7 @@
         "tmdb_id": 85552,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 11190,
+        "vote_count": 11193,
         "year": 2019
       },
       {
@@ -3083,7 +3079,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13101,
+        "vote_count": 13102,
         "year": 2021
       },
       {
@@ -3098,7 +3094,7 @@
         "tmdb_id": 84958,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 12968,
+        "vote_count": 12970,
         "year": 2021
       },
       {
@@ -3113,7 +3109,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19849,
+        "vote_count": 19852,
         "year": 2017
       }
     ],
@@ -3131,7 +3127,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13061,
+        "vote_count": 13067,
         "year": 2023
       },
       {
@@ -3147,7 +3143,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25302,
+        "vote_count": 25313,
         "year": 2009
       },
       {
@@ -3162,7 +3158,7 @@
         "tmdb_id": 49046,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 5131,
+        "vote_count": 5135,
         "year": 2022
       },
       {
@@ -3178,7 +3174,7 @@
         "tmdb_id": 424,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 18280,
+        "vote_count": 18290,
         "year": 1993
       },
       {
@@ -3195,7 +3191,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18756,
+        "vote_count": 18761,
         "year": 2014
       },
       {
@@ -3211,7 +3207,7 @@
         "tmdb_id": 929590,
         "type": "movie",
         "vote": 6.8,
-        "vote_count": 4782,
+        "vote_count": 4789,
         "year": 2024
       },
       {
@@ -3226,7 +3222,7 @@
         "tmdb_id": 598,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8700,
+        "vote_count": 8703,
         "year": 2002
       },
       {
@@ -3259,7 +3255,7 @@
         "tmdb_id": 68718,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 29099,
+        "vote_count": 29111,
         "year": 2012
       },
       {
@@ -3274,7 +3270,7 @@
         "tmdb_id": 63247,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 6537,
+        "vote_count": 6539,
         "year": 2016
       },
       {
@@ -3305,7 +3301,7 @@
         "tmdb_id": 281957,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 20030,
+        "vote_count": 20036,
         "year": 2015
       }
     ],
@@ -3323,7 +3319,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13061,
+        "vote_count": 13067,
         "year": 2023
       },
       {
@@ -3339,7 +3335,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 2996,
+        "vote_count": 2999,
         "year": 2022
       },
       {
@@ -3355,7 +3351,7 @@
         "tmdb_id": 236235,
         "type": "tv",
         "vote": 7.9,
-        "vote_count": 1101,
+        "vote_count": 1103,
         "year": 2024
       },
       {
@@ -3400,7 +3396,7 @@
         "tmdb_id": 113988,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 2991,
+        "vote_count": 2992,
         "year": 2022
       },
       {
@@ -3415,7 +3411,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19849,
+        "vote_count": 19852,
         "year": 2017
       },
       {
@@ -3432,7 +3428,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8044,
+        "vote_count": 8047,
         "year": 2017
       }
     ],
@@ -3451,7 +3447,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19351,
+        "vote_count": 19355,
         "year": 2001
       },
       {
@@ -3468,7 +3464,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1496,
+        "vote_count": 1501,
         "year": 2026
       },
       {
@@ -3486,7 +3482,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9445,
+        "vote_count": 9449,
         "year": 2022
       },
       {
@@ -3504,7 +3500,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19695,
+        "vote_count": 19700,
         "year": 2001
       },
       {
@@ -3537,8 +3533,8 @@
         "title": "Wildwood - I segreti del bosco proibito",
         "tmdb_id": 791523,
         "type": "movie",
-        "vote": 8.5,
-        "vote_count": 351,
+        "vote": 8.4,
+        "vote_count": 354,
         "year": 2026
       },
       {
@@ -3556,7 +3552,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11390,
+        "vote_count": 11398,
         "year": 2023
       },
       {
@@ -3572,7 +3568,7 @@
         "tmdb_id": 128,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9522,
+        "vote_count": 9527,
         "year": 1997
       }
     ],
@@ -3610,7 +3606,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9445,
+        "vote_count": 9449,
         "year": 2022
       },
       {
@@ -3628,7 +3624,7 @@
         "tmdb_id": 92685,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 1867,
+        "vote_count": 1868,
         "year": 2020
       },
       {
@@ -3645,7 +3641,7 @@
         "tmdb_id": 82728,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 767,
+        "vote_count": 769,
         "year": 2018
       },
       {
@@ -3681,7 +3677,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -3698,7 +3694,7 @@
         "tmdb_id": 508947,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 6164,
+        "vote_count": 6166,
         "year": 2022
       },
       {
@@ -3715,7 +3711,7 @@
         "tmdb_id": 269149,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 18833,
+        "vote_count": 18837,
         "year": 2016
       }
     ],
@@ -3733,7 +3729,7 @@
         "tmdb_id": 419430,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 19754,
+        "vote_count": 19761,
         "year": 2017
       },
       {
@@ -3748,7 +3744,7 @@
         "tmdb_id": 694,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 19794,
+        "vote_count": 19801,
         "year": 1980
       },
       {
@@ -3762,8 +3758,8 @@
         "title": "Obsession",
         "tmdb_id": 1339713,
         "type": "movie",
-        "vote": 8.2,
-        "vote_count": 6887,
+        "vote": 8.1,
+        "vote_count": 6898,
         "year": 2026
       },
       {
@@ -3796,7 +3792,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 26951,
+        "vote_count": 26962,
         "year": 2010
       },
       {
@@ -3844,7 +3840,7 @@
         "tmdb_id": 807,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 24364,
+        "vote_count": 24374,
         "year": 1995
       }
     ],
@@ -3861,7 +3857,7 @@
         "tmdb_id": 1438,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2944,
+        "vote_count": 2945,
         "year": 2002
       },
       {
@@ -3876,7 +3872,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19849,
+        "vote_count": 19852,
         "year": 2017
       },
       {
@@ -3893,7 +3889,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8044,
+        "vote_count": 8047,
         "year": 2017
       },
       {
@@ -3909,7 +3905,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6931,
+        "vote_count": 6935,
         "year": 2010
       },
       {
@@ -3925,7 +3921,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 2996,
+        "vote_count": 2999,
         "year": 2022
       },
       {
@@ -3941,7 +3937,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4532,
+        "vote_count": 4535,
         "year": 2023
       },
       {
@@ -3957,7 +3953,7 @@
         "tmdb_id": 4057,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 4242,
+        "vote_count": 4243,
         "year": 2005
       },
       {
@@ -3973,7 +3969,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4433,
+        "vote_count": 4434,
         "year": 1999
       }
     ],
@@ -3991,7 +3987,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7371,
+        "vote_count": 7385,
         "year": 2026
       },
       {
@@ -4008,7 +4004,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18375,
+        "vote_count": 18385,
         "year": 2018
       },
       {
@@ -4024,7 +4020,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33563,
+        "vote_count": 33574,
         "year": 2018
       },
       {
@@ -4040,7 +4036,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40572,
+        "vote_count": 40586,
         "year": 2012
       },
       {
@@ -4056,7 +4052,7 @@
         "tmdb_id": 11,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 23277,
+        "vote_count": 23285,
         "year": 1977
       },
       {
@@ -4071,7 +4067,7 @@
         "tmdb_id": 557,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 21896,
+        "vote_count": 21903,
         "year": 2002
       },
       {
@@ -4087,7 +4083,7 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25472,
+        "vote_count": 25481,
         "year": 2015
       },
       {
@@ -4103,7 +4099,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5020,
+        "vote_count": 5024,
         "year": 2024
       }
     ],
@@ -4119,7 +4115,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5968,
+        "vote_count": 5972,
         "year": 2020
       },
       {
@@ -4136,7 +4132,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -4150,7 +4146,7 @@
         "tmdb_id": 85552,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 11190,
+        "vote_count": 11193,
         "year": 2019
       },
       {
@@ -4166,7 +4162,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13101,
+        "vote_count": 13102,
         "year": 2021
       },
       {
@@ -4181,7 +4177,7 @@
         "tmdb_id": 84958,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 12968,
+        "vote_count": 12970,
         "year": 2021
       },
       {
@@ -4213,7 +4209,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 2996,
+        "vote_count": 2999,
         "year": 2022
       },
       {
@@ -4228,7 +4224,7 @@
         "tmdb_id": 361743,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 12012,
+        "vote_count": 12020,
         "year": 2022
       }
     ],
@@ -4246,7 +4242,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7371,
+        "vote_count": 7385,
         "year": 2026
       },
       {
@@ -4261,7 +4257,7 @@
         "tmdb_id": 693134,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 9144,
+        "vote_count": 9154,
         "year": 2024
       },
       {
@@ -4277,7 +4273,7 @@
         "tmdb_id": 83533,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4780,
+        "vote_count": 4784,
         "year": 2025
       },
       {
@@ -4293,7 +4289,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 5852,
+        "vote_count": 5856,
         "year": 2025
       },
       {
@@ -4310,7 +4306,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18375,
+        "vote_count": 18385,
         "year": 2018
       },
       {
@@ -4326,7 +4322,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33563,
+        "vote_count": 33574,
         "year": 2018
       },
       {
@@ -4342,7 +4338,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40572,
+        "vote_count": 40586,
         "year": 2012
       },
       {
@@ -4358,7 +4354,7 @@
         "tmdb_id": 11,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 23277,
+        "vote_count": 23285,
         "year": 1977
       }
     ],
@@ -4376,7 +4372,7 @@
         "tmdb_id": 281957,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 20030,
+        "vote_count": 20036,
         "year": 2015
       },
       {
@@ -4406,7 +4402,7 @@
         "tmdb_id": 77338,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 19163,
+        "vote_count": 19168,
         "year": 2011
       },
       {
@@ -4438,7 +4434,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6931,
+        "vote_count": 6935,
         "year": 2010
       },
       {
@@ -4454,7 +4450,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 26951,
+        "vote_count": 26962,
         "year": 2010
       },
       {
@@ -4470,7 +4466,7 @@
         "tmdb_id": 1412,
         "type": "tv",
         "vote": 6.8,
-        "vote_count": 6593,
+        "vote_count": 6594,
         "year": 2012
       },
       {
@@ -4487,7 +4483,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2659,
+        "vote_count": 2660,
         "year": 2009
       }
     ],
@@ -4505,7 +4501,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7371,
+        "vote_count": 7385,
         "year": 2026
       },
       {
@@ -4520,7 +4516,7 @@
         "tmdb_id": 687163,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 9155,
+        "vote_count": 9167,
         "year": 2026
       },
       {
@@ -4536,7 +4532,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5020,
+        "vote_count": 5024,
         "year": 2024
       },
       {
@@ -4552,7 +4548,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5455,
+        "vote_count": 5458,
         "year": 2024
       },
       {
@@ -4568,7 +4564,7 @@
         "tmdb_id": 653346,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 4617,
+        "vote_count": 4623,
         "year": 2024
       },
       {
@@ -4585,7 +4581,7 @@
         "tmdb_id": 1184918,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 6932,
+        "vote_count": 6939,
         "year": 2024
       },
       {
@@ -4601,7 +4597,7 @@
         "tmdb_id": 83533,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4780,
+        "vote_count": 4784,
         "year": 2025
       },
       {
@@ -4617,7 +4613,7 @@
         "tmdb_id": 667538,
         "type": "movie",
         "vote": 7.1,
-        "vote_count": 5556,
+        "vote_count": 5558,
         "year": 2023
       }
     ],
@@ -4635,7 +4631,7 @@
         "tmdb_id": 539,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11516,
+        "vote_count": 11520,
         "year": 1960
       },
       {
@@ -4649,8 +4645,8 @@
         "title": "Obsession",
         "tmdb_id": 1339713,
         "type": "movie",
-        "vote": 8.2,
-        "vote_count": 6887,
+        "vote": 8.1,
+        "vote_count": 6898,
         "year": 2026
       },
       {
@@ -4695,7 +4691,7 @@
         "tmdb_id": 756999,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 6257,
+        "vote_count": 6259,
         "year": 2022
       },
       {
@@ -4726,7 +4722,7 @@
         "tmdb_id": 419430,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 19754,
+        "vote_count": 19761,
         "year": 2017
       },
       {
@@ -4741,7 +4737,7 @@
         "tmdb_id": 381288,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 18904,
+        "vote_count": 18908,
         "year": 2017
       }
     ],
@@ -4762,7 +4758,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -4797,7 +4793,7 @@
         "tmdb_id": 61617,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1872,
+        "vote_count": 1873,
         "year": 2014
       },
       {
@@ -4831,7 +4827,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9445,
+        "vote_count": 9449,
         "year": 2022
       },
       {
@@ -4849,7 +4845,7 @@
         "tmdb_id": 92685,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 1867,
+        "vote_count": 1868,
         "year": 2020
       },
       {
@@ -4884,7 +4880,7 @@
         "tmdb_id": 82728,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 767,
+        "vote_count": 769,
         "year": 2018
       }
     ],
@@ -4901,25 +4897,8 @@
         "tmdb_id": 37165,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 21356,
+        "vote_count": 21365,
         "year": 1998
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
       },
       {
         "genres": [
@@ -4934,7 +4913,7 @@
         "tmdb_id": 98,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22005,
+        "vote_count": 22014,
         "year": 2000
       },
       {
@@ -4966,7 +4945,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4433,
+        "vote_count": 4434,
         "year": 1999
       },
       {
@@ -4981,7 +4960,7 @@
         "tmdb_id": 1398,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 3847,
+        "vote_count": 3848,
         "year": 1999
       },
       {
@@ -4996,7 +4975,7 @@
         "tmdb_id": 637,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 14466,
+        "vote_count": 14470,
         "year": 1997
       },
       {
@@ -5011,8 +4990,23 @@
         "tmdb_id": 597,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 28198,
+        "vote_count": 28209,
         "year": 1997
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Thriller"
+        ],
+        "overview": "Un uomo di trent'anni è insofferente su tutto e la notte non riesce più a dormire. In cerca di qualche luogo dove scaricare la propria ansia si mette a frequentare quei corsi dove gruppi di malati gravi si riuniscono e confessano agli altri le rispettive situazioni. Mentre si las",
+        "poster": "https://image.tmdb.org/t/p/w342/rtNLQ8HbPElzEfrHjrzSr07prKT.jpg",
+        "runtime": 139,
+        "title": "Fight Club",
+        "tmdb_id": 550,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 33536,
+        "year": 1999
       }
     ],
     "movie:77338": [
@@ -5050,23 +5044,6 @@
       },
       {
         "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
-      },
-      {
-        "genres": [
           "Action & Adventure",
           "Dramma",
           "Commedia"
@@ -5094,7 +5071,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 2996,
+        "vote_count": 2999,
         "year": 2022
       },
       {
@@ -5109,7 +5086,7 @@
         "tmdb_id": 37165,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 21356,
+        "vote_count": 21365,
         "year": 1998
       },
       {
@@ -5125,7 +5102,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27079,
+        "vote_count": 27091,
         "year": 2013
       },
       {
@@ -5143,6 +5120,23 @@
         "vote": 7.9,
         "vote_count": 1605,
         "year": 2003
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia",
+          "Fantascienza"
+        ],
+        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
+        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
+        "runtime": 102,
+        "title": "Il mio amico Robot",
+        "tmdb_id": 838240,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 887,
+        "year": 2023
       }
     ],
     "movie:838240": [
@@ -5182,23 +5176,6 @@
       {
         "genres": [
           "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
-      },
-      {
-        "genres": [
-          "Animazione",
           "Dramma",
           "Commedia"
         ],
@@ -5215,6 +5192,23 @@
       {
         "genres": [
           "Animazione",
+          "Commedia",
+          "Dramma",
+          "Action & Adventure"
+        ],
+        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
+        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
+        "runtime": 0,
+        "title": "Hajime no Ippo",
+        "tmdb_id": 42705,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1254,
+        "year": 2000
+      },
+      {
+        "genres": [
+          "Animazione",
           "Famiglia",
           "Avventura",
           "Dramma",
@@ -5227,7 +5221,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24273,
+        "vote_count": 24280,
         "year": 2015
       },
       {
@@ -5243,7 +5237,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 2996,
+        "vote_count": 2999,
         "year": 2022
       },
       {
@@ -5277,7 +5271,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9445,
+        "vote_count": 9449,
         "year": 2022
       }
     ],
@@ -5297,7 +5291,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24273,
+        "vote_count": 24280,
         "year": 2015
       },
       {
@@ -5346,7 +5340,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20932,
+        "vote_count": 20938,
         "year": 1995
       },
       {
@@ -5363,7 +5357,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -5399,20 +5393,22 @@
       },
       {
         "genres": [
+          "Action & Adventure",
           "Animazione",
           "Commedia",
-          "Dramma",
-          "Action & Adventure"
+          "Famiglia",
+          "Mistero",
+          "Sci-Fi & Fantasy"
         ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
+        "overview": "I due fratelli gemelli Diper e Mable Pines decidono di trascorrere l'estate presso l'ostello del loro vecchio prozio Stan, nella bizzarra ed enigmatica cittadina di Gravity Falls. Ben presto, le vacanze dei fratelli Pines prendono una piega inaspettata, trasformandosi in continue",
+        "poster": "https://image.tmdb.org/t/p/w342/qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg",
         "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
+        "title": "Gravity Falls",
+        "tmdb_id": 40075,
         "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
+        "vote": 8.6,
+        "vote_count": 3681,
+        "year": 2012
       }
     ],
     "movie:866398": [
@@ -5429,7 +5425,7 @@
         "tmdb_id": 603692,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 8609,
+        "vote_count": 8613,
         "year": 2023
       },
       {
@@ -5445,7 +5441,7 @@
         "tmdb_id": 385687,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 6669,
+        "vote_count": 6671,
         "year": 2023
       },
       {
@@ -5478,7 +5474,7 @@
         "tmdb_id": 1621552,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 1010,
+        "vote_count": 1013,
         "year": 2026
       },
       {
@@ -5511,7 +5507,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25434,
+        "vote_count": 25445,
         "year": 2012
       },
       {
@@ -5527,7 +5523,7 @@
         "tmdb_id": 155,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 37569,
+        "vote_count": 37580,
         "year": 2008
       },
       {
@@ -5543,7 +5539,7 @@
         "tmdb_id": 575264,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 5573,
+        "vote_count": 5575,
         "year": 2023
       }
     ],
@@ -5561,7 +5557,7 @@
         "tmdb_id": 424,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 18280,
+        "vote_count": 18290,
         "year": 1993
       },
       {
@@ -5578,7 +5574,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18756,
+        "vote_count": 18761,
         "year": 2014
       },
       {
@@ -5594,7 +5590,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4532,
+        "vote_count": 4535,
         "year": 2023
       },
       {
@@ -5609,7 +5605,7 @@
         "tmdb_id": 49046,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 5131,
+        "vote_count": 5135,
         "year": 2022
       },
       {
@@ -5625,7 +5621,7 @@
         "tmdb_id": 929590,
         "type": "movie",
         "vote": 6.8,
-        "vote_count": 4782,
+        "vote_count": 4789,
         "year": 2024
       },
       {
@@ -5640,7 +5636,7 @@
         "tmdb_id": 423,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 10707,
+        "vote_count": 10710,
         "year": 2002
       },
       {
@@ -5656,7 +5652,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25302,
+        "vote_count": 25313,
         "year": 2009
       },
       {
@@ -5672,7 +5668,7 @@
         "tmdb_id": 14537,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 1347,
+        "vote_count": 1349,
         "year": 1962
       }
     ],
@@ -5690,7 +5686,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 5852,
+        "vote_count": 5856,
         "year": 2025
       },
       {
@@ -5707,7 +5703,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18375,
+        "vote_count": 18385,
         "year": 2018
       },
       {
@@ -5723,7 +5719,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33563,
+        "vote_count": 33574,
         "year": 2018
       },
       {
@@ -5739,7 +5735,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40572,
+        "vote_count": 40586,
         "year": 2012
       },
       {
@@ -5755,7 +5751,7 @@
         "tmdb_id": 11,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 23277,
+        "vote_count": 23285,
         "year": 1977
       },
       {
@@ -5771,7 +5767,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5020,
+        "vote_count": 5024,
         "year": 2024
       },
       {
@@ -5787,7 +5783,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5455,
+        "vote_count": 5458,
         "year": 2024
       },
       {
@@ -5803,7 +5799,7 @@
         "tmdb_id": 653346,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 4617,
+        "vote_count": 4623,
         "year": 2024
       }
     ],
@@ -5821,7 +5817,7 @@
         "tmdb_id": 120,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 29035,
+        "vote_count": 29045,
         "year": 2001
       },
       {
@@ -5838,7 +5834,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1496,
+        "vote_count": 1501,
         "year": 2026
       },
       {
@@ -5854,7 +5850,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7371,
+        "vote_count": 7385,
         "year": 2026
       },
       {
@@ -5869,7 +5865,7 @@
         "tmdb_id": 361743,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 12012,
+        "vote_count": 12020,
         "year": 2022
       },
       {
@@ -5886,7 +5882,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18375,
+        "vote_count": 18385,
         "year": 2018
       },
       {
@@ -5902,7 +5898,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33563,
+        "vote_count": 33574,
         "year": 2018
       },
       {
@@ -5918,7 +5914,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40572,
+        "vote_count": 40586,
         "year": 2012
       },
       {
@@ -5934,7 +5930,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 5839,
+        "vote_count": 5853,
         "year": 2026
       }
     ],
@@ -5970,7 +5966,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 5839,
+        "vote_count": 5853,
         "year": 2026
       },
       {
@@ -5986,8 +5982,8 @@
         "title": "Chainsaw Man: La storia di Reze",
         "tmdb_id": 1218925,
         "type": "movie",
-        "vote": 8.6,
-        "vote_count": 1355,
+        "vote": 8.5,
+        "vote_count": 1357,
         "year": 2025
       },
       {
@@ -6002,8 +5998,8 @@
         "title": "Wildwood - I segreti del bosco proibito",
         "tmdb_id": 791523,
         "type": "movie",
-        "vote": 8.5,
-        "vote_count": 351,
+        "vote": 8.4,
+        "vote_count": 354,
         "year": 2026
       },
       {
@@ -6020,7 +6016,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2334,
+        "vote_count": 2338,
         "year": 2026
       },
       {
@@ -6052,7 +6048,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11742,
+        "vote_count": 11744,
         "year": 2004
       },
       {
@@ -6069,7 +6065,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18375,
+        "vote_count": 18385,
         "year": 2018
       }
     ],
@@ -6088,7 +6084,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -6105,7 +6101,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2185,
+        "vote_count": 2186,
         "year": 2022
       },
       {
@@ -6121,7 +6117,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6369,
+        "vote_count": 6371,
         "year": 2021
       },
       {
@@ -6137,7 +6133,7 @@
         "tmdb_id": 91363,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4791,
+        "vote_count": 4792,
         "year": 2021
       },
       {
@@ -6154,7 +6150,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1048,
+        "vote_count": 1050,
         "year": 2023
       },
       {
@@ -6206,7 +6202,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       }
     ],
@@ -6230,23 +6226,6 @@
       },
       {
         "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
-      },
-      {
-        "genres": [
           "Action & Adventure",
           "Animazione",
           "Commedia",
@@ -6261,7 +6240,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -6277,7 +6256,7 @@
         "tmdb_id": 37854,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5681,
+        "vote_count": 5682,
         "year": 1999
       },
       {
@@ -6295,7 +6274,7 @@
         "tmdb_id": 92685,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 1867,
+        "vote_count": 1868,
         "year": 2020
       },
       {
@@ -6330,8 +6309,25 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11651,
+        "vote_count": 11658,
         "year": 2013
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Dramma",
+          "Action & Adventure"
+        ],
+        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
+        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
+        "runtime": 0,
+        "title": "Hajime no Ippo",
+        "tmdb_id": 42705,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1254,
+        "year": 2000
       },
       {
         "genres": [
@@ -6347,8 +6343,145 @@
         "tmdb_id": 31132,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2353,
+        "vote_count": 2354,
         "year": 2010
+      }
+    ],
+    "tv:13916": [
+      {
+        "genres": [
+          "Action & Adventure",
+          "Animazione",
+          "Commedia",
+          "Famiglia",
+          "Mistero",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "I due fratelli gemelli Diper e Mable Pines decidono di trascorrere l'estate presso l'ostello del loro vecchio prozio Stan, nella bizzarra ed enigmatica cittadina di Gravity Falls. Ben presto, le vacanze dei fratelli Pines prendono una piega inaspettata, trasformandosi in continue",
+        "poster": "https://image.tmdb.org/t/p/w342/qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg",
+        "runtime": 0,
+        "title": "Gravity Falls",
+        "tmdb_id": 40075,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 3681,
+        "year": 2012
+      },
+      {
+        "genres": [
+          "Mistero",
+          "Sci-Fi & Fantasy",
+          "Animazione",
+          "Famiglia",
+          "Commedia"
+        ],
+        "overview": "I due fratellastri Wirt e Greg si ritrovano improvvisamente smarriti alla deriva del tempo all'interno dell'Ignoto, una foresta tetra e misteriosa. Sperando di ritrovare la strada verso casa, i giovani iniziano un lungo viaggio guidati da un saggio taglialegna e da Beatrice, un b",
+        "poster": "https://image.tmdb.org/t/p/w342/8uHxhk6ey9EgFqWavj9jAa1JKIH.jpg",
+        "runtime": 0,
+        "title": "Over the Garden Wall - Avventura nella foresta dei misteri",
+        "tmdb_id": 61617,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 1873,
+        "year": 2014
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Action & Adventure",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "La serie si svolge due anni e mezzo dopo che Naruto parte per allenarsi con Jiraiya. Al suo ritorno, Naruto scopre che tutti lo hanno superato di grado, e lui è rimasto indietro. Tuttavia, l'obiettivo di Naruto è sempre quello di salvare Sasuke, per questo dovrà affrontare nemici",
+        "poster": "https://image.tmdb.org/t/p/w342/qOxedwaJzdms2alAmIEHEnDeDzg.jpg",
+        "runtime": 0,
+        "title": "Naruto Shippuden",
+        "tmdb_id": 31910,
+        "type": "tv",
+        "vote": 8.5,
+        "vote_count": 8884,
+        "year": 2007
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Action & Adventure",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "I fratelli Katara e Sokka risvegliano il giovane Aang da un lungo sonno e scoprono che è un Avatar le cui arti marziali possono sconfiggere la malvagia Nazione del Fuoco.",
+        "poster": "https://image.tmdb.org/t/p/w342/l7pRUq999FxqT0SuwB22JLcBIZY.jpg",
+        "runtime": 0,
+        "title": "Avatar - La leggenda di Aang",
+        "tmdb_id": 246,
+        "type": "tv",
+        "vote": 8.8,
+        "vote_count": 5274,
+        "year": 2005
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Action & Adventure",
+          "Sci-Fi & Fantasy",
+          "Dramma"
+        ],
+        "overview": "I fratelli Edward e Alphonse Elric sono due giovani alchimisti. Decisi a trovare un modo per riappropriarsi dei loro corpi originali, saranno costretti a mettere alla prova il loro legame e i loro desideri più e più volte, giungendo a conoscenza di nuovi procedimenti alchemici ed",
+        "poster": "https://image.tmdb.org/t/p/w342/vIkH7fUQf8Olo8Apq56FQLGDXOo.jpg",
+        "runtime": 0,
+        "title": "Fullmetal Alchemist: Brotherhood",
+        "tmdb_id": 31911,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 2660,
+        "year": 2009
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Mistero",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "I fratelli Sam e Dean Winchester viaggiano attraverso l'America in una Chevy Impala nera del 1967 indagando e combattendo eventi paranormali e altri eventi inspiegabili, molti dei quali basati su leggende metropolitane americane e folklore, nonché su creature soprannaturali class",
+        "poster": "https://image.tmdb.org/t/p/w342/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
+        "runtime": 0,
+        "title": "Supernatural",
+        "tmdb_id": 1622,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 8876,
+        "year": 2005
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Sci-Fi & Fantasy",
+          "Action & Adventure"
+        ],
+        "overview": "Quando Mark Grayson eredita i superpoteri a 17 anni, si unisce a suo padre come uno dei più grandi supereroi della Terra. Tutti i suoi sogni sembrano essersi avverati, finché un evento scioccante non cambia tutto.",
+        "poster": "https://image.tmdb.org/t/p/w342/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
+        "runtime": 0,
+        "title": "INVINCIBLE",
+        "tmdb_id": 95557,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 6200,
+        "year": 2021
+      },
+      {
+        "genres": [
+          "Sci-Fi & Fantasy",
+          "Animazione",
+          "Dramma"
+        ],
+        "overview": "Anno 2015: un gigantesco essere denominato Angelo attacca la città di Neo Tokyo-3. Sconosciuta la sua provenienza, sconosciuto il suo scopo. Le armi convenzionali sembrano inutili. L'ultima speranza è rappresentata dal Progetto E dell'Agenzia Speciale Nerv, volto allo sviluppo de",
+        "poster": "https://image.tmdb.org/t/p/w342/AhtWPHqIT1cWdrKTZVDMZD4Ca4F.jpg",
+        "runtime": 0,
+        "title": "Neon Genesis Evangelion",
+        "tmdb_id": 890,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 2224,
+        "year": 1995
       }
     ],
     "tv:1408": [
@@ -6380,7 +6513,7 @@
         "tmdb_id": 598,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8700,
+        "vote_count": 8703,
         "year": 2002
       },
       {
@@ -6395,7 +6528,7 @@
         "tmdb_id": 423,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 10707,
+        "vote_count": 10710,
         "year": 2002
       },
       {
@@ -6411,7 +6544,7 @@
         "tmdb_id": 4607,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 5515,
+        "vote_count": 5516,
         "year": 2004
       },
       {
@@ -6427,7 +6560,7 @@
         "tmdb_id": 4057,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 4242,
+        "vote_count": 4243,
         "year": 2005
       },
       {
@@ -6443,7 +6576,7 @@
         "tmdb_id": 2288,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6311,
+        "vote_count": 6313,
         "year": 2005
       },
       {
@@ -6459,7 +6592,7 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8875,
+        "vote_count": 8876,
         "year": 2005
       },
       {
@@ -6473,7 +6606,7 @@
         "tmdb_id": 1416,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 11158,
+        "vote_count": 11159,
         "year": 2005
       }
     ],
@@ -6510,7 +6643,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -6527,7 +6660,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11651,
+        "vote_count": 11658,
         "year": 2013
       },
       {
@@ -6544,7 +6677,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -6578,7 +6711,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2659,
+        "vote_count": 2660,
         "year": 2009
       },
       {
@@ -6594,7 +6727,7 @@
         "tmdb_id": 31910,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 8882,
+        "vote_count": 8884,
         "year": 2007
       },
       {
@@ -6628,7 +6761,7 @@
         "tmdb_id": 236235,
         "type": "tv",
         "vote": 7.9,
-        "vote_count": 1101,
+        "vote_count": 1103,
         "year": 2024
       },
       {
@@ -6644,7 +6777,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27079,
+        "vote_count": 27091,
         "year": 2013
       },
       {
@@ -6660,7 +6793,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4532,
+        "vote_count": 4535,
         "year": 2023
       },
       {
@@ -6707,7 +6840,7 @@
         "tmdb_id": 113988,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 2991,
+        "vote_count": 2992,
         "year": 2022
       },
       {
@@ -6723,7 +6856,7 @@
         "tmdb_id": 661374,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 7477,
+        "vote_count": 7481,
         "year": 2022
       },
       {
@@ -6737,8 +6870,8 @@
         "title": "The Bear",
         "tmdb_id": 136315,
         "type": "tv",
-        "vote": 8.2,
-        "vote_count": 2081,
+        "vote": 8.1,
+        "vote_count": 2084,
         "year": 2022
       }
     ],
@@ -6756,7 +6889,7 @@
         "tmdb_id": 680,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31478,
+        "vote_count": 31489,
         "year": 1994
       },
       {
@@ -6772,7 +6905,7 @@
         "tmdb_id": 13,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31043,
+        "vote_count": 31052,
         "year": 1994
       },
       {
@@ -6804,7 +6937,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20932,
+        "vote_count": 20938,
         "year": 1995
       },
       {
@@ -6842,23 +6975,6 @@
       },
       {
         "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
-      },
-      {
-        "genres": [
           "Action & Adventure",
           "Animazione",
           "Commedia",
@@ -6873,8 +6989,24 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
+      },
+      {
+        "genres": [
+          "Action & Adventure",
+          "Commedia",
+          "Animazione"
+        ],
+        "overview": "Un ragazzo con un cappello di paglia e dal corpo interamente fatto di gomma parte per l'avventura con un unico sogno: diventare il Re dei pirati. Ma per farlo, come prima cosa dovrà raggruppare una valida ciurma...",
+        "poster": "https://image.tmdb.org/t/p/w342/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
+        "runtime": 0,
+        "title": "One Piece",
+        "tmdb_id": 37854,
+        "type": "tv",
+        "vote": 8.8,
+        "vote_count": 5682,
+        "year": 1999
       }
     ],
     "tv:19885": [
@@ -6892,7 +7024,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8044,
+        "vote_count": 8047,
         "year": 2017
       },
       {
@@ -6908,7 +7040,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5077,
+        "vote_count": 5080,
         "year": 2008
       },
       {
@@ -6924,7 +7056,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4204,
+        "vote_count": 4205,
         "year": 2018
       },
       {
@@ -6956,7 +7088,7 @@
         "tmdb_id": 69050,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13840,
+        "vote_count": 13841,
         "year": 2017
       },
       {
@@ -6972,7 +7104,7 @@
         "tmdb_id": 4057,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 4242,
+        "vote_count": 4243,
         "year": 2005
       },
       {
@@ -6988,7 +7120,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4433,
+        "vote_count": 4434,
         "year": 1999
       },
       {
@@ -7004,7 +7136,7 @@
         "tmdb_id": 1405,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 6093,
+        "vote_count": 6097,
         "year": 2006
       }
     ],
@@ -7022,7 +7154,7 @@
         "tmdb_id": 31910,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 8882,
+        "vote_count": 8884,
         "year": 2007
       },
       {
@@ -7039,7 +7171,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -7091,7 +7223,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -7108,7 +7240,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2659,
+        "vote_count": 2660,
         "year": 2009
       },
       {
@@ -7124,7 +7256,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7868,
+        "vote_count": 7869,
         "year": 2013
       },
       {
@@ -7140,28 +7272,11 @@
         "tmdb_id": 114410,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2403,
+        "vote_count": 2404,
         "year": 2022
       }
     ],
     "tv:276161": [
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
-      },
       {
         "genres": [
           "Dramma",
@@ -7191,8 +7306,25 @@
         "tmdb_id": 77169,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 7078,
+        "vote_count": 7080,
         "year": 2018
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Dramma",
+          "Action & Adventure"
+        ],
+        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
+        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
+        "runtime": 0,
+        "title": "Hajime no Ippo",
+        "tmdb_id": 42705,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1254,
+        "year": 2000
       },
       {
         "genres": [
@@ -7207,7 +7339,7 @@
         "tmdb_id": 224372,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 1317,
+        "vote_count": 1318,
         "year": 2026
       },
       {
@@ -7223,7 +7355,7 @@
         "tmdb_id": 202555,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 1200,
+        "vote_count": 1202,
         "year": 2025
       },
       {
@@ -7256,7 +7388,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -7291,7 +7423,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2659,
+        "vote_count": 2660,
         "year": 2009
       },
       {
@@ -7324,7 +7456,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -7376,7 +7508,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -7392,7 +7524,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7868,
+        "vote_count": 7869,
         "year": 2013
       },
       {
@@ -7408,7 +7540,7 @@
         "tmdb_id": 114410,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2403,
+        "vote_count": 2404,
         "year": 2022
       }
     ],
@@ -7427,7 +7559,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -7444,7 +7576,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1048,
+        "vote_count": 1050,
         "year": 2023
       },
       {
@@ -7460,7 +7592,7 @@
         "tmdb_id": 31910,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 8882,
+        "vote_count": 8884,
         "year": 2007
       },
       {
@@ -7495,7 +7627,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -7512,7 +7644,7 @@
         "tmdb_id": 31132,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2353,
+        "vote_count": 2354,
         "year": 2010
       },
       {
@@ -7528,7 +7660,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18430,
+        "vote_count": 18432,
         "year": 2010
       },
       {
@@ -7563,7 +7695,7 @@
         "tmdb_id": 42705,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 1253,
+        "vote_count": 1254,
         "year": 2000
       },
       {
@@ -7599,7 +7731,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -7633,7 +7765,7 @@
         "tmdb_id": 92685,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 1867,
+        "vote_count": 1868,
         "year": 2020
       },
       {
@@ -7650,7 +7782,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11651,
+        "vote_count": 11658,
         "year": 2013
       },
       {
@@ -7667,7 +7799,7 @@
         "tmdb_id": 31132,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2353,
+        "vote_count": 2354,
         "year": 2010
       },
       {
@@ -7705,7 +7837,7 @@
         "tmdb_id": 61617,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1872,
+        "vote_count": 1873,
         "year": 2014
       },
       {
@@ -7723,7 +7855,7 @@
         "tmdb_id": 92685,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 1867,
+        "vote_count": 1868,
         "year": 2020
       },
       {
@@ -7758,7 +7890,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11651,
+        "vote_count": 11658,
         "year": 2013
       },
       {
@@ -7792,7 +7924,7 @@
         "tmdb_id": 31132,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2353,
+        "vote_count": 2354,
         "year": 2010
       },
       {
@@ -7824,144 +7956,8 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7868,
+        "vote_count": 7869,
         "year": 2013
-      }
-    ],
-    "tv:42705": [
-      {
-        "genres": [
-          "Action & Adventure",
-          "Commedia",
-          "Animazione"
-        ],
-        "overview": "Un ragazzo con un cappello di paglia e dal corpo interamente fatto di gomma parte per l'avventura con un unico sogno: diventare il Re dei pirati. Ma per farlo, come prima cosa dovrà raggruppare una valida ciurma...",
-        "poster": "https://image.tmdb.org/t/p/w342/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
-        "runtime": 0,
-        "title": "One Piece",
-        "tmdb_id": 37854,
-        "type": "tv",
-        "vote": 8.8,
-        "vote_count": 5681,
-        "year": 1999
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
-        "poster": "https://image.tmdb.org/t/p/w342/dSJ7jHhmfnrcNrEJVmH6uW9TdLz.jpg",
-        "runtime": 0,
-        "title": "Tokyo Godfathers",
-        "tmdb_id": 13398,
-        "type": "movie",
-        "vote": 7.9,
-        "vote_count": 1605,
-        "year": 2003
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Sci-Fi & Fantasy",
-          "Action & Adventure"
-        ],
-        "overview": "Quando Mark Grayson eredita i superpoteri a 17 anni, si unisce a suo padre come uno dei più grandi supereroi della Terra. Tutti i suoi sogni sembrano essersi avverati, finché un evento scioccante non cambia tutto.",
-        "poster": "https://image.tmdb.org/t/p/w342/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
-        "runtime": 0,
-        "title": "INVINCIBLE",
-        "tmdb_id": 95557,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 6197,
-        "year": 2021
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma"
-        ],
-        "overview": "Dopo aver assistito a una partita di pallavolo, il giovane Shouyou Hinata si pone come personale obiettivo di diventare \"Il piccolo Gigante\" di quello sport. Entrato nel club di pallavolo della sua scuola media, affronta insieme alla squadra il torneo interscolastico ma lui e i s",
-        "poster": "https://image.tmdb.org/t/p/w342/2SYVA8CA0E65DRFXEg34QpUYUu3.jpg",
-        "runtime": 0,
-        "title": "Haikyu!! L'asso del volley",
-        "tmdb_id": 60863,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 1577,
-        "year": 2014
-      },
-      {
-        "genres": [
-          "Commedia",
-          "Action & Adventure",
-          "Animazione",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Tornati in Giappone dopo un allenamento in Cina, Ranma Saotome e suo padre Genma vengono ospitati dalla famiglia Tendo per unire le rispettive scuole di arti marziali. Qui il ragazzo scopre di dover sposare la giovane Akane, ma la convivenza viene stravolta da un bizzarro segreto",
-        "poster": "https://image.tmdb.org/t/p/w342/6LmWAQFMD2j8gTUGgmD8vq7xxyA.jpg",
-        "runtime": 0,
-        "title": "Ranma ½",
-        "tmdb_id": 57706,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 1562,
-        "year": 1989
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Animazione",
-          "Commedia",
-          "Famiglia",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "I due fratelli gemelli Diper e Mable Pines decidono di trascorrere l'estate presso l'ostello del loro vecchio prozio Stan, nella bizzarra ed enigmatica cittadina di Gravity Falls. Ben presto, le vacanze dei fratelli Pines prendono una piega inaspettata, trasformandosi in continue",
-        "poster": "https://image.tmdb.org/t/p/w342/qwi3p6PzKfQZ4YXBzv3CP5pO2dE.jpg",
-        "runtime": 0,
-        "title": "Gravity Falls",
-        "tmdb_id": 40075,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 3680,
-        "year": 2012
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Action & Adventure",
-          "Sci-Fi & Fantasy",
-          "Dramma"
-        ],
-        "overview": "I fratelli Edward e Alphonse Elric sono due giovani alchimisti. Decisi a trovare un modo per riappropriarsi dei loro corpi originali, saranno costretti a mettere alla prova il loro legame e i loro desideri più e più volte, giungendo a conoscenza di nuovi procedimenti alchemici ed",
-        "poster": "https://image.tmdb.org/t/p/w342/vIkH7fUQf8Olo8Apq56FQLGDXOo.jpg",
-        "runtime": 0,
-        "title": "Fullmetal Alchemist: Brotherhood",
-        "tmdb_id": 31911,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 2659,
-        "year": 2009
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Quando il rispetto viene meno nelle scuole, ispettori fuori dagli schemi arrivano per ristabilire l'ordine con lezioni incisive e concrete che non si trovano nei libri di testo.",
-        "poster": "https://image.tmdb.org/t/p/w342/44iAuz8HkEDCOxjBmF4oogaXjnI.jpg",
-        "runtime": 0,
-        "title": "Lezioni vere",
-        "tmdb_id": 276161,
-        "type": "tv",
-        "vote": 9.3,
-        "vote_count": 1039,
-        "year": 2026
       }
     ],
     "tv:45790": [
@@ -7981,7 +7977,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -7997,7 +7993,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7868,
+        "vote_count": 7869,
         "year": 2013
       },
       {
@@ -8014,7 +8010,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2659,
+        "vote_count": 2660,
         "year": 2009
       },
       {
@@ -8031,7 +8027,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11651,
+        "vote_count": 11658,
         "year": 2013
       },
       {
@@ -8064,7 +8060,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -8097,7 +8093,7 @@
         "tmdb_id": 31910,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 8882,
+        "vote_count": 8884,
         "year": 2007
       }
     ],
@@ -8118,7 +8114,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -8136,7 +8132,7 @@
         "tmdb_id": 92685,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 1867,
+        "vote_count": 1868,
         "year": 2020
       },
       {
@@ -8153,7 +8149,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11651,
+        "vote_count": 11658,
         "year": 2013
       },
       {
@@ -8170,7 +8166,7 @@
         "tmdb_id": 31132,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2353,
+        "vote_count": 2354,
         "year": 2010
       },
       {
@@ -8221,7 +8217,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -8257,25 +8253,8 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24273,
+        "vote_count": 24280,
         "year": 2015
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1253,
-        "year": 2000
       },
       {
         "genres": [
@@ -8329,6 +8308,23 @@
       },
       {
         "genres": [
+          "Animazione",
+          "Commedia",
+          "Dramma",
+          "Action & Adventure"
+        ],
+        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
+        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
+        "runtime": 0,
+        "title": "Hajime no Ippo",
+        "tmdb_id": 42705,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1254,
+        "year": 2000
+      },
+      {
+        "genres": [
           "Action & Adventure",
           "Animazione",
           "Commedia",
@@ -8343,7 +8339,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3680,
+        "vote_count": 3681,
         "year": 2012
       },
       {
@@ -8359,7 +8355,7 @@
         "tmdb_id": 378064,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 4813,
+        "vote_count": 4814,
         "year": 2016
       },
       {
@@ -8375,7 +8371,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13266,
+        "vote_count": 13269,
         "year": 2016
       }
     ],
@@ -8393,7 +8389,7 @@
         "tmdb_id": 69050,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13840,
+        "vote_count": 13841,
         "year": 2017
       },
       {
@@ -8425,7 +8421,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4204,
+        "vote_count": 4205,
         "year": 2018
       },
       {
@@ -8457,7 +8453,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13101,
+        "vote_count": 13102,
         "year": 2021
       },
       {
@@ -8473,7 +8469,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6931,
+        "vote_count": 6935,
         "year": 2010
       },
       {
@@ -8489,7 +8485,7 @@
         "tmdb_id": 60708,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 3870,
+        "vote_count": 3871,
         "year": 2014
       },
       {
@@ -8524,7 +8520,7 @@
         "tmdb_id": 8587,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 20510,
+        "vote_count": 20517,
         "year": 1994
       },
       {
@@ -8540,7 +8536,7 @@
         "tmdb_id": 85077,
         "type": "tv",
         "vote": 8.9,
-        "vote_count": 1099,
+        "vote_count": 1100,
         "year": 2019
       },
       {
@@ -8558,7 +8554,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24273,
+        "vote_count": 24280,
         "year": 2015
       },
       {
@@ -8590,7 +8586,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19849,
+        "vote_count": 19852,
         "year": 2017
       },
       {
@@ -8607,7 +8603,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8044,
+        "vote_count": 8047,
         "year": 2017
       },
       {
@@ -8623,7 +8619,7 @@
         "tmdb_id": 378064,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 4813,
+        "vote_count": 4814,
         "year": 2016
       },
       {
@@ -8639,7 +8635,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13266,
+        "vote_count": 13269,
         "year": 2016
       }
     ],
@@ -8658,7 +8654,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8044,
+        "vote_count": 8047,
         "year": 2017
       },
       {
@@ -8674,7 +8670,7 @@
         "tmdb_id": 69050,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13840,
+        "vote_count": 13841,
         "year": 2017
       },
       {
@@ -8690,7 +8686,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4204,
+        "vote_count": 4205,
         "year": 2018
       },
       {
@@ -8722,7 +8718,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6931,
+        "vote_count": 6935,
         "year": 2010
       },
       {
@@ -8738,7 +8734,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 2996,
+        "vote_count": 2999,
         "year": 2022
       },
       {
@@ -8753,7 +8749,7 @@
         "tmdb_id": 598,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8700,
+        "vote_count": 8703,
         "year": 2002
       },
       {
@@ -8787,7 +8783,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -8802,7 +8798,7 @@
         "tmdb_id": 76479,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13745,
+        "vote_count": 13752,
         "year": 2019
       },
       {
@@ -8818,7 +8814,7 @@
         "tmdb_id": 75006,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 10244,
+        "vote_count": 10245,
         "year": 2019
       },
       {
@@ -8833,7 +8829,7 @@
         "tmdb_id": 71912,
         "type": "tv",
         "vote": 7.9,
-        "vote_count": 7065,
+        "vote_count": 7067,
         "year": 2019
       },
       {
@@ -8883,7 +8879,7 @@
         "tmdb_id": 114410,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2403,
+        "vote_count": 2404,
         "year": 2022
       },
       {
@@ -8899,7 +8895,7 @@
         "tmdb_id": 95479,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 4766,
+        "vote_count": 4768,
         "year": 2020
       }
     ],
@@ -8933,7 +8929,7 @@
         "tmdb_id": 114410,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2403,
+        "vote_count": 2404,
         "year": 2022
       },
       {
@@ -8950,7 +8946,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -8966,7 +8962,7 @@
         "tmdb_id": 94997,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 7369,
+        "vote_count": 7370,
         "year": 2022
       },
       {
@@ -8982,7 +8978,7 @@
         "tmdb_id": 92749,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 3832,
+        "vote_count": 3834,
         "year": 2022
       },
       {
@@ -8998,7 +8994,7 @@
         "tmdb_id": 90802,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 2826,
+        "vote_count": 2827,
         "year": 2022
       },
       {
@@ -9048,7 +9044,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -9064,7 +9060,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13101,
+        "vote_count": 13102,
         "year": 2021
       },
       {
@@ -9127,7 +9123,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3187,
+        "vote_count": 3191,
         "year": 2022
       },
       {
@@ -9143,7 +9139,7 @@
         "tmdb_id": 94997,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 7369,
+        "vote_count": 7370,
         "year": 2022
       },
       {
@@ -9159,7 +9155,7 @@
         "tmdb_id": 90802,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 2826,
+        "vote_count": 2827,
         "year": 2022
       }
     ],
@@ -9193,7 +9189,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3187,
+        "vote_count": 3191,
         "year": 2022
       },
       {
@@ -9242,7 +9238,7 @@
         "tmdb_id": 124364,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 4505,
+        "vote_count": 4508,
         "year": 2022
       },
       {
@@ -9258,7 +9254,7 @@
         "tmdb_id": 83659,
         "type": "tv",
         "vote": 7.4,
-        "vote_count": 1111,
+        "vote_count": 1113,
         "year": 2022
       },
       {
@@ -9275,7 +9271,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8044,
+        "vote_count": 8047,
         "year": 2017
       },
       {
@@ -9307,7 +9303,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5968,
+        "vote_count": 5972,
         "year": 2020
       },
       {
@@ -9324,7 +9320,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -9340,7 +9336,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13101,
+        "vote_count": 13102,
         "year": 2021
       },
       {
@@ -9355,7 +9351,7 @@
         "tmdb_id": 84958,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 12968,
+        "vote_count": 12970,
         "year": 2021
       },
       {
@@ -9370,7 +9366,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19849,
+        "vote_count": 19852,
         "year": 2017
       },
       {
@@ -9402,7 +9398,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8044,
+        "vote_count": 8047,
         "year": 2017
       },
       {
@@ -9416,7 +9412,7 @@
         "tmdb_id": 87108,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 8627,
+        "vote_count": 8634,
         "year": 2019
       }
     ],
@@ -9435,7 +9431,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -9449,7 +9445,7 @@
         "tmdb_id": 85552,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 11190,
+        "vote_count": 11193,
         "year": 2019
       },
       {
@@ -9465,7 +9461,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13101,
+        "vote_count": 13102,
         "year": 2021
       },
       {
@@ -9480,7 +9476,7 @@
         "tmdb_id": 84958,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 12968,
+        "vote_count": 12970,
         "year": 2021
       },
       {
@@ -9495,7 +9491,7 @@
         "tmdb_id": 664280,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 486,
+        "vote_count": 487,
         "year": 2020
       },
       {
@@ -9527,7 +9523,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 2996,
+        "vote_count": 2999,
         "year": 2022
       },
       {
@@ -9542,7 +9538,7 @@
         "tmdb_id": 361743,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 12012,
+        "vote_count": 12020,
         "year": 2022
       }
     ],
@@ -9561,7 +9557,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -9578,7 +9574,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2659,
+        "vote_count": 2660,
         "year": 2009
       },
       {
@@ -9612,7 +9608,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1048,
+        "vote_count": 1050,
         "year": 2023
       },
       {
@@ -9628,7 +9624,7 @@
         "tmdb_id": 8587,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 20510,
+        "vote_count": 20517,
         "year": 1994
       },
       {
@@ -9660,7 +9656,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13101,
+        "vote_count": 13102,
         "year": 2021
       },
       {
@@ -9675,7 +9671,7 @@
         "tmdb_id": 84958,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 12968,
+        "vote_count": 12970,
         "year": 2021
       }
     ],
@@ -9694,7 +9690,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2659,
+        "vote_count": 2660,
         "year": 2009
       },
       {
@@ -9711,7 +9707,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1048,
+        "vote_count": 1050,
         "year": 2023
       },
       {
@@ -9743,7 +9739,7 @@
         "tmdb_id": 114410,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2403,
+        "vote_count": 2404,
         "year": 2022
       },
       {
@@ -9759,7 +9755,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6369,
+        "vote_count": 6371,
         "year": 2021
       },
       {
@@ -9775,7 +9771,7 @@
         "tmdb_id": 91363,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4791,
+        "vote_count": 4792,
         "year": 2021
       },
       {
@@ -9791,7 +9787,7 @@
         "tmdb_id": 95479,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 4766,
+        "vote_count": 4768,
         "year": 2020
       },
       {
@@ -9807,7 +9803,7 @@
         "tmdb_id": 94997,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 7369,
+        "vote_count": 7370,
         "year": 2022
       }
     ],
@@ -9826,7 +9822,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6197,
+        "vote_count": 6200,
         "year": 2021
       },
       {
@@ -9842,7 +9838,7 @@
         "tmdb_id": 94997,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 7369,
+        "vote_count": 7370,
         "year": 2022
       },
       {
@@ -9858,7 +9854,7 @@
         "tmdb_id": 90802,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 2826,
+        "vote_count": 2827,
         "year": 2022
       },
       {
@@ -9908,7 +9904,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1048,
+        "vote_count": 1050,
         "year": 2023
       },
       {
@@ -9924,7 +9920,7 @@
         "tmdb_id": 205715,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 1692,
+        "vote_count": 1693,
         "year": 2023
       },
       {
@@ -9961,8 +9957,8 @@
           "title": "Obsession",
           "tmdb_id": 1339713,
           "type": "movie",
-          "vote": 8.2,
-          "vote_count": 6887,
+          "vote": 8.1,
+          "vote_count": 6898,
           "year": 2026
         },
         {
@@ -9977,7 +9973,7 @@
           "tmdb_id": 361743,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 12012,
+          "vote_count": 12020,
           "year": 2022
         },
         {
@@ -9995,7 +9991,7 @@
           "tmdb_id": 315162,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 9445,
+          "vote_count": 9449,
           "year": 2022
         },
         {
@@ -10010,8 +10006,24 @@
           "tmdb_id": 693134,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 9144,
+          "vote_count": 9154,
           "year": 2024
+        },
+        {
+          "genres": [
+            "Dramma",
+            "Storia",
+            "Guerra"
+          ],
+          "overview": "La storia del ruolo di J. Robert Oppenheimer, i cui studi condussero alle scoperte legate alla bomba atomica, con il conseguente utilizzo durante le stragi di Hiroshima e Nagasaki durante la Seconda Guerra Mondiale.",
+          "poster": "https://image.tmdb.org/t/p/w342/fRtaxfyynWMJI6DhejyA6JOzVTB.jpg",
+          "runtime": 189,
+          "title": "Oppenheimer",
+          "tmdb_id": 872585,
+          "type": "movie",
+          "vote": 8.0,
+          "vote_count": 13067,
+          "year": 2023
         },
         {
           "genres": [
@@ -10027,24 +10039,8 @@
           "tmdb_id": 980431,
           "type": "movie",
           "vote": 8.9,
-          "vote_count": 1496,
+          "vote_count": 1501,
           "year": 2026
-        },
-        {
-          "genres": [
-            "Dramma",
-            "Storia",
-            "Guerra"
-          ],
-          "overview": "La storia del ruolo di J. Robert Oppenheimer, i cui studi condussero alle scoperte legate alla bomba atomica, con il conseguente utilizzo durante le stragi di Hiroshima e Nagasaki durante la Seconda Guerra Mondiale.",
-          "poster": "https://image.tmdb.org/t/p/w342/fRtaxfyynWMJI6DhejyA6JOzVTB.jpg",
-          "runtime": 189,
-          "title": "Oppenheimer",
-          "tmdb_id": 872585,
-          "type": "movie",
-          "vote": 8.0,
-          "vote_count": 13061,
-          "year": 2023
         },
         {
           "genres": [
@@ -10090,7 +10086,7 @@
           "tmdb_id": 687163,
           "type": "movie",
           "vote": 8.6,
-          "vote_count": 9155,
+          "vote_count": 9167,
           "year": 2026
         },
         {
@@ -10106,7 +10102,7 @@
           "tmdb_id": 969681,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 7371,
+          "vote_count": 7385,
           "year": 2026
         }
       ],
@@ -10129,7 +10125,7 @@
           "tmdb_id": 378064,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 4813,
+          "vote_count": 4814,
           "year": 2016
         },
         {
@@ -10160,7 +10156,7 @@
           "tmdb_id": 10494,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 3475,
+          "vote_count": 3478,
           "year": 1998
         },
         {
@@ -10242,7 +10238,7 @@
           "tmdb_id": 466420,
           "type": "movie",
           "vote": 7.4,
-          "vote_count": 4532,
+          "vote_count": 4535,
           "year": 2023
         },
         {
@@ -10258,7 +10254,7 @@
           "tmdb_id": 866398,
           "type": "movie",
           "vote": 7.3,
-          "vote_count": 4766,
+          "vote_count": 4769,
           "year": 2024
         },
         {
@@ -10305,7 +10301,7 @@
           "tmdb_id": 664280,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 486,
+          "vote_count": 487,
           "year": 2020
         }
       ],
@@ -10328,7 +10324,7 @@
           "tmdb_id": 1429,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 7868,
+          "vote_count": 7869,
           "year": 2013
         },
         {
@@ -10345,7 +10341,7 @@
           "tmdb_id": 95557,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 6197,
+          "vote_count": 6200,
           "year": 2021
         },
         {
@@ -10360,8 +10356,24 @@
           "tmdb_id": 82856,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 11447,
+          "vote_count": 11450,
           "year": 2019
+        },
+        {
+          "genres": [
+            "Crime",
+            "Dramma",
+            "Mistero"
+          ],
+          "overview": "La serie è un libero adattamento dei romanzi e dei racconti di Sir Arthur Conan Doyle e vede come protagonista il detective Sherlock Holmes, affiancato dal suo amico e assistente, il dottor John Watson. Le avventure dei due si svolgono però nella Londra odierna, e non in quella p",
+          "poster": "https://image.tmdb.org/t/p/w342/3BR7M4QGfX9Z0QhHtXBJ7SnBJU6.jpg",
+          "runtime": 0,
+          "title": "Sherlock",
+          "tmdb_id": 19885,
+          "type": "tv",
+          "vote": 8.5,
+          "vote_count": 6935,
+          "year": 2010
         },
         {
           "genres": [
@@ -10382,22 +10394,6 @@
           "genres": [
             "Crime",
             "Dramma",
-            "Mistero"
-          ],
-          "overview": "La serie è un libero adattamento dei romanzi e dei racconti di Sir Arthur Conan Doyle e vede come protagonista il detective Sherlock Holmes, affiancato dal suo amico e assistente, il dottor John Watson. Le avventure dei due si svolgono però nella Londra odierna, e non in quella p",
-          "poster": "https://image.tmdb.org/t/p/w342/3BR7M4QGfX9Z0QhHtXBJ7SnBJU6.jpg",
-          "runtime": 0,
-          "title": "Sherlock",
-          "tmdb_id": 19885,
-          "type": "tv",
-          "vote": 8.5,
-          "vote_count": 6931,
-          "year": 2010
-        },
-        {
-          "genres": [
-            "Crime",
-            "Dramma",
             "Sci-Fi & Fantasy",
             "Mistero"
           ],
@@ -10408,7 +10404,7 @@
           "tmdb_id": 70523,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 8044,
+          "vote_count": 8047,
           "year": 2017
         },
         {
@@ -10423,7 +10419,7 @@
           "tmdb_id": 71446,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 19849,
+          "vote_count": 19852,
           "year": 2017
         },
         {
@@ -10437,7 +10433,7 @@
           "tmdb_id": 85552,
           "type": "tv",
           "vote": 8.3,
-          "vote_count": 11190,
+          "vote_count": 11193,
           "year": 2019
         },
         {
@@ -10452,7 +10448,7 @@
           "tmdb_id": 84958,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 12968,
+          "vote_count": 12970,
           "year": 2021
         },
         {
@@ -10468,7 +10464,7 @@
           "tmdb_id": 85271,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 13101,
+          "vote_count": 13102,
           "year": 2021
         },
         {
@@ -10482,7 +10478,7 @@
           "tmdb_id": 87739,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 5968,
+          "vote_count": 5972,
           "year": 2020
         },
         {
@@ -10501,7 +10497,7 @@
           "tmdb_id": 40075,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 3680,
+          "vote_count": 3681,
           "year": 2012
         }
       ],
@@ -10525,24 +10521,8 @@
           "tmdb_id": 31911,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 2659,
+          "vote_count": 2660,
           "year": 2009
-        },
-        {
-          "genres": [
-            "Action & Adventure",
-            "Commedia",
-            "Animazione"
-          ],
-          "overview": "Un ragazzo con un cappello di paglia e dal corpo interamente fatto di gomma parte per l'avventura con un unico sogno: diventare il Re dei pirati. Ma per farlo, come prima cosa dovrà raggruppare una valida ciurma...",
-          "poster": "https://image.tmdb.org/t/p/w342/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
-          "runtime": 0,
-          "title": "One Piece",
-          "tmdb_id": 37854,
-          "type": "tv",
-          "vote": 8.8,
-          "vote_count": 5681,
-          "year": 1999
         },
         {
           "genres": [
@@ -10558,7 +10538,7 @@
           "tmdb_id": 129,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 19351,
+          "vote_count": 19355,
           "year": 2001
         },
         {
@@ -10574,7 +10554,7 @@
           "tmdb_id": 114410,
           "type": "tv",
           "vote": 8.5,
-          "vote_count": 2403,
+          "vote_count": 2404,
           "year": 2022
         },
         {
@@ -10622,8 +10602,24 @@
           "tmdb_id": 372058,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 13266,
+          "vote_count": 13269,
           "year": 2016
+        },
+        {
+          "genres": [
+            "Action & Adventure",
+            "Commedia",
+            "Animazione"
+          ],
+          "overview": "Un ragazzo con un cappello di paglia e dal corpo interamente fatto di gomma parte per l'avventura con un unico sogno: diventare il Re dei pirati. Ma per farlo, come prima cosa dovrà raggruppare una valida ciurma...",
+          "poster": "https://image.tmdb.org/t/p/w342/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
+          "runtime": 0,
+          "title": "One Piece",
+          "tmdb_id": 37854,
+          "type": "tv",
+          "vote": 8.8,
+          "vote_count": 5682,
+          "year": 1999
         },
         {
           "genres": [
@@ -10654,7 +10650,7 @@
           "tmdb_id": 31910,
           "type": "tv",
           "vote": 8.5,
-          "vote_count": 8882,
+          "vote_count": 8884,
           "year": 2007
         },
         {
@@ -10670,8 +10666,8 @@
           "title": "Chainsaw Man: La storia di Reze",
           "tmdb_id": 1218925,
           "type": "movie",
-          "vote": 8.6,
-          "vote_count": 1355,
+          "vote": 8.5,
+          "vote_count": 1357,
           "year": 2025
         },
         {
@@ -10720,25 +10716,24 @@
           "tmdb_id": 4935,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 11742,
+          "vote_count": 11744,
           "year": 2004
         },
         {
           "genres": [
             "Animazione",
-            "Commedia",
-            "Dramma",
-            "Action & Adventure"
+            "Mistero",
+            "Sci-Fi & Fantasy"
           ],
-          "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-          "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
+          "overview": "Uno studente delle scuole superiori che trova un quaderno dai poteri soprannaturali chiamato Death Note, gettato sulla Terra dallo shinigami Ryuk. L'oggetto dona all'utilizzatore il potere di uccidere chiunque, semplicemente scrivendo il suo nome sul quaderno mentre ci si raffigu",
+          "poster": "https://image.tmdb.org/t/p/w342/iigTJJskR1PcjjXqxdyJwVB3BoU.jpg",
           "runtime": 0,
-          "title": "Hajime no Ippo",
-          "tmdb_id": 42705,
+          "title": "Death Note",
+          "tmdb_id": 13916,
           "type": "tv",
-          "vote": 8.7,
-          "vote_count": 1253,
-          "year": 2000
+          "vote": 8.6,
+          "vote_count": 5313,
+          "year": 2006
         }
       ],
       "subtitle": "Animazione giapponese dal catalogo Bobo; lingua del player da verificare",
@@ -10758,7 +10753,7 @@
           "tmdb_id": 389,
           "type": "movie",
           "vote": 8.6,
-          "vote_count": 10677,
+          "vote_count": 10682,
           "year": 1957
         },
         {
@@ -10775,7 +10770,7 @@
           "tmdb_id": 324857,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 18375,
+          "vote_count": 18385,
           "year": 2018
         },
         {
@@ -10805,7 +10800,7 @@
           "tmdb_id": 1408,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 8089,
+          "vote_count": 8092,
           "year": 2004
         },
         {
@@ -10819,7 +10814,7 @@
           "tmdb_id": 429,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 10211,
+          "vote_count": 10214,
           "year": 1966
         },
         {
@@ -10835,7 +10830,7 @@
           "tmdb_id": 539,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 11516,
+          "vote_count": 11520,
           "year": 1960
         },
         {
@@ -10850,7 +10845,7 @@
           "tmdb_id": 603,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 29430,
+          "vote_count": 29441,
           "year": 1999
         },
         {
@@ -10866,7 +10861,7 @@
           "tmdb_id": 299536,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 33563,
+          "vote_count": 33574,
           "year": 2018
         },
         {
@@ -10880,7 +10875,7 @@
           "tmdb_id": 73,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 13211,
+          "vote_count": 13216,
           "year": 1998
         },
         {
@@ -10895,7 +10890,7 @@
           "tmdb_id": 77338,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 19163,
+          "vote_count": 19168,
           "year": 2011
         },
         {
@@ -10909,7 +10904,7 @@
           "tmdb_id": 1668,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 9668,
+          "vote_count": 9673,
           "year": 1994
         },
         {
@@ -10924,7 +10919,7 @@
           "tmdb_id": 423,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 10707,
+          "vote_count": 10710,
           "year": 2002
         }
       ],
@@ -10947,7 +10942,7 @@
           "tmdb_id": 8587,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 20510,
+          "vote_count": 20517,
           "year": 1994
         },
         {
@@ -10962,7 +10957,7 @@
           "tmdb_id": 598,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 8700,
+          "vote_count": 8703,
           "year": 2002
         },
         {
@@ -10976,7 +10971,7 @@
           "tmdb_id": 207,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 13279,
+          "vote_count": 13283,
           "year": 1989
         },
         {
@@ -10992,7 +10987,7 @@
           "tmdb_id": 98,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 22005,
+          "vote_count": 22014,
           "year": 2000
         },
         {
@@ -11008,7 +11003,7 @@
           "tmdb_id": 16869,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 25302,
+          "vote_count": 25313,
           "year": 2009
         },
         {
@@ -11023,7 +11018,7 @@
           "tmdb_id": 68718,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 29099,
+          "vote_count": 29111,
           "year": 2012
         },
         {
@@ -11039,7 +11034,7 @@
           "tmdb_id": 11,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 23277,
+          "vote_count": 23285,
           "year": 1977
         },
         {
@@ -11055,7 +11050,7 @@
           "tmdb_id": 11324,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 26951,
+          "vote_count": 26962,
           "year": 2010
         },
         {
@@ -11070,7 +11065,7 @@
           "tmdb_id": 694,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 19794,
+          "vote_count": 19801,
           "year": 1980
         },
         {
@@ -11085,7 +11080,7 @@
           "tmdb_id": 37165,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 21356,
+          "vote_count": 21365,
           "year": 1998
         },
         {
@@ -11101,7 +11096,7 @@
           "tmdb_id": 10681,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 21299,
+          "vote_count": 21308,
           "year": 2008
         },
         {
@@ -11117,7 +11112,7 @@
           "tmdb_id": 24428,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 40572,
+          "vote_count": 40586,
           "year": 2012
         }
       ],
@@ -11140,7 +11135,7 @@
           "tmdb_id": 1368337,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 5839,
+          "vote_count": 5853,
           "year": 2026
         },
         {
@@ -11156,7 +11151,7 @@
           "tmdb_id": 153312,
           "type": "tv",
           "vote": 8.3,
-          "vote_count": 2996,
+          "vote_count": 2999,
           "year": 2022
         },
         {
@@ -11170,7 +11165,7 @@
           "tmdb_id": 1765072,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 407,
+          "vote_count": 418,
           "year": 2026
         },
         {
@@ -11185,7 +11180,7 @@
           "tmdb_id": 84773,
           "type": "tv",
           "vote": 7.2,
-          "vote_count": 4195,
+          "vote_count": 4197,
           "year": 2022
         }
       ],
