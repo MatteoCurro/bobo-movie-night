@@ -198,8 +198,8 @@
         "tv:42009",
         "tv:81356",
         "tv:67915",
-        "tv:77169",
         "tv:62560",
+        "tv:77169",
         "tv:37680",
         "tv:44217",
         "tv:46648",
@@ -213,18 +213,19 @@
         "tv:42705",
         "tv:13916",
         "tv:209867",
-        "movie:128",
         "tv:95479",
-        "tv:46260",
+        "movie:128",
         "movie:1311031",
         "tv:42573",
+        "tv:46260",
+        "movie:101",
         "tv:2316",
-        "movie:354912",
         "tv:1396",
+        "movie:354912",
         "tv:4613",
         "tv:18165",
-        "tv:1622",
         "tv:1398",
+        "tv:1622",
         "movie:475557",
         "movie:567",
         "tv:1416",
@@ -238,11 +239,11 @@
         "movie:329",
         "movie:205596",
         "movie:24",
-        "movie:14160",
         "movie:238",
+        "movie:14160",
         "movie:118340",
-        "movie:671",
         "movie:1339713",
+        "tv:124364",
         "movie:1368337",
         "movie:791523",
         "tv:84773",
@@ -259,6 +260,17 @@
       ],
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-29",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:101": {
+      "categories": [
+        "cinephiles"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -491,7 +503,8 @@
     },
     "movie:12445": {
       "categories": [
-        "cinephiles"
+        "cinephiles",
+        "classics"
       ],
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-09",
@@ -1723,11 +1736,12 @@
         "new"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-09",
       "sources": [
         "streaming-observation",
         "bobo-editorial",
-        "tmdb-vote-count"
+        "tmdb-vote-count",
+        "tmdb-trending"
       ]
     },
     "tv:126308": {
