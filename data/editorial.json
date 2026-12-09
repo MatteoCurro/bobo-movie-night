@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:44:46+00:00",
+  "generated_at": "2026-12-09T00:44:27+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -49,8 +49,22 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 21996,
+        "vote_count": 21999,
         "year": 2017
+      },
+      {
+        "genres": [
+          "Documentario"
+        ],
+        "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
+        "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+        "runtime": 0,
+        "title": "You Can See Everything",
+        "tmdb_id": 1765072,
+        "type": "movie",
+        "vote": 8.3,
+        "vote_count": 457,
+        "year": 2026
       },
       {
         "genres": [
@@ -92,7 +106,7 @@
         "tmdb_id": 936075,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 4859,
+        "vote_count": 4861,
         "year": 2026
       },
       {
@@ -108,22 +122,8 @@
         "tmdb_id": 244786,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 17540,
+        "vote_count": 17545,
         "year": 2014
-      },
-      {
-        "genres": [
-          "Documentario"
-        ],
-        "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
-        "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
-        "runtime": 0,
-        "title": "You Can See Everything",
-        "tmdb_id": 1765072,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 450,
-        "year": 2026
       }
     ],
     "movie:10494": [
@@ -145,21 +145,6 @@
       },
       {
         "genres": [
-          "Commedia",
-          "Animazione"
-        ],
-        "overview": "Stanley \"Stan\" Marsh, Eric Cartman e Kyle Broflosky e Kenneth \"Kenny\" McCormick, quattro ragazzi che frequentano la scuola elementare e vivono nella cittadina di South Park, in Colorado. Pestiferi, osceni e sfacciatamente intelligenti i ragazzacci affrontano temi di attualità con",
-        "poster": "https://image.tmdb.org/t/p/w342/2n7yTDBKvBf3B4NRcxnGTTSuPTJ.jpg",
-        "runtime": 0,
-        "title": "South Park",
-        "tmdb_id": 2190,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 5318,
-        "year": 1997
-      },
-      {
-        "genres": [
           "Avventura",
           "Fantasy",
           "Animazione"
@@ -171,7 +156,7 @@
         "tmdb_id": 128,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9535,
+        "vote_count": 9540,
         "year": 1997
       },
       {
@@ -238,7 +223,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20945,
+        "vote_count": 20949,
         "year": 1995
       },
       {
@@ -255,8 +240,24 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19359,
+        "vote_count": 19365,
         "year": 2001
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Fry, giovane fattorino senza stimoli, consegna una pizza a un laboratorio scientifico e qui rimane intrappolato in una camera criogenica la quale si riapre solo mille anni più tardi. Dopo lo stupore e l’entusiasmo iniziali per essere finito nella New York del 3000, Fry scopre di ",
+        "poster": "https://image.tmdb.org/t/p/w342/xsw6c2dXj2Htf45yQCSWV6z3377.jpg",
+        "runtime": 0,
+        "title": "Futurama",
+        "tmdb_id": 615,
+        "type": "tv",
+        "vote": 8.4,
+        "vote_count": 4023,
+        "year": 1999
       }
     ],
     "movie:106646": [
@@ -273,7 +274,7 @@
         "tmdb_id": 236235,
         "type": "tv",
         "vote": 7.9,
-        "vote_count": 1107,
+        "vote_count": 1109,
         "year": 2024
       },
       {
@@ -289,7 +290,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 3002,
+        "vote_count": 3004,
         "year": 2022
       },
       {
@@ -304,7 +305,7 @@
         "tmdb_id": 62560,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 5758,
+        "vote_count": 5760,
         "year": 2015
       },
       {
@@ -335,7 +336,7 @@
         "tmdb_id": 60574,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 11618,
+        "vote_count": 11619,
         "year": 2013
       },
       {
@@ -350,7 +351,7 @@
         "tmdb_id": 48891,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 4293,
+        "vote_count": 4294,
         "year": 2013
       },
       {
@@ -400,7 +401,7 @@
         "tmdb_id": 378064,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 4816,
+        "vote_count": 4819,
         "year": 2016
       },
       {
@@ -416,7 +417,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13271,
+        "vote_count": 13277,
         "year": 2016
       },
       {
@@ -447,7 +448,7 @@
         "tmdb_id": 597,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 28218,
+        "vote_count": 28223,
         "year": 1997
       },
       {
@@ -478,7 +479,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18845,
+        "vote_count": 18848,
         "year": 2016
       },
       {
@@ -510,7 +511,7 @@
         "tmdb_id": 13,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31064,
+        "vote_count": 31070,
         "year": 1994
       }
     ],
@@ -528,7 +529,7 @@
         "tmdb_id": 100402,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 20847,
+        "vote_count": 20851,
         "year": 2014
       },
       {
@@ -544,7 +545,7 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25487,
+        "vote_count": 25492,
         "year": 2015
       },
       {
@@ -560,7 +561,7 @@
         "tmdb_id": 76341,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 25077,
+        "vote_count": 25082,
         "year": 2015
       },
       {
@@ -576,7 +577,7 @@
         "tmdb_id": 68721,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 24290,
+        "vote_count": 24295,
         "year": 2013
       },
       {
@@ -592,7 +593,7 @@
         "tmdb_id": 140607,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 21230,
+        "vote_count": 21235,
         "year": 2015
       },
       {
@@ -608,7 +609,7 @@
         "tmdb_id": 102899,
         "type": "movie",
         "vote": 7.1,
-        "vote_count": 21578,
+        "vote_count": 21583,
         "year": 2015
       },
       {
@@ -624,7 +625,7 @@
         "tmdb_id": 101299,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 19251,
+        "vote_count": 19256,
         "year": 2013
       },
       {
@@ -640,7 +641,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7433,
+        "vote_count": 7463,
         "year": 2026
       }
     ],
@@ -676,7 +677,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20448,
+        "vote_count": 20453,
         "year": 2012
       },
       {
@@ -691,7 +692,7 @@
         "tmdb_id": 12444,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 21166,
+        "vote_count": 21171,
         "year": 2010
       },
       {
@@ -707,7 +708,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 360,
+        "vote_count": 371,
         "year": 2026
       },
       {
@@ -722,8 +723,23 @@
         "tmdb_id": 673,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 24110,
+        "vote_count": 24116,
         "year": 2004
+      },
+      {
+        "genres": [
+          "Avventura",
+          "Fantasy"
+        ],
+        "overview": "Harry Potter vive con gli zii e il cuginetto sin dalla più tenera età dopo la morte dei suoi genitori. I parenti non lo amano per nulla. Harry sta ormai per compiere undici anni e viene guardato male anche per alcune sue capacità 'magiche'. Che sono effettive perché Harry è figli",
+        "poster": "https://image.tmdb.org/t/p/w342/4PBGbvbZKYBuTv5segH7i96sl9X.jpg",
+        "runtime": 152,
+        "title": "Harry Potter e la pietra filosofale",
+        "tmdb_id": 671,
+        "type": "movie",
+        "vote": 7.9,
+        "vote_count": 30787,
+        "year": 2001
       },
       {
         "genres": [
@@ -738,7 +754,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11748,
+        "vote_count": 11754,
         "year": 2004
       },
       {
@@ -754,25 +770,8 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 5900,
+        "vote_count": 5918,
         "year": 2026
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Famiglia",
-          "Fantasy",
-          "Avventura"
-        ],
-        "overview": "La piccola Chihiro non sopporta l'idea di traslocare e di perdere i propri amici, ma non può far niente per impedirlo. Proprio quando la famiglia è in viaggio verso la nuova casa, il padre imbocca una strada sterrata che termina davanti a un tunnel misterioso. I genitori sceglier",
-        "poster": "https://image.tmdb.org/t/p/w342/3PV6lq9BNmoyyDXr5tdNeeESEMn.jpg",
-        "runtime": 0,
-        "title": "La città incantata",
-        "tmdb_id": 129,
-        "type": "movie",
-        "vote": 8.5,
-        "vote_count": 19359,
-        "year": 2001
       }
     ],
     "movie:128": [
@@ -789,7 +788,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 360,
+        "vote_count": 371,
         "year": 2026
       },
       {
@@ -805,7 +804,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11748,
+        "vote_count": 11754,
         "year": 2004
       },
       {
@@ -822,7 +821,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19359,
+        "vote_count": 19365,
         "year": 2001
       },
       {
@@ -839,7 +838,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1506,
+        "vote_count": 1508,
         "year": 2026
       },
       {
@@ -875,7 +874,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19715,
+        "vote_count": 19720,
         "year": 2001
       },
       {
@@ -893,7 +892,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11403,
+        "vote_count": 11406,
         "year": 2023
       },
       {
@@ -911,7 +910,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9455,
+        "vote_count": 9457,
         "year": 2022
       }
     ],
@@ -931,7 +930,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19715,
+        "vote_count": 19720,
         "year": 2001
       },
       {
@@ -967,7 +966,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11403,
+        "vote_count": 11406,
         "year": 2023
       },
       {
@@ -985,7 +984,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9455,
+        "vote_count": 9457,
         "year": 2022
       },
       {
@@ -1002,7 +1001,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2341,
+        "vote_count": 2343,
         "year": 2026
       },
       {
@@ -1019,7 +1018,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20632,
+        "vote_count": 20636,
         "year": 2001
       },
       {
@@ -1035,7 +1034,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11748,
+        "vote_count": 11754,
         "year": 2004
       },
       {
@@ -1052,7 +1051,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20945,
+        "vote_count": 20949,
         "year": 1995
       }
     ],
@@ -1071,7 +1070,7 @@
         "tmdb_id": 1218925,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 1358,
+        "vote_count": 1360,
         "year": 2025
       },
       {
@@ -1088,7 +1087,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1506,
+        "vote_count": 1508,
         "year": 2026
       },
       {
@@ -1122,7 +1121,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 360,
+        "vote_count": 371,
         "year": 2026
       },
       {
@@ -1138,7 +1137,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 5900,
+        "vote_count": 5918,
         "year": 2026
       },
       {
@@ -1155,7 +1154,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2341,
+        "vote_count": 2343,
         "year": 2026
       },
       {
@@ -1171,7 +1170,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11748,
+        "vote_count": 11754,
         "year": 2004
       },
       {
@@ -1188,7 +1187,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19359,
+        "vote_count": 19365,
         "year": 2001
       }
     ],
@@ -1244,7 +1243,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20945,
+        "vote_count": 20949,
         "year": 1995
       },
       {
@@ -1261,7 +1260,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19359,
+        "vote_count": 19365,
         "year": 2001
       },
       {
@@ -1277,7 +1276,7 @@
         "tmdb_id": 13916,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 5313,
+        "vote_count": 5314,
         "year": 2006
       },
       {
@@ -1310,7 +1309,7 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 21996,
+        "vote_count": 21999,
         "year": 2017
       },
       {
@@ -1327,7 +1326,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22514,
+        "vote_count": 22520,
         "year": 2009
       }
     ],
@@ -1345,7 +1344,7 @@
         "tmdb_id": 1233413,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 5695,
+        "vote_count": 5701,
         "year": 2025
       },
       {
@@ -1360,7 +1359,7 @@
         "tmdb_id": 507089,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 5315,
+        "vote_count": 5318,
         "year": 2023
       },
       {
@@ -1421,7 +1420,7 @@
         "tmdb_id": 756999,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 6263,
+        "vote_count": 6264,
         "year": 2022
       },
       {
@@ -1436,7 +1435,7 @@
         "tmdb_id": 694,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 19814,
+        "vote_count": 19818,
         "year": 1980
       },
       {
@@ -1452,7 +1451,7 @@
         "tmdb_id": 539,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11528,
+        "vote_count": 11530,
         "year": 1960
       }
     ],
@@ -1539,7 +1538,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24289,
+        "vote_count": 24293,
         "year": 2015
       },
       {
@@ -1554,7 +1553,7 @@
         "tmdb_id": 81356,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 8114,
+        "vote_count": 8115,
         "year": 2019
       },
       {
@@ -1605,7 +1604,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1506,
+        "vote_count": 1508,
         "year": 2026
       },
       {
@@ -1639,7 +1638,7 @@
         "tmdb_id": 639933,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5467,
+        "vote_count": 5469,
         "year": 2022
       },
       {
@@ -1655,7 +1654,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20448,
+        "vote_count": 20453,
         "year": 2012
       },
       {
@@ -1671,7 +1670,7 @@
         "tmdb_id": 453395,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 11264,
+        "vote_count": 11269,
         "year": 2022
       },
       {
@@ -1687,7 +1686,7 @@
         "tmdb_id": 297762,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 21459,
+        "vote_count": 21461,
         "year": 2017
       },
       {
@@ -1703,7 +1702,7 @@
         "tmdb_id": 284052,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 24340,
+        "vote_count": 24346,
         "year": 2016
       },
       {
@@ -1719,7 +1718,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23221,
+        "vote_count": 23227,
         "year": 2003
       }
     ],
@@ -1738,7 +1737,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20945,
+        "vote_count": 20949,
         "year": 1995
       },
       {
@@ -1756,7 +1755,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19715,
+        "vote_count": 19720,
         "year": 2001
       },
       {
@@ -1774,7 +1773,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11403,
+        "vote_count": 11406,
         "year": 2023
       },
       {
@@ -1792,7 +1791,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9455,
+        "vote_count": 9457,
         "year": 2022
       },
       {
@@ -1809,7 +1808,7 @@
         "tmdb_id": 269149,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 18846,
+        "vote_count": 18853,
         "year": 2016
       },
       {
@@ -1827,7 +1826,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24289,
+        "vote_count": 24293,
         "year": 2015
       },
       {
@@ -1844,7 +1843,7 @@
         "tmdb_id": 1022789,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 7234,
+        "vote_count": 7235,
         "year": 2024
       },
       {
@@ -1864,912 +1863,7 @@
         "year": 2019
       }
     ],
-    "movie:205596": [
-      {
-        "genres": [
-          "Dramma",
-          "Storia",
-          "Guerra"
-        ],
-        "overview": "La storia del ruolo di J. Robert Oppenheimer, i cui studi condussero alle scoperte legate alla bomba atomica, con il conseguente utilizzo durante le stragi di Hiroshima e Nagasaki durante la Seconda Guerra Mondiale.",
-        "poster": "https://image.tmdb.org/t/p/w342/fRtaxfyynWMJI6DhejyA6JOzVTB.jpg",
-        "runtime": 189,
-        "title": "Oppenheimer",
-        "tmdb_id": 872585,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 13083,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Storia",
-          "Guerra"
-        ],
-        "overview": "Tratto dal libro di Thomas Keneally è la vera storia di Oscar Schindler, industriale tedesco, che nel 1938 capisce che è bene legarsi ai comandanti militari. Li frequenta nei locali notturni, offre bottiglie preziose. Quando gli ebrei sono relegati nel ghetto di Cracovia Schindle",
-        "poster": "https://image.tmdb.org/t/p/w342/9SiPeJ9Wf2MoUdzUskaw5OrRV4V.jpg",
-        "runtime": 195,
-        "title": "Schindler's List",
-        "tmdb_id": 424,
-        "type": "movie",
-        "vote": 8.6,
-        "vote_count": 18294,
-        "year": 1993
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Thriller",
-          "Guerra"
-        ],
-        "overview": "Nella Francia occupata dai nazisti, durante la Seconda Guerra Mondiale, Shosanna Dreyfus assiste all'esecuzione della sua famiglia su ordine del colonnello nazista Hans Landa, ma riesce a fuggire a Parigi dove assume una nuova identità, come operatrice e titolare di un cinematogr",
-        "poster": "https://image.tmdb.org/t/p/w342/aa1jLbxTTuA6o5ucHoZh2khwNSo.jpg",
-        "runtime": 153,
-        "title": "Bastardi senza gloria",
-        "tmdb_id": 16869,
-        "type": "movie",
-        "vote": 8.2,
-        "vote_count": 25323,
-        "year": 2009
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Musica",
-          "Thriller"
-        ],
-        "overview": "Andrew studia batteria jazz nella più prestigiosa ed importante scuola di musica di New York, è al suo primo anno e già viene notato da Terence Fletcher, temutissimo e inflessibile insegnante che a sorpresa lo vuole nella propria band. Il ragazzo è eccitato dalla possibilità ma n",
-        "poster": "https://image.tmdb.org/t/p/w342/jQwkXN38AGrK2s3LJqxZow1Ic7z.jpg",
-        "runtime": 107,
-        "title": "Whiplash",
-        "tmdb_id": 244786,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 17540,
-        "year": 2014
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Thriller",
-          "Dramma"
-        ],
-        "overview": "Da poco trasferirtisi in una piccola cittadina del Missouri da New York, Nick Dunne (Ben Affleck) e la moglie Amy (Rosamunde Pike) stanno attraversando un periodo difficile, con un matrimonio in crisi per via della difficoltà della donna ad abituarsi alla nuova esistenza. Il gior",
-        "poster": "https://image.tmdb.org/t/p/w342/6VHGi1nlslwztqGOCrlQlNvell2.jpg",
-        "runtime": 149,
-        "title": "L'amore bugiardo - Gone Girl",
-        "tmdb_id": 210577,
-        "type": "movie",
-        "vote": 7.9,
-        "vote_count": 20813,
-        "year": 2014
-      },
-      {
-        "genres": [
-          "Thriller",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Costretto sulla sedia a rotelle da un incidente sul lavoro che gli ha procurato la frattura della gamba sinistra, un fotoreporter d'azione passa il tempo spiando col teleobiettivo i suoi vicini di casa, e con l'aiuto della fidanzata e dell'infermiera scopre che é stato commesso u",
-        "poster": "https://image.tmdb.org/t/p/w342/92VbMKvjFvy1EZbdukMJft8iMXV.jpg",
-        "runtime": 112,
-        "title": "La finestra sul cortile",
-        "tmdb_id": 567,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 7555,
-        "year": 1954
-      },
-      {
-        "genres": [
-          "Crime",
-          "Thriller",
-          "Dramma"
-        ],
-        "overview": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato",
-        "poster": "https://image.tmdb.org/t/p/w342/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
-        "runtime": 122,
-        "title": "Joker",
-        "tmdb_id": 475557,
-        "type": "movie",
-        "vote": 8.1,
-        "vote_count": 28843,
-        "year": 2019
-      },
-      {
-        "genres": [
-          "Crime",
-          "Storia",
-          "Dramma"
-        ],
-        "overview": "All’inizio del XX secolo, la scoperta del petrolio trasformò l’esistenza degli Osage che diventarono da un giorno all’altro immensamente ricchi. L’improvviso benessere di questi nativi americani attirò l’interesse dei bianchi che iniziarono a manipolare, estorcere e sottrarre con",
-        "poster": "https://image.tmdb.org/t/p/w342/l7CXClIApqEWrUaaSNFBMvFtKQ2.jpg",
-        "runtime": 206,
-        "title": "Killers of the Flower Moon",
-        "tmdb_id": 466420,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 4538,
-        "year": 2023
-      }
-    ],
-    "movie:238": [
-      {
-        "genres": [
-          "Crime",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Quando tre adolescenti figli di operai sono ammessi in una delle scuole private più esclusive della Spagna, lo scontro con i ricchi coetanei sfocia in un omicidio.",
-        "poster": "https://image.tmdb.org/t/p/w342/zmBe87eko8nEJqiEJUYD6qpjyPE.jpg",
-        "runtime": 0,
-        "title": "Élite",
-        "tmdb_id": 76669,
-        "type": "tv",
-        "vote": 8.0,
-        "vote_count": 9454,
-        "year": 2018
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma"
-        ],
-        "overview": "Mr. Robot è un thriller tecnologico che segue le vicende di Elliot, un giovane programmatore che di giorno lavora come ingegnere in una ditta di sicurezza informatica, e di notte è un hacker giustiziere. Elliot si trova a un bivio quando il misterioso leader di un gruppo di hacke",
-        "poster": "https://image.tmdb.org/t/p/w342/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
-        "runtime": 0,
-        "title": "Mr. Robot",
-        "tmdb_id": 62560,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 5758,
-        "year": 2015
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma"
-        ],
-        "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
-        "poster": "https://image.tmdb.org/t/p/w342/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
-        "runtime": 0,
-        "title": "I Soprano",
-        "tmdb_id": 1398,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 3848,
-        "year": 1999
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Un insegnante di chimica con un cancro allo stadio terminale comincia a produrre e spacciare metanfetamina con un suo ex studente per assicurare un futuro alla famiglia.",
-        "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
-        "runtime": 0,
-        "title": "Breaking Bad",
-        "tmdb_id": 1396,
-        "type": "tv",
-        "vote": 9.0,
-        "vote_count": 19284,
-        "year": 2008
-      },
-      {
-        "genres": [
-          "Crime",
-          "Thriller",
-          "Dramma"
-        ],
-        "overview": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato",
-        "poster": "https://image.tmdb.org/t/p/w342/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
-        "runtime": 122,
-        "title": "Joker",
-        "tmdb_id": 475557,
-        "type": "movie",
-        "vote": 8.1,
-        "vote_count": 28843,
-        "year": 2019
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Il quartiere ebraico della New York anni '20 costituisce il campo delle gesta di una piccola banda di ragazzini. Li capeggiano Max e Noodles, la strada è il loro regno per scippi, furterelli, ricatti al poliziotto di zona e così via. Ma i ragazzi crescono, e l'epoca del proibizio",
-        "poster": "https://image.tmdb.org/t/p/w342/A0Va4hHmMfuU6WPIIeSXFUl5gjN.jpg",
-        "runtime": 229,
-        "title": "C'era una volta in America",
-        "tmdb_id": 311,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 6359,
-        "year": 1984
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
-        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
-        "runtime": 142,
-        "title": "Le ali della libertà",
-        "tmdb_id": 278,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 32045,
-        "year": 1994
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
-        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
-        "runtime": 180,
-        "title": "The Wolf of Wall Street",
-        "tmdb_id": 106646,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 27101,
-        "year": 2013
-      }
-    ],
-    "movie:24": [
-      {
-        "genres": [
-          "Dramma",
-          "Crime",
-          "Azione"
-        ],
-        "overview": "Bruce Wayne, figlio di un illuminato filantropo di Gotham City, vede i suoi genitori assassinati da un rapinatore. Incapace di liberarsi del senso di colpa, inizia un vagabondaggio che lo porta fin sulle vette dell'Himalaya, dove Ra's Al Ghul e il suo fido Ducard lo iniziano alla",
-        "poster": "https://image.tmdb.org/t/p/w342/2eNeMwCncDvcJZ4AqKndWX71wDc.jpg",
-        "runtime": 140,
-        "title": "Batman Begins",
-        "tmdb_id": 272,
-        "type": "movie",
-        "vote": 7.7,
-        "vote_count": 23662,
-        "year": 2005
-      },
-      {
-        "genres": [
-          "Azione",
-          "Crime",
-          "Thriller"
-        ],
-        "overview": "La brutale campagna di vendetta di un uomo assume una portata nazionale dopo che si scopre che è un ex agente di una potente organizzazione clandestina nota come \"Apicoltori\".",
-        "poster": "https://image.tmdb.org/t/p/w342/ctJLZO2E4gWkSwXG06y9bE2jfTN.jpg",
-        "runtime": 106,
-        "title": "The Beekeeper",
-        "tmdb_id": 866398,
-        "type": "movie",
-        "vote": 7.3,
-        "vote_count": 4771,
-        "year": 2024
-      },
-      {
-        "genres": [
-          "Azione",
-          "Thriller",
-          "Crime"
-        ],
-        "overview": "John Wick trova una via per sconfiggere la Gran Tavola. Ma prima di guadagnare la libertà, Wick deve affrontare un nuovo nemico che ha potenti alleanze in tutto il mondo e ha mezzi tali da tramutare vecchi amici in nuovi nemici.",
-        "poster": "https://image.tmdb.org/t/p/w342/uD6w5fB04cgYye6G8qJ7gPtDZFb.jpg",
-        "runtime": 169,
-        "title": "John Wick 4",
-        "tmdb_id": 603692,
-        "type": "movie",
-        "vote": 7.7,
-        "vote_count": 8620,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Azione",
-          "Crime",
-          "Thriller"
-        ],
-        "overview": "Sono passati otto anni da quando Batman è svanito nella notte, trasformandosi in un istante da eroe a fuggitivo. Prendendosi la colpa della morte del procuratore Harvey Dent, il Cavaliere oscuro ha sacrificato tutto per ciò che lui e il Commissario Gordon speravano fosse un bene ",
-        "poster": "https://image.tmdb.org/t/p/w342/p2JzxFRAlbxS4EvWMo4yiYZXu1W.jpg",
-        "runtime": 165,
-        "title": "Il cavaliere oscuro - Il ritorno",
-        "tmdb_id": 49026,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 25453,
-        "year": 2012
-      },
-      {
-        "genres": [
-          "Azione",
-          "Crime",
-          "Thriller"
-        ],
-        "overview": "Nel corso di molte sfide, Dom Toretto e la sua famiglia hanno superato in astuzia, coraggio e abilità tutti i nemici che hanno incontrato sul loro cammino. Ora si trovano di fronte all'avversario più letale che abbiano mai affrontato: una minaccia terribile che emerge dalle ombre",
-        "poster": "https://image.tmdb.org/t/p/w342/hC6mLdlgpFU63FOduX80xaGevGj.jpg",
-        "runtime": 141,
-        "title": "Fast X",
-        "tmdb_id": 385687,
-        "type": "movie",
-        "vote": 7.0,
-        "vote_count": 6674,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Azione",
-          "Fantascienza",
-          "Crime"
-        ],
-        "overview": "Dom Cobb possiede una qualifica speciale: è in grado di inserirsi nei sogni altrui per prelevare i segreti nascosti nel più profondo del subconscio. Viene contattato da Saito, un potentissimo industriale di origine giapponese, il quale gli chiede di tentare l'operazione opposta. ",
-        "poster": "https://image.tmdb.org/t/p/w342/5QHWgqaBxZI1eM5e3YhyKzY5o3z.jpg",
-        "runtime": 148,
-        "title": "Inception",
-        "tmdb_id": 27205,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 40947,
-        "year": 2010
-      },
-      {
-        "genres": [
-          "Crime",
-          "Azione",
-          "Thriller"
-        ],
-        "overview": "Messico, 2016. Due poliziotti incrociano l'obiettivo di un'operazione militare finita male. Si tratta di uno dei killer più pericolosi al mondo al soldo di un cartello criminale.",
-        "poster": "https://image.tmdb.org/t/p/w342/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
-        "runtime": 91,
-        "title": "La captura",
-        "tmdb_id": 1621552,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 1013,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Azione",
-          "Thriller",
-          "Crime"
-        ],
-        "overview": "Il crimine organizzato a Gotham City ha le ore contate. Batman, il tenente Gordon, il nuovo Procuratore Distrettuale e alcuni improbabili epigoni dell'Uomo Pipistrello in imbottiture da hockey hanno dichiarato guerra ai criminali. La loro fortuna e i loro dollari, accumulati in u",
-        "poster": "https://image.tmdb.org/t/p/w342/qIhsgno1mjbzUbs4H6DaRjhskAR.jpg",
-        "runtime": 146,
-        "title": "Il cavaliere oscuro",
-        "tmdb_id": 155,
-        "type": "movie",
-        "vote": 8.5,
-        "vote_count": 37600,
-        "year": 2008
-      }
-    ],
-    "movie:278": [
-      {
-        "genres": [
-          "Crime",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Quando tre adolescenti figli di operai sono ammessi in una delle scuole private più esclusive della Spagna, lo scontro con i ricchi coetanei sfocia in un omicidio.",
-        "poster": "https://image.tmdb.org/t/p/w342/zmBe87eko8nEJqiEJUYD6qpjyPE.jpg",
-        "runtime": 0,
-        "title": "Élite",
-        "tmdb_id": 76669,
-        "type": "tv",
-        "vote": 8.0,
-        "vote_count": 9454,
-        "year": 2018
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma"
-        ],
-        "overview": "Mr. Robot è un thriller tecnologico che segue le vicende di Elliot, un giovane programmatore che di giorno lavora come ingegnere in una ditta di sicurezza informatica, e di notte è un hacker giustiziere. Elliot si trova a un bivio quando il misterioso leader di un gruppo di hacke",
-        "poster": "https://image.tmdb.org/t/p/w342/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
-        "runtime": 0,
-        "title": "Mr. Robot",
-        "tmdb_id": 62560,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 5758,
-        "year": 2015
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma"
-        ],
-        "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
-        "poster": "https://image.tmdb.org/t/p/w342/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
-        "runtime": 0,
-        "title": "I Soprano",
-        "tmdb_id": 1398,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 3848,
-        "year": 1999
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Un insegnante di chimica con un cancro allo stadio terminale comincia a produrre e spacciare metanfetamina con un suo ex studente per assicurare un futuro alla famiglia.",
-        "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
-        "runtime": 0,
-        "title": "Breaking Bad",
-        "tmdb_id": 1396,
-        "type": "tv",
-        "vote": 9.0,
-        "vote_count": 19284,
-        "year": 2008
-      },
-      {
-        "genres": [
-          "Crime",
-          "Thriller",
-          "Dramma"
-        ],
-        "overview": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato",
-        "poster": "https://image.tmdb.org/t/p/w342/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
-        "runtime": 122,
-        "title": "Joker",
-        "tmdb_id": 475557,
-        "type": "movie",
-        "vote": 8.1,
-        "vote_count": 28843,
-        "year": 2019
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Il quartiere ebraico della New York anni '20 costituisce il campo delle gesta di una piccola banda di ragazzini. Li capeggiano Max e Noodles, la strada è il loro regno per scippi, furterelli, ricatti al poliziotto di zona e così via. Ma i ragazzi crescono, e l'epoca del proibizio",
-        "poster": "https://image.tmdb.org/t/p/w342/A0Va4hHmMfuU6WPIIeSXFUl5gjN.jpg",
-        "runtime": 229,
-        "title": "C'era una volta in America",
-        "tmdb_id": 311,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 6359,
-        "year": 1984
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produtto",
-        "poster": "https://image.tmdb.org/t/p/w342/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
-        "runtime": 175,
-        "title": "Il padrino",
-        "tmdb_id": 238,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 24132,
-        "year": 1972
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
-        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
-        "runtime": 180,
-        "title": "The Wolf of Wall Street",
-        "tmdb_id": 106646,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 27101,
-        "year": 2013
-      }
-    ],
-    "movie:311": [
-      {
-        "genres": [
-          "Crime",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Quando tre adolescenti figli di operai sono ammessi in una delle scuole private più esclusive della Spagna, lo scontro con i ricchi coetanei sfocia in un omicidio.",
-        "poster": "https://image.tmdb.org/t/p/w342/zmBe87eko8nEJqiEJUYD6qpjyPE.jpg",
-        "runtime": 0,
-        "title": "Élite",
-        "tmdb_id": 76669,
-        "type": "tv",
-        "vote": 8.0,
-        "vote_count": 9454,
-        "year": 2018
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma"
-        ],
-        "overview": "Mr. Robot è un thriller tecnologico che segue le vicende di Elliot, un giovane programmatore che di giorno lavora come ingegnere in una ditta di sicurezza informatica, e di notte è un hacker giustiziere. Elliot si trova a un bivio quando il misterioso leader di un gruppo di hacke",
-        "poster": "https://image.tmdb.org/t/p/w342/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
-        "runtime": 0,
-        "title": "Mr. Robot",
-        "tmdb_id": 62560,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 5758,
-        "year": 2015
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma"
-        ],
-        "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
-        "poster": "https://image.tmdb.org/t/p/w342/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
-        "runtime": 0,
-        "title": "I Soprano",
-        "tmdb_id": 1398,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 3848,
-        "year": 1999
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Un insegnante di chimica con un cancro allo stadio terminale comincia a produrre e spacciare metanfetamina con un suo ex studente per assicurare un futuro alla famiglia.",
-        "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
-        "runtime": 0,
-        "title": "Breaking Bad",
-        "tmdb_id": 1396,
-        "type": "tv",
-        "vote": 9.0,
-        "vote_count": 19284,
-        "year": 2008
-      },
-      {
-        "genres": [
-          "Crime",
-          "Thriller",
-          "Dramma"
-        ],
-        "overview": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato",
-        "poster": "https://image.tmdb.org/t/p/w342/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
-        "runtime": 122,
-        "title": "Joker",
-        "tmdb_id": 475557,
-        "type": "movie",
-        "vote": 8.1,
-        "vote_count": 28843,
-        "year": 2019
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
-        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
-        "runtime": 142,
-        "title": "Le ali della libertà",
-        "tmdb_id": 278,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 32045,
-        "year": 1994
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produtto",
-        "poster": "https://image.tmdb.org/t/p/w342/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
-        "runtime": 175,
-        "title": "Il padrino",
-        "tmdb_id": 238,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 24132,
-        "year": 1972
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
-        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
-        "runtime": 180,
-        "title": "The Wolf of Wall Street",
-        "tmdb_id": 106646,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 27101,
-        "year": 2013
-      }
-    ],
-    "movie:329": [
-      {
-        "genres": [
-          "Fantascienza",
-          "Azione",
-          "Avventura"
-        ],
-        "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato",
-        "poster": "https://image.tmdb.org/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-        "runtime": 144,
-        "title": "Spider-Man: Brand New Day",
-        "tmdb_id": 969681,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 7433,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "L’insegnante di scienze Ryland Grace si sveglia su un’astronave lontano anni luce da casa senza alcun ricordo di chi sia o di come sia arrivato lì. Con il riaffiorare della sua memoria, torna alla luce lo scopo della sua missione: risolvere l’enigma della misteriosa sostanza che ",
-        "poster": "https://image.tmdb.org/t/p/w342/gPC1X3mwqwX50Ye3qwwPt7iW3Ma.jpg",
-        "runtime": 156,
-        "title": "L'ultima missione: Project Hail Mary",
-        "tmdb_id": 687163,
-        "type": "movie",
-        "vote": 8.6,
-        "vote_count": 9190,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Fantascienza",
-          "Avventura",
-          "Azione"
-        ],
-        "overview": "Peter Quill, ancora provato dalla perdita di Gamora, deve riunire la sua squadra per difendere l'universo e proteggere uno di loro. Una missione che, se non sarà portata a termine con successo, potrebbe portare alla fine dei Guardiani così come li conosciamo.",
-        "poster": "https://image.tmdb.org/t/p/w342/sLMcJW43RrNcLcyVjgueqTM2eO2.jpg",
-        "runtime": 150,
-        "title": "Guardiani della Galassia Vol. 3",
-        "tmdb_id": 447365,
-        "type": "movie",
-        "vote": 7.9,
-        "vote_count": 9235,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Azione",
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "L'audace esploratore Peter Quill è inseguito dai cacciatori di taglie per aver rubato una misteriosa sfera ambita da Ronan, un essere malvagio la cui sfrenata ambizione minaccia l'intero universo. Per sfuggire all’ostinato Ronan, Quill è costretto a una scomoda alleanza con quatt",
-        "poster": "https://image.tmdb.org/t/p/w342/km1QPJeX93KCp6fqAcBf4Urijtc.jpg",
-        "runtime": 122,
-        "title": "Guardiani della Galassia",
-        "tmdb_id": 118340,
-        "type": "movie",
-        "vote": 7.9,
-        "vote_count": 30793,
-        "year": 2014
-      },
-      {
-        "genres": [
-          "Azione",
-          "Avventura",
-          "Fantascienza"
-        ],
-        "overview": "Quando Tony Stark riprende un programma di mantenimento della pace in disuso, qualcosa va storto e la squadra degli eroi più potenti della Terra composta da Iron Man, Captain America, Thor, l’Incredibile Hulk, Vedova Nera e Occhio di Falco, sarà messa a dura prova per salvare il ",
-        "poster": "https://image.tmdb.org/t/p/w342/pYEHarIwyYSM1bXs5FtpL2GZELy.jpg",
-        "runtime": 141,
-        "title": "Avengers: Age of Ultron",
-        "tmdb_id": 99861,
-        "type": "movie",
-        "vote": 7.3,
-        "vote_count": 25487,
-        "year": 2015
-      },
-      {
-        "genres": [
-          "Fantascienza",
-          "Avventura",
-          "Fantasy"
-        ],
-        "overview": "In seguito alla devastante guerra contro la RDA e alla perdita del loro figlio maggiore, Jake Sully e Neytiri affrontano una nuova minaccia su Pandora: il Popolo della Cenere, una tribù Na'vi violenta e assetata di potere guidata dagli spietati Varang. La famiglia di Jake deve lo",
-        "poster": "https://image.tmdb.org/t/p/w342/kvivMhuEuzXuaj0UMjAAmrXVvWn.jpg",
-        "runtime": 197,
-        "title": "Avatar: Fuoco e cenere",
-        "tmdb_id": 83533,
-        "type": "movie",
-        "vote": 7.6,
-        "vote_count": 4790,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Azione",
-          "Avventura",
-          "Fantascienza"
-        ],
-        "overview": "L'epica battaglia continua! Una nuovissima avventura che vedrà l'onnipotente Kong e il temibile Godzilla combattere fianco a fianco contro una colossale minaccia sconosciuta che si cela nel nostro mondo, mettendo a dura prova la loro stessa esistenza... e la nostra. \"Godzilla e K",
-        "poster": "https://image.tmdb.org/t/p/w342/bliMVin0cfdWAwOME4G1Se4b7hq.jpg",
-        "runtime": 115,
-        "title": "Godzilla e Kong - Il nuovo impero",
-        "tmdb_id": 823464,
-        "type": "movie",
-        "vote": 7.0,
-        "vote_count": 5026,
-        "year": 2024
-      },
-      {
-        "genres": [
-          "Azione",
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "Mentre il mondo va in rovina, la giovane Furiosa viene strappata dal Luogo Verde delle Molte Madri, e cade nelle mani di una grande Orda di Motociclisti guidata dal Signore della Guerra Dementus. Attraversando le Terre Desolate, si imbattono nella Cittadella presieduta da Immorta",
-        "poster": "https://image.tmdb.org/t/p/w342/fMG7ALVMYT8mVY9zQyVPIFCzQnN.jpg",
-        "runtime": 148,
-        "title": "Furiosa: A Mad Max Saga",
-        "tmdb_id": 786892,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 5465,
-        "year": 2024
-      }
-    ],
-    "movie:354912": [
-      {
-        "genres": [
-          "Animazione",
-          "Avventura",
-          "Famiglia",
-          "Commedia"
-        ],
-        "overview": "Il mondo animale è cambiato: non è più diviso in due fra docili prede e feroci predatori, ma armoniosamente coabitato da entrambi. Judy è una coniglietta dalle grandi ambizioni che sogna di diventare poliziotta, poiché le è stato insegnato che tutto è possibile in questo nuovo mo",
-        "poster": "https://image.tmdb.org/t/p/w342/AhaTwhvkPjwCeYXVEkJECyk5zkl.jpg",
-        "runtime": 108,
-        "title": "Zootropolis",
-        "tmdb_id": 269149,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 18846,
-        "year": 2016
-      },
-      {
-        "genres": [
-          "Famiglia",
-          "Commedia",
-          "Animazione",
-          "Avventura"
-        ],
-        "overview": "Guidati da Woody, i giocattoli di Andy vivono felici nella sua stanza fino al compleanno di Andy che porta Buzz Lightyear sulla scena. Temendo di perdere il suo posto nel cuore di Andy, Woody trama contro Buzz. Ma quando le circostanze separano Buzz e Woody dal loro proprietario,",
-        "poster": "https://image.tmdb.org/t/p/w342/9E1UvfLS9PIO9c8TJEOQ7kfFq3Z.jpg",
-        "runtime": 81,
-        "title": "Toy Story - Il mondo dei giocattoli",
-        "tmdb_id": 862,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 20945,
-        "year": 1995
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Famiglia",
-          "Avventura"
-        ],
-        "overview": "Carl Fredricksen ha trascorso tutta la vita sognando di esplorare il mondo e di vivere appieno ogni istante. Ma a 78 anni, la vita sembra essergli sfuggita di mano, finché un colpo di fortuna (e un tenace esploratore di 8 anni di nome Russell) non gli regala una nuova prospettiva",
-        "poster": "https://image.tmdb.org/t/p/w342/j3Ga41uc0y3W8KbKjSfPHQiZYVn.jpg",
-        "runtime": 104,
-        "title": "Up",
-        "tmdb_id": 14160,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 22514,
-        "year": 2009
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Famiglia",
-          "Fantasy",
-          "Avventura"
-        ],
-        "overview": "La piccola Chihiro non sopporta l'idea di traslocare e di perdere i propri amici, ma non può far niente per impedirlo. Proprio quando la famiglia è in viaggio verso la nuova casa, il padre imbocca una strada sterrata che termina davanti a un tunnel misterioso. I genitori sceglier",
-        "poster": "https://image.tmdb.org/t/p/w342/3PV6lq9BNmoyyDXr5tdNeeESEMn.jpg",
-        "runtime": 0,
-        "title": "La città incantata",
-        "tmdb_id": 129,
-        "type": "movie",
-        "vote": 8.5,
-        "vote_count": 19359,
-        "year": 2001
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Famiglia",
-          "Avventura",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Quando l'undicenne Riley si trasferisce in una nuova città, le sue Emozioni si uniscono per aiutarla ad affrontare il cambiamento. Gioia, Paura, Rabbia, Disgusto e Tristezza collaborano tra loro, ma quando Gioia e Tristezza si smarriscono, devono intraprendere un viaggio attraver",
-        "poster": "https://image.tmdb.org/t/p/w342/gsylhwWIeQwX3s2zmjLQuBLlleX.jpg",
-        "runtime": 95,
-        "title": "Inside Out",
-        "tmdb_id": 150540,
-        "type": "movie",
-        "vote": 7.9,
-        "vote_count": 24289,
-        "year": 2015
-      },
-      {
-        "genres": [
-          "Azione",
-          "Avventura",
-          "Animazione",
-          "Famiglia"
-        ],
-        "overview": "Bob Parr ha rinunciato ai suoi giorni da supereroe per dedicarsi al perito assicurativo e crescere i suoi tre figli con la moglie un tempo eroica in periferia. Ma quando riceve un incarico misterioso, è il momento di tornare a indossare il costume.",
-        "poster": "https://image.tmdb.org/t/p/w342/YC2HuIkt6JOyOInuSRnRR9iVLE.jpg",
-        "runtime": 115,
-        "title": "Gli Incredibili - Una \"normale\" famiglia di supereroi",
-        "tmdb_id": 9806,
-        "type": "movie",
-        "vote": 7.7,
-        "vote_count": 19634,
-        "year": 2004
-      },
-      {
-        "genres": [
-          "Azione",
-          "Avventura",
-          "Animazione",
-          "Famiglia",
-          "Fantasy"
-        ],
-        "overview": "Babbo Natale, la Fatina dei denti, il Coniglio di Pasqua e Sandman proteggono i bambini di tutto il mondo, offrendo loro non solo i doni materiali ma anche la capacità di meravigliarsi, di fantasticare, di sperare, di sognare. Li ha scelti tanto tempo fa l'Uomo nella Luna, il sag",
-        "poster": "https://image.tmdb.org/t/p/w342/kxJCpgyKFV017a4L6lw7t0gcoiD.jpg",
-        "runtime": 90,
-        "title": "Le 5 leggende",
-        "tmdb_id": 81188,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 7388,
-        "year": 2012
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Fantasy",
-          "Avventura",
-          "Famiglia"
-        ],
-        "overview": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello de",
-        "poster": "https://image.tmdb.org/t/p/w342/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
-        "runtime": 89,
-        "title": "Shrek",
-        "tmdb_id": 808,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 19715,
-        "year": 2001
-      }
-    ],
-    "movie:359364": [
+    "movie:1765072": [
       {
         "genres": [
           "Documentario",
@@ -2843,7 +1937,914 @@
         "vote": 8.7,
         "vote_count": 1345,
         "year": 2006
+      }
+    ],
+    "movie:205596": [
+      {
+        "genres": [
+          "Dramma",
+          "Storia",
+          "Guerra"
+        ],
+        "overview": "La storia del ruolo di J. Robert Oppenheimer, i cui studi condussero alle scoperte legate alla bomba atomica, con il conseguente utilizzo durante le stragi di Hiroshima e Nagasaki durante la Seconda Guerra Mondiale.",
+        "poster": "https://image.tmdb.org/t/p/w342/fRtaxfyynWMJI6DhejyA6JOzVTB.jpg",
+        "runtime": 189,
+        "title": "Oppenheimer",
+        "tmdb_id": 872585,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 13091,
+        "year": 2023
       },
+      {
+        "genres": [
+          "Dramma",
+          "Storia",
+          "Guerra"
+        ],
+        "overview": "Tratto dal libro di Thomas Keneally è la vera storia di Oscar Schindler, industriale tedesco, che nel 1938 capisce che è bene legarsi ai comandanti militari. Li frequenta nei locali notturni, offre bottiglie preziose. Quando gli ebrei sono relegati nel ghetto di Cracovia Schindle",
+        "poster": "https://image.tmdb.org/t/p/w342/9SiPeJ9Wf2MoUdzUskaw5OrRV4V.jpg",
+        "runtime": 195,
+        "title": "Schindler's List",
+        "tmdb_id": 424,
+        "type": "movie",
+        "vote": 8.6,
+        "vote_count": 18298,
+        "year": 1993
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Thriller",
+          "Guerra"
+        ],
+        "overview": "Nella Francia occupata dai nazisti, durante la Seconda Guerra Mondiale, Shosanna Dreyfus assiste all'esecuzione della sua famiglia su ordine del colonnello nazista Hans Landa, ma riesce a fuggire a Parigi dove assume una nuova identità, come operatrice e titolare di un cinematogr",
+        "poster": "https://image.tmdb.org/t/p/w342/aa1jLbxTTuA6o5ucHoZh2khwNSo.jpg",
+        "runtime": 153,
+        "title": "Bastardi senza gloria",
+        "tmdb_id": 16869,
+        "type": "movie",
+        "vote": 8.2,
+        "vote_count": 25328,
+        "year": 2009
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Musica",
+          "Thriller"
+        ],
+        "overview": "Andrew studia batteria jazz nella più prestigiosa ed importante scuola di musica di New York, è al suo primo anno e già viene notato da Terence Fletcher, temutissimo e inflessibile insegnante che a sorpresa lo vuole nella propria band. Il ragazzo è eccitato dalla possibilità ma n",
+        "poster": "https://image.tmdb.org/t/p/w342/jQwkXN38AGrK2s3LJqxZow1Ic7z.jpg",
+        "runtime": 107,
+        "title": "Whiplash",
+        "tmdb_id": 244786,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 17545,
+        "year": 2014
+      },
+      {
+        "genres": [
+          "Mistero",
+          "Thriller",
+          "Dramma"
+        ],
+        "overview": "Da poco trasferirtisi in una piccola cittadina del Missouri da New York, Nick Dunne (Ben Affleck) e la moglie Amy (Rosamunde Pike) stanno attraversando un periodo difficile, con un matrimonio in crisi per via della difficoltà della donna ad abituarsi alla nuova esistenza. Il gior",
+        "poster": "https://image.tmdb.org/t/p/w342/6VHGi1nlslwztqGOCrlQlNvell2.jpg",
+        "runtime": 149,
+        "title": "L'amore bugiardo - Gone Girl",
+        "tmdb_id": 210577,
+        "type": "movie",
+        "vote": 7.9,
+        "vote_count": 20818,
+        "year": 2014
+      },
+      {
+        "genres": [
+          "Thriller",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Costretto sulla sedia a rotelle da un incidente sul lavoro che gli ha procurato la frattura della gamba sinistra, un fotoreporter d'azione passa il tempo spiando col teleobiettivo i suoi vicini di casa, e con l'aiuto della fidanzata e dell'infermiera scopre che é stato commesso u",
+        "poster": "https://image.tmdb.org/t/p/w342/92VbMKvjFvy1EZbdukMJft8iMXV.jpg",
+        "runtime": 112,
+        "title": "La finestra sul cortile",
+        "tmdb_id": 567,
+        "type": "movie",
+        "vote": 8.3,
+        "vote_count": 7556,
+        "year": 1954
+      },
+      {
+        "genres": [
+          "Crime",
+          "Thriller",
+          "Dramma"
+        ],
+        "overview": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato",
+        "poster": "https://image.tmdb.org/t/p/w342/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
+        "runtime": 122,
+        "title": "Joker",
+        "tmdb_id": 475557,
+        "type": "movie",
+        "vote": 8.1,
+        "vote_count": 28849,
+        "year": 2019
+      },
+      {
+        "genres": [
+          "Crime",
+          "Storia",
+          "Dramma"
+        ],
+        "overview": "All’inizio del XX secolo, la scoperta del petrolio trasformò l’esistenza degli Osage che diventarono da un giorno all’altro immensamente ricchi. L’improvviso benessere di questi nativi americani attirò l’interesse dei bianchi che iniziarono a manipolare, estorcere e sottrarre con",
+        "poster": "https://image.tmdb.org/t/p/w342/l7CXClIApqEWrUaaSNFBMvFtKQ2.jpg",
+        "runtime": 206,
+        "title": "Killers of the Flower Moon",
+        "tmdb_id": 466420,
+        "type": "movie",
+        "vote": 7.4,
+        "vote_count": 4542,
+        "year": 2023
+      }
+    ],
+    "movie:238": [
+      {
+        "genres": [
+          "Crime",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Quando tre adolescenti figli di operai sono ammessi in una delle scuole private più esclusive della Spagna, lo scontro con i ricchi coetanei sfocia in un omicidio.",
+        "poster": "https://image.tmdb.org/t/p/w342/zmBe87eko8nEJqiEJUYD6qpjyPE.jpg",
+        "runtime": 0,
+        "title": "Élite",
+        "tmdb_id": 76669,
+        "type": "tv",
+        "vote": 8.0,
+        "vote_count": 9455,
+        "year": 2018
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma"
+        ],
+        "overview": "Mr. Robot è un thriller tecnologico che segue le vicende di Elliot, un giovane programmatore che di giorno lavora come ingegnere in una ditta di sicurezza informatica, e di notte è un hacker giustiziere. Elliot si trova a un bivio quando il misterioso leader di un gruppo di hacke",
+        "poster": "https://image.tmdb.org/t/p/w342/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
+        "runtime": 0,
+        "title": "Mr. Robot",
+        "tmdb_id": 62560,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 5760,
+        "year": 2015
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma"
+        ],
+        "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
+        "poster": "https://image.tmdb.org/t/p/w342/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
+        "runtime": 0,
+        "title": "I Soprano",
+        "tmdb_id": 1398,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 3850,
+        "year": 1999
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Un insegnante di chimica con un cancro allo stadio terminale comincia a produrre e spacciare metanfetamina con un suo ex studente per assicurare un futuro alla famiglia.",
+        "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+        "runtime": 0,
+        "title": "Breaking Bad",
+        "tmdb_id": 1396,
+        "type": "tv",
+        "vote": 9.0,
+        "vote_count": 19291,
+        "year": 2008
+      },
+      {
+        "genres": [
+          "Crime",
+          "Thriller",
+          "Dramma"
+        ],
+        "overview": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato",
+        "poster": "https://image.tmdb.org/t/p/w342/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
+        "runtime": 122,
+        "title": "Joker",
+        "tmdb_id": 475557,
+        "type": "movie",
+        "vote": 8.1,
+        "vote_count": 28849,
+        "year": 2019
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Il quartiere ebraico della New York anni '20 costituisce il campo delle gesta di una piccola banda di ragazzini. Li capeggiano Max e Noodles, la strada è il loro regno per scippi, furterelli, ricatti al poliziotto di zona e così via. Ma i ragazzi crescono, e l'epoca del proibizio",
+        "poster": "https://image.tmdb.org/t/p/w342/A0Va4hHmMfuU6WPIIeSXFUl5gjN.jpg",
+        "runtime": 229,
+        "title": "C'era una volta in America",
+        "tmdb_id": 311,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 6360,
+        "year": 1984
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
+        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
+        "runtime": 142,
+        "title": "Le ali della libertà",
+        "tmdb_id": 278,
+        "type": "movie",
+        "vote": 8.7,
+        "vote_count": 32048,
+        "year": 1994
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
+        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
+        "runtime": 180,
+        "title": "The Wolf of Wall Street",
+        "tmdb_id": 106646,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 27107,
+        "year": 2013
+      }
+    ],
+    "movie:24": [
+      {
+        "genres": [
+          "Dramma",
+          "Crime",
+          "Azione"
+        ],
+        "overview": "Bruce Wayne, figlio di un illuminato filantropo di Gotham City, vede i suoi genitori assassinati da un rapinatore. Incapace di liberarsi del senso di colpa, inizia un vagabondaggio che lo porta fin sulle vette dell'Himalaya, dove Ra's Al Ghul e il suo fido Ducard lo iniziano alla",
+        "poster": "https://image.tmdb.org/t/p/w342/2eNeMwCncDvcJZ4AqKndWX71wDc.jpg",
+        "runtime": 140,
+        "title": "Batman Begins",
+        "tmdb_id": 272,
+        "type": "movie",
+        "vote": 7.7,
+        "vote_count": 23666,
+        "year": 2005
+      },
+      {
+        "genres": [
+          "Azione",
+          "Crime",
+          "Thriller"
+        ],
+        "overview": "La brutale campagna di vendetta di un uomo assume una portata nazionale dopo che si scopre che è un ex agente di una potente organizzazione clandestina nota come \"Apicoltori\".",
+        "poster": "https://image.tmdb.org/t/p/w342/ctJLZO2E4gWkSwXG06y9bE2jfTN.jpg",
+        "runtime": 106,
+        "title": "The Beekeeper",
+        "tmdb_id": 866398,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4773,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Azione",
+          "Thriller",
+          "Crime"
+        ],
+        "overview": "John Wick trova una via per sconfiggere la Gran Tavola. Ma prima di guadagnare la libertà, Wick deve affrontare un nuovo nemico che ha potenti alleanze in tutto il mondo e ha mezzi tali da tramutare vecchi amici in nuovi nemici.",
+        "poster": "https://image.tmdb.org/t/p/w342/uD6w5fB04cgYye6G8qJ7gPtDZFb.jpg",
+        "runtime": 169,
+        "title": "John Wick 4",
+        "tmdb_id": 603692,
+        "type": "movie",
+        "vote": 7.7,
+        "vote_count": 8624,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Azione",
+          "Crime",
+          "Thriller"
+        ],
+        "overview": "Sono passati otto anni da quando Batman è svanito nella notte, trasformandosi in un istante da eroe a fuggitivo. Prendendosi la colpa della morte del procuratore Harvey Dent, il Cavaliere oscuro ha sacrificato tutto per ciò che lui e il Commissario Gordon speravano fosse un bene ",
+        "poster": "https://image.tmdb.org/t/p/w342/p2JzxFRAlbxS4EvWMo4yiYZXu1W.jpg",
+        "runtime": 165,
+        "title": "Il cavaliere oscuro - Il ritorno",
+        "tmdb_id": 49026,
+        "type": "movie",
+        "vote": 7.8,
+        "vote_count": 25456,
+        "year": 2012
+      },
+      {
+        "genres": [
+          "Azione",
+          "Crime",
+          "Thriller"
+        ],
+        "overview": "Nel corso di molte sfide, Dom Toretto e la sua famiglia hanno superato in astuzia, coraggio e abilità tutti i nemici che hanno incontrato sul loro cammino. Ora si trovano di fronte all'avversario più letale che abbiano mai affrontato: una minaccia terribile che emerge dalle ombre",
+        "poster": "https://image.tmdb.org/t/p/w342/hC6mLdlgpFU63FOduX80xaGevGj.jpg",
+        "runtime": 141,
+        "title": "Fast X",
+        "tmdb_id": 385687,
+        "type": "movie",
+        "vote": 7.0,
+        "vote_count": 6675,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Crime"
+        ],
+        "overview": "Dom Cobb possiede una qualifica speciale: è in grado di inserirsi nei sogni altrui per prelevare i segreti nascosti nel più profondo del subconscio. Viene contattato da Saito, un potentissimo industriale di origine giapponese, il quale gli chiede di tentare l'operazione opposta. ",
+        "poster": "https://image.tmdb.org/t/p/w342/5QHWgqaBxZI1eM5e3YhyKzY5o3z.jpg",
+        "runtime": 148,
+        "title": "Inception",
+        "tmdb_id": 27205,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 40954,
+        "year": 2010
+      },
+      {
+        "genres": [
+          "Crime",
+          "Azione",
+          "Thriller"
+        ],
+        "overview": "Messico, 2016. Due poliziotti incrociano l'obiettivo di un'operazione militare finita male. Si tratta di uno dei killer più pericolosi al mondo al soldo di un cartello criminale.",
+        "poster": "https://image.tmdb.org/t/p/w342/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
+        "runtime": 91,
+        "title": "La captura",
+        "tmdb_id": 1621552,
+        "type": "movie",
+        "vote": 8.7,
+        "vote_count": 1012,
+        "year": 2026
+      },
+      {
+        "genres": [
+          "Azione",
+          "Thriller",
+          "Crime"
+        ],
+        "overview": "Il crimine organizzato a Gotham City ha le ore contate. Batman, il tenente Gordon, il nuovo Procuratore Distrettuale e alcuni improbabili epigoni dell'Uomo Pipistrello in imbottiture da hockey hanno dichiarato guerra ai criminali. La loro fortuna e i loro dollari, accumulati in u",
+        "poster": "https://image.tmdb.org/t/p/w342/qIhsgno1mjbzUbs4H6DaRjhskAR.jpg",
+        "runtime": 146,
+        "title": "Il cavaliere oscuro",
+        "tmdb_id": 155,
+        "type": "movie",
+        "vote": 8.5,
+        "vote_count": 37608,
+        "year": 2008
+      }
+    ],
+    "movie:278": [
+      {
+        "genres": [
+          "Crime",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Quando tre adolescenti figli di operai sono ammessi in una delle scuole private più esclusive della Spagna, lo scontro con i ricchi coetanei sfocia in un omicidio.",
+        "poster": "https://image.tmdb.org/t/p/w342/zmBe87eko8nEJqiEJUYD6qpjyPE.jpg",
+        "runtime": 0,
+        "title": "Élite",
+        "tmdb_id": 76669,
+        "type": "tv",
+        "vote": 8.0,
+        "vote_count": 9455,
+        "year": 2018
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma"
+        ],
+        "overview": "Mr. Robot è un thriller tecnologico che segue le vicende di Elliot, un giovane programmatore che di giorno lavora come ingegnere in una ditta di sicurezza informatica, e di notte è un hacker giustiziere. Elliot si trova a un bivio quando il misterioso leader di un gruppo di hacke",
+        "poster": "https://image.tmdb.org/t/p/w342/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
+        "runtime": 0,
+        "title": "Mr. Robot",
+        "tmdb_id": 62560,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 5760,
+        "year": 2015
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma"
+        ],
+        "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
+        "poster": "https://image.tmdb.org/t/p/w342/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
+        "runtime": 0,
+        "title": "I Soprano",
+        "tmdb_id": 1398,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 3850,
+        "year": 1999
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Un insegnante di chimica con un cancro allo stadio terminale comincia a produrre e spacciare metanfetamina con un suo ex studente per assicurare un futuro alla famiglia.",
+        "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+        "runtime": 0,
+        "title": "Breaking Bad",
+        "tmdb_id": 1396,
+        "type": "tv",
+        "vote": 9.0,
+        "vote_count": 19291,
+        "year": 2008
+      },
+      {
+        "genres": [
+          "Crime",
+          "Thriller",
+          "Dramma"
+        ],
+        "overview": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato",
+        "poster": "https://image.tmdb.org/t/p/w342/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
+        "runtime": 122,
+        "title": "Joker",
+        "tmdb_id": 475557,
+        "type": "movie",
+        "vote": 8.1,
+        "vote_count": 28849,
+        "year": 2019
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Il quartiere ebraico della New York anni '20 costituisce il campo delle gesta di una piccola banda di ragazzini. Li capeggiano Max e Noodles, la strada è il loro regno per scippi, furterelli, ricatti al poliziotto di zona e così via. Ma i ragazzi crescono, e l'epoca del proibizio",
+        "poster": "https://image.tmdb.org/t/p/w342/A0Va4hHmMfuU6WPIIeSXFUl5gjN.jpg",
+        "runtime": 229,
+        "title": "C'era una volta in America",
+        "tmdb_id": 311,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 6360,
+        "year": 1984
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produtto",
+        "poster": "https://image.tmdb.org/t/p/w342/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
+        "runtime": 175,
+        "title": "Il padrino",
+        "tmdb_id": 238,
+        "type": "movie",
+        "vote": 8.7,
+        "vote_count": 24135,
+        "year": 1972
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
+        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
+        "runtime": 180,
+        "title": "The Wolf of Wall Street",
+        "tmdb_id": 106646,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 27107,
+        "year": 2013
+      }
+    ],
+    "movie:311": [
+      {
+        "genres": [
+          "Crime",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Quando tre adolescenti figli di operai sono ammessi in una delle scuole private più esclusive della Spagna, lo scontro con i ricchi coetanei sfocia in un omicidio.",
+        "poster": "https://image.tmdb.org/t/p/w342/zmBe87eko8nEJqiEJUYD6qpjyPE.jpg",
+        "runtime": 0,
+        "title": "Élite",
+        "tmdb_id": 76669,
+        "type": "tv",
+        "vote": 8.0,
+        "vote_count": 9455,
+        "year": 2018
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma"
+        ],
+        "overview": "Mr. Robot è un thriller tecnologico che segue le vicende di Elliot, un giovane programmatore che di giorno lavora come ingegnere in una ditta di sicurezza informatica, e di notte è un hacker giustiziere. Elliot si trova a un bivio quando il misterioso leader di un gruppo di hacke",
+        "poster": "https://image.tmdb.org/t/p/w342/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
+        "runtime": 0,
+        "title": "Mr. Robot",
+        "tmdb_id": 62560,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 5760,
+        "year": 2015
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma"
+        ],
+        "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
+        "poster": "https://image.tmdb.org/t/p/w342/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
+        "runtime": 0,
+        "title": "I Soprano",
+        "tmdb_id": 1398,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 3850,
+        "year": 1999
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Un insegnante di chimica con un cancro allo stadio terminale comincia a produrre e spacciare metanfetamina con un suo ex studente per assicurare un futuro alla famiglia.",
+        "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+        "runtime": 0,
+        "title": "Breaking Bad",
+        "tmdb_id": 1396,
+        "type": "tv",
+        "vote": 9.0,
+        "vote_count": 19291,
+        "year": 2008
+      },
+      {
+        "genres": [
+          "Crime",
+          "Thriller",
+          "Dramma"
+        ],
+        "overview": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato",
+        "poster": "https://image.tmdb.org/t/p/w342/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
+        "runtime": 122,
+        "title": "Joker",
+        "tmdb_id": 475557,
+        "type": "movie",
+        "vote": 8.1,
+        "vote_count": 28849,
+        "year": 2019
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
+        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
+        "runtime": 142,
+        "title": "Le ali della libertà",
+        "tmdb_id": 278,
+        "type": "movie",
+        "vote": 8.7,
+        "vote_count": 32048,
+        "year": 1994
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produtto",
+        "poster": "https://image.tmdb.org/t/p/w342/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
+        "runtime": 175,
+        "title": "Il padrino",
+        "tmdb_id": 238,
+        "type": "movie",
+        "vote": 8.7,
+        "vote_count": 24135,
+        "year": 1972
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
+        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
+        "runtime": 180,
+        "title": "The Wolf of Wall Street",
+        "tmdb_id": 106646,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 27107,
+        "year": 2013
+      }
+    ],
+    "movie:329": [
+      {
+        "genres": [
+          "Fantascienza",
+          "Azione",
+          "Avventura"
+        ],
+        "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato",
+        "poster": "https://image.tmdb.org/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+        "runtime": 144,
+        "title": "Spider-Man: Brand New Day",
+        "tmdb_id": 969681,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 7463,
+        "year": 2026
+      },
+      {
+        "genres": [
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "L’insegnante di scienze Ryland Grace si sveglia su un’astronave lontano anni luce da casa senza alcun ricordo di chi sia o di come sia arrivato lì. Con il riaffiorare della sua memoria, torna alla luce lo scopo della sua missione: risolvere l’enigma della misteriosa sostanza che ",
+        "poster": "https://image.tmdb.org/t/p/w342/gPC1X3mwqwX50Ye3qwwPt7iW3Ma.jpg",
+        "runtime": 156,
+        "title": "L'ultima missione: Project Hail Mary",
+        "tmdb_id": 687163,
+        "type": "movie",
+        "vote": 8.6,
+        "vote_count": 9200,
+        "year": 2026
+      },
+      {
+        "genres": [
+          "Fantascienza",
+          "Avventura",
+          "Azione"
+        ],
+        "overview": "Peter Quill, ancora provato dalla perdita di Gamora, deve riunire la sua squadra per difendere l'universo e proteggere uno di loro. Una missione che, se non sarà portata a termine con successo, potrebbe portare alla fine dei Guardiani così come li conosciamo.",
+        "poster": "https://image.tmdb.org/t/p/w342/sLMcJW43RrNcLcyVjgueqTM2eO2.jpg",
+        "runtime": 150,
+        "title": "Guardiani della Galassia Vol. 3",
+        "tmdb_id": 447365,
+        "type": "movie",
+        "vote": 7.9,
+        "vote_count": 9238,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "L'audace esploratore Peter Quill è inseguito dai cacciatori di taglie per aver rubato una misteriosa sfera ambita da Ronan, un essere malvagio la cui sfrenata ambizione minaccia l'intero universo. Per sfuggire all’ostinato Ronan, Quill è costretto a una scomoda alleanza con quatt",
+        "poster": "https://image.tmdb.org/t/p/w342/km1QPJeX93KCp6fqAcBf4Urijtc.jpg",
+        "runtime": 122,
+        "title": "Guardiani della Galassia",
+        "tmdb_id": 118340,
+        "type": "movie",
+        "vote": 7.9,
+        "vote_count": 30797,
+        "year": 2014
+      },
+      {
+        "genres": [
+          "Azione",
+          "Avventura",
+          "Fantascienza"
+        ],
+        "overview": "Quando Tony Stark riprende un programma di mantenimento della pace in disuso, qualcosa va storto e la squadra degli eroi più potenti della Terra composta da Iron Man, Captain America, Thor, l’Incredibile Hulk, Vedova Nera e Occhio di Falco, sarà messa a dura prova per salvare il ",
+        "poster": "https://image.tmdb.org/t/p/w342/pYEHarIwyYSM1bXs5FtpL2GZELy.jpg",
+        "runtime": 141,
+        "title": "Avengers: Age of Ultron",
+        "tmdb_id": 99861,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 25492,
+        "year": 2015
+      },
+      {
+        "genres": [
+          "Fantascienza",
+          "Avventura",
+          "Fantasy"
+        ],
+        "overview": "In seguito alla devastante guerra contro la RDA e alla perdita del loro figlio maggiore, Jake Sully e Neytiri affrontano una nuova minaccia su Pandora: il Popolo della Cenere, una tribù Na'vi violenta e assetata di potere guidata dagli spietati Varang. La famiglia di Jake deve lo",
+        "poster": "https://image.tmdb.org/t/p/w342/kvivMhuEuzXuaj0UMjAAmrXVvWn.jpg",
+        "runtime": 197,
+        "title": "Avatar: Fuoco e cenere",
+        "tmdb_id": 83533,
+        "type": "movie",
+        "vote": 7.6,
+        "vote_count": 4795,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Azione",
+          "Avventura",
+          "Fantascienza"
+        ],
+        "overview": "L'epica battaglia continua! Una nuovissima avventura che vedrà l'onnipotente Kong e il temibile Godzilla combattere fianco a fianco contro una colossale minaccia sconosciuta che si cela nel nostro mondo, mettendo a dura prova la loro stessa esistenza... e la nostra. \"Godzilla e K",
+        "poster": "https://image.tmdb.org/t/p/w342/bliMVin0cfdWAwOME4G1Se4b7hq.jpg",
+        "runtime": 115,
+        "title": "Godzilla e Kong - Il nuovo impero",
+        "tmdb_id": 823464,
+        "type": "movie",
+        "vote": 7.0,
+        "vote_count": 5026,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Mentre il mondo va in rovina, la giovane Furiosa viene strappata dal Luogo Verde delle Molte Madri, e cade nelle mani di una grande Orda di Motociclisti guidata dal Signore della Guerra Dementus. Attraversando le Terre Desolate, si imbattono nella Cittadella presieduta da Immorta",
+        "poster": "https://image.tmdb.org/t/p/w342/fMG7ALVMYT8mVY9zQyVPIFCzQnN.jpg",
+        "runtime": 148,
+        "title": "Furiosa: A Mad Max Saga",
+        "tmdb_id": 786892,
+        "type": "movie",
+        "vote": 7.4,
+        "vote_count": 5470,
+        "year": 2024
+      }
+    ],
+    "movie:354912": [
+      {
+        "genres": [
+          "Animazione",
+          "Avventura",
+          "Famiglia",
+          "Commedia"
+        ],
+        "overview": "Il mondo animale è cambiato: non è più diviso in due fra docili prede e feroci predatori, ma armoniosamente coabitato da entrambi. Judy è una coniglietta dalle grandi ambizioni che sogna di diventare poliziotta, poiché le è stato insegnato che tutto è possibile in questo nuovo mo",
+        "poster": "https://image.tmdb.org/t/p/w342/AhaTwhvkPjwCeYXVEkJECyk5zkl.jpg",
+        "runtime": 108,
+        "title": "Zootropolis",
+        "tmdb_id": 269149,
+        "type": "movie",
+        "vote": 7.8,
+        "vote_count": 18853,
+        "year": 2016
+      },
+      {
+        "genres": [
+          "Famiglia",
+          "Commedia",
+          "Animazione",
+          "Avventura"
+        ],
+        "overview": "Guidati da Woody, i giocattoli di Andy vivono felici nella sua stanza fino al compleanno di Andy che porta Buzz Lightyear sulla scena. Temendo di perdere il suo posto nel cuore di Andy, Woody trama contro Buzz. Ma quando le circostanze separano Buzz e Woody dal loro proprietario,",
+        "poster": "https://image.tmdb.org/t/p/w342/9E1UvfLS9PIO9c8TJEOQ7kfFq3Z.jpg",
+        "runtime": 81,
+        "title": "Toy Story - Il mondo dei giocattoli",
+        "tmdb_id": 862,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 20949,
+        "year": 1995
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Famiglia",
+          "Avventura"
+        ],
+        "overview": "Carl Fredricksen ha trascorso tutta la vita sognando di esplorare il mondo e di vivere appieno ogni istante. Ma a 78 anni, la vita sembra essergli sfuggita di mano, finché un colpo di fortuna (e un tenace esploratore di 8 anni di nome Russell) non gli regala una nuova prospettiva",
+        "poster": "https://image.tmdb.org/t/p/w342/j3Ga41uc0y3W8KbKjSfPHQiZYVn.jpg",
+        "runtime": 104,
+        "title": "Up",
+        "tmdb_id": 14160,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 22520,
+        "year": 2009
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Famiglia",
+          "Fantasy",
+          "Avventura"
+        ],
+        "overview": "La piccola Chihiro non sopporta l'idea di traslocare e di perdere i propri amici, ma non può far niente per impedirlo. Proprio quando la famiglia è in viaggio verso la nuova casa, il padre imbocca una strada sterrata che termina davanti a un tunnel misterioso. I genitori sceglier",
+        "poster": "https://image.tmdb.org/t/p/w342/3PV6lq9BNmoyyDXr5tdNeeESEMn.jpg",
+        "runtime": 0,
+        "title": "La città incantata",
+        "tmdb_id": 129,
+        "type": "movie",
+        "vote": 8.5,
+        "vote_count": 19365,
+        "year": 2001
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Famiglia",
+          "Avventura",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Quando l'undicenne Riley si trasferisce in una nuova città, le sue Emozioni si uniscono per aiutarla ad affrontare il cambiamento. Gioia, Paura, Rabbia, Disgusto e Tristezza collaborano tra loro, ma quando Gioia e Tristezza si smarriscono, devono intraprendere un viaggio attraver",
+        "poster": "https://image.tmdb.org/t/p/w342/gsylhwWIeQwX3s2zmjLQuBLlleX.jpg",
+        "runtime": 95,
+        "title": "Inside Out",
+        "tmdb_id": 150540,
+        "type": "movie",
+        "vote": 7.9,
+        "vote_count": 24293,
+        "year": 2015
+      },
+      {
+        "genres": [
+          "Azione",
+          "Avventura",
+          "Animazione",
+          "Famiglia"
+        ],
+        "overview": "Bob Parr ha rinunciato ai suoi giorni da supereroe per dedicarsi al perito assicurativo e crescere i suoi tre figli con la moglie un tempo eroica in periferia. Ma quando riceve un incarico misterioso, è il momento di tornare a indossare il costume.",
+        "poster": "https://image.tmdb.org/t/p/w342/YC2HuIkt6JOyOInuSRnRR9iVLE.jpg",
+        "runtime": 115,
+        "title": "Gli Incredibili - Una \"normale\" famiglia di supereroi",
+        "tmdb_id": 9806,
+        "type": "movie",
+        "vote": 7.7,
+        "vote_count": 19639,
+        "year": 2004
+      },
+      {
+        "genres": [
+          "Azione",
+          "Avventura",
+          "Animazione",
+          "Famiglia",
+          "Fantasy"
+        ],
+        "overview": "Babbo Natale, la Fatina dei denti, il Coniglio di Pasqua e Sandman proteggono i bambini di tutto il mondo, offrendo loro non solo i doni materiali ma anche la capacità di meravigliarsi, di fantasticare, di sperare, di sognare. Li ha scelti tanto tempo fa l'Uomo nella Luna, il sag",
+        "poster": "https://image.tmdb.org/t/p/w342/kxJCpgyKFV017a4L6lw7t0gcoiD.jpg",
+        "runtime": 90,
+        "title": "Le 5 leggende",
+        "tmdb_id": 81188,
+        "type": "movie",
+        "vote": 7.4,
+        "vote_count": 7388,
+        "year": 2012
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Fantasy",
+          "Avventura",
+          "Famiglia"
+        ],
+        "overview": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello de",
+        "poster": "https://image.tmdb.org/t/p/w342/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
+        "runtime": 89,
+        "title": "Shrek",
+        "tmdb_id": 808,
+        "type": "movie",
+        "vote": 7.8,
+        "vote_count": 19720,
+        "year": 2001
+      }
+    ],
+    "movie:359364": [
       {
         "genres": [
           "Documentario"
@@ -2855,8 +2856,82 @@
         "tmdb_id": 1765072,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 450,
+        "vote_count": 457,
         "year": 2026
+      },
+      {
+        "genres": [
+          "Documentario",
+          "Musica"
+        ],
+        "overview": "Dopo anni sotto i riflettori, Selena Gomez conquista una fama inimmaginabile. Ma proprio quando raggiunge un nuovo apice, una svolta inaspettata la trascina nell’oscurità. Questo documentario schietto e intimo ripercorre il suo viaggio di sei anni verso una nuova luce.",
+        "poster": "https://image.tmdb.org/t/p/w342/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "runtime": 95,
+        "title": "Selena Gomez: My Mind & Me",
+        "tmdb_id": 1022256,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 628,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Documentario",
+          "Dramma"
+        ],
+        "overview": "Il conduttore racconta la sua vita e la storia evoluzionistica della vita sulla Terra, soffrendo per la scomparsa di aree selvagge e proponendo prospettive per il futuro.",
+        "poster": "https://image.tmdb.org/t/p/w342/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
+        "runtime": 83,
+        "title": "David Attenborough: una vita sul nostro pianeta",
+        "tmdb_id": 664280,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 487,
+        "year": 2020
+      },
+      {
+        "genres": [
+          "Documentario",
+          "Musica",
+          "Storia"
+        ],
+        "overview": "Giuseppe Tornatore, regista premio Oscar, rende omaggio all'amico e collaboratore Ennio Morricone, ripercorrendo la vita e le opere del leggendario compositore. Lo aiutano le interviste a rinomati registi e musicisti, le registrazioni di alcuni acclamato tour mondiali del maestro",
+        "poster": "https://image.tmdb.org/t/p/w342/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
+        "runtime": 150,
+        "title": "Ennio",
+        "tmdb_id": 396194,
+        "type": "movie",
+        "vote": 8.3,
+        "vote_count": 397,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Documentario"
+        ],
+        "overview": "Carl Sagan copre una vasta gamma di argomenti scientifici, tra cui l'origine della vita e la prospettiva del nostro posto nell'universo.",
+        "poster": "https://image.tmdb.org/t/p/w342/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
+        "runtime": 0,
+        "title": "Cosmo",
+        "tmdb_id": 1430,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 471,
+        "year": 1980
+      },
+      {
+        "genres": [
+          "Documentario"
+        ],
+        "overview": "Pianeta Terra è la prima serie naturalistica girata interamente in HD (alta definizione); un viaggio tra i diversi habitat della Terra, alla scoperta delle forme di vita più affascinanti e dei fenomeni naturali più spettacolari. In oltre 4 anni di riprese sono state realizzate se",
+        "poster": "https://image.tmdb.org/t/p/w342/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
+        "runtime": 0,
+        "title": "Pianeta Terra",
+        "tmdb_id": 1044,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1345,
+        "year": 2006
       }
     ],
     "movie:372058": [
@@ -2873,7 +2948,7 @@
         "tmdb_id": 378064,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 4816,
+        "vote_count": 4819,
         "year": 2016
       },
       {
@@ -2889,7 +2964,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18845,
+        "vote_count": 18848,
         "year": 2016
       },
       {
@@ -2907,7 +2982,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24289,
+        "vote_count": 24293,
         "year": 2015
       },
       {
@@ -2941,7 +3016,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -3006,7 +3081,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13271,
+        "vote_count": 13277,
         "year": 2016
       },
       {
@@ -3022,7 +3097,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18845,
+        "vote_count": 18848,
         "year": 2016
       },
       {
@@ -3040,7 +3115,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24289,
+        "vote_count": 24293,
         "year": 2015
       },
       {
@@ -3074,7 +3149,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -3154,7 +3229,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4538,
+        "vote_count": 4542,
         "year": 2023
       },
       {
@@ -3170,7 +3245,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13083,
+        "vote_count": 13091,
         "year": 2023
       },
       {
@@ -3202,7 +3277,7 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 21996,
+        "vote_count": 21999,
         "year": 2017
       },
       {
@@ -3219,8 +3294,22 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18767,
+        "vote_count": 18772,
         "year": 2014
+      },
+      {
+        "genres": [
+          "Documentario"
+        ],
+        "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
+        "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+        "runtime": 0,
+        "title": "You Can See Everything",
+        "tmdb_id": 1765072,
+        "type": "movie",
+        "vote": 8.3,
+        "vote_count": 457,
+        "year": 2026
       },
       {
         "genres": [
@@ -3235,20 +3324,6 @@
         "vote": 8.7,
         "vote_count": 471,
         "year": 1980
-      },
-      {
-        "genres": [
-          "Documentario"
-        ],
-        "overview": "Pianeta Terra è la prima serie naturalistica girata interamente in HD (alta definizione); un viaggio tra i diversi habitat della Terra, alla scoperta delle forme di vita più affascinanti e dei fenomeni naturali più spettacolari. In oltre 4 anni di riprese sono state realizzate se",
-        "poster": "https://image.tmdb.org/t/p/w342/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
-        "runtime": 0,
-        "title": "Pianeta Terra",
-        "tmdb_id": 1044,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1345,
-        "year": 2006
       }
     ],
     "movie:447365": [
@@ -3265,7 +3340,7 @@
         "tmdb_id": 667538,
         "type": "movie",
         "vote": 7.1,
-        "vote_count": 5564,
+        "vote_count": 5565,
         "year": 2023
       },
       {
@@ -3282,7 +3357,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9660,
+        "vote_count": 9665,
         "year": 2023
       },
       {
@@ -3298,7 +3373,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7433,
+        "vote_count": 7463,
         "year": 2026
       },
       {
@@ -3330,7 +3405,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5465,
+        "vote_count": 5470,
         "year": 2024
       },
       {
@@ -3346,7 +3421,7 @@
         "tmdb_id": 76600,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 14998,
+        "vote_count": 15000,
         "year": 2022
       },
       {
@@ -3362,7 +3437,7 @@
         "tmdb_id": 653346,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 4627,
+        "vote_count": 4630,
         "year": 2024
       },
       {
@@ -3378,7 +3453,7 @@
         "tmdb_id": 545611,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 8781,
+        "vote_count": 8786,
         "year": 2022
       }
     ],
@@ -3396,7 +3471,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13083,
+        "vote_count": 13091,
         "year": 2023
       },
       {
@@ -3412,7 +3487,7 @@
         "tmdb_id": 236235,
         "type": "tv",
         "vote": 7.9,
-        "vote_count": 1107,
+        "vote_count": 1109,
         "year": 2024
       },
       {
@@ -3427,7 +3502,7 @@
         "tmdb_id": 194764,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 1629,
+        "vote_count": 1630,
         "year": 2024
       },
       {
@@ -3458,7 +3533,7 @@
         "tmdb_id": 153312,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 3002,
+        "vote_count": 3004,
         "year": 2022
       },
       {
@@ -3489,7 +3564,7 @@
         "tmdb_id": 76669,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 9454,
+        "vote_count": 9455,
         "year": 2018
       },
       {
@@ -3504,7 +3579,7 @@
         "tmdb_id": 62560,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 5758,
+        "vote_count": 5760,
         "year": 2015
       }
     ],
@@ -3522,7 +3597,7 @@
         "tmdb_id": 274,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 18996,
+        "vote_count": 19000,
         "year": 1991
       },
       {
@@ -3589,7 +3664,7 @@
         "tmdb_id": 76669,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 9454,
+        "vote_count": 9455,
         "year": 2018
       },
       {
@@ -3620,7 +3695,7 @@
         "tmdb_id": 496243,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 21883,
+        "vote_count": 21890,
         "year": 2019
       },
       {
@@ -3636,7 +3711,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4207,
+        "vote_count": 4209,
         "year": 2018
       }
     ],
@@ -3655,7 +3730,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19359,
+        "vote_count": 19365,
         "year": 2001
       },
       {
@@ -3671,7 +3746,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 360,
+        "vote_count": 371,
         "year": 2026
       },
       {
@@ -3687,7 +3762,7 @@
         "tmdb_id": 128,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9535,
+        "vote_count": 9540,
         "year": 1997
       },
       {
@@ -3705,7 +3780,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19715,
+        "vote_count": 19720,
         "year": 2001
       },
       {
@@ -3722,7 +3797,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1506,
+        "vote_count": 1508,
         "year": 2026
       },
       {
@@ -3758,7 +3833,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11403,
+        "vote_count": 11406,
         "year": 2023
       },
       {
@@ -3776,7 +3851,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9455,
+        "vote_count": 9457,
         "year": 2022
       }
     ],
@@ -3865,7 +3940,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20945,
+        "vote_count": 20949,
         "year": 1995
       },
       {
@@ -3882,7 +3957,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22514,
+        "vote_count": 22520,
         "year": 2009
       },
       {
@@ -3899,7 +3974,7 @@
         "tmdb_id": 508947,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 6169,
+        "vote_count": 6172,
         "year": 2022
       },
       {
@@ -3917,7 +3992,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9455,
+        "vote_count": 9457,
         "year": 2022
       }
     ],
@@ -3935,7 +4010,7 @@
         "tmdb_id": 210577,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20813,
+        "vote_count": 20818,
         "year": 2014
       },
       {
@@ -3968,7 +4043,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 26969,
+        "vote_count": 26975,
         "year": 2010
       },
       {
@@ -3984,7 +4059,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3196,
+        "vote_count": 3198,
         "year": 2022
       },
       {
@@ -4000,7 +4075,7 @@
         "tmdb_id": 76669,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 9454,
+        "vote_count": 9455,
         "year": 2018
       },
       {
@@ -4031,7 +4106,7 @@
         "tmdb_id": 46648,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 4542,
+        "vote_count": 4544,
         "year": 2014
       },
       {
@@ -4047,7 +4122,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6778,
+        "vote_count": 6780,
         "year": 2011
       }
     ],
@@ -4064,7 +4139,7 @@
         "tmdb_id": 81356,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 8114,
+        "vote_count": 8115,
         "year": 2019
       },
       {
@@ -4080,7 +4155,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28843,
+        "vote_count": 28849,
         "year": 2019
       },
       {
@@ -4096,7 +4171,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3196,
+        "vote_count": 3198,
         "year": 2022
       },
       {
@@ -4128,7 +4203,7 @@
         "tmdb_id": 76669,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 9454,
+        "vote_count": 9455,
         "year": 2018
       },
       {
@@ -4142,7 +4217,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5978,
+        "vote_count": 5979,
         "year": 2020
       },
       {
@@ -4176,6 +4251,137 @@
         "year": 2020
       }
     ],
+    "movie:671": [
+      {
+        "genres": [
+          "Animazione",
+          "Famiglia",
+          "Fantasy",
+          "Avventura"
+        ],
+        "overview": "La piccola Chihiro non sopporta l'idea di traslocare e di perdere i propri amici, ma non può far niente per impedirlo. Proprio quando la famiglia è in viaggio verso la nuova casa, il padre imbocca una strada sterrata che termina davanti a un tunnel misterioso. I genitori sceglier",
+        "poster": "https://image.tmdb.org/t/p/w342/3PV6lq9BNmoyyDXr5tdNeeESEMn.jpg",
+        "runtime": 0,
+        "title": "La città incantata",
+        "tmdb_id": 129,
+        "type": "movie",
+        "vote": 8.5,
+        "vote_count": 19365,
+        "year": 2001
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Fantasy",
+          "Avventura",
+          "Famiglia"
+        ],
+        "overview": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello de",
+        "poster": "https://image.tmdb.org/t/p/w342/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
+        "runtime": 89,
+        "title": "Shrek",
+        "tmdb_id": 808,
+        "type": "movie",
+        "vote": 7.8,
+        "vote_count": 19720,
+        "year": 2001
+      },
+      {
+        "genres": [
+          "Avventura",
+          "Fantasy",
+          "Azione"
+        ],
+        "overview": "Bilbo Baggins ha deciso di celebrare il suo centoundicesimo compleanno in maniera molto particolare;alla fine della festa, abbandona parenti, amici, conoscenti e il suo affezionato nipote Frodo, cui lascia ogni cosa. Lo stregone Gandalf insiste perché lo hobbit lasci a Frodo anch",
+        "poster": "https://image.tmdb.org/t/p/w342/iZTDPQYgr3rhL7hPIYFt17ATp8.jpg",
+        "runtime": 179,
+        "title": "Il Signore degli Anelli - La Compagnia dell'Anello",
+        "tmdb_id": 120,
+        "type": "movie",
+        "vote": 8.5,
+        "vote_count": 29065,
+        "year": 2001
+      },
+      {
+        "genres": [
+          "Avventura",
+          "Fantasy"
+        ],
+        "overview": "Harry Potter ha tredici anni e deve trascorrere ancora una volta le vacanze estive con i terribili zii Dursley, i suoi unici parenti, che hanno un atteggiamento davvero medioevale nei confronti della magia e vivono nel terrore che qualcuno scopra che il nipote frequenta la Scuola",
+        "poster": "https://image.tmdb.org/t/p/w342/awKY7JPZpNvWWLCPViqmC5j8brj.jpg",
+        "runtime": 142,
+        "title": "Harry Potter e il prigioniero di Azkaban",
+        "tmdb_id": 673,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 24116,
+        "year": 2004
+      },
+      {
+        "genres": [
+          "Fantasy",
+          "Animazione",
+          "Avventura"
+        ],
+        "overview": "Sophie ha diciotto anni e ogni giorno lavora instancabilmente nel negozio di cappelli del suo defunto padre. Un giorno, durante una rara escursione in città, per caso incontra il Mago Howl. Howl è ardito e bello, ma come tutti i maghi un po' smidollato. La Strega della Spazzatura",
+        "poster": "https://image.tmdb.org/t/p/w342/5Sr9s8ZesaDKQhZl2fMuvOxIaxQ.jpg",
+        "runtime": 0,
+        "title": "Il castello errante di Howl",
+        "tmdb_id": 4935,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 11754,
+        "year": 2004
+      },
+      {
+        "genres": [
+          "Avventura",
+          "Fantasy"
+        ],
+        "overview": "Harry Potter sta trascorrendo noiose vacanze estive presso gli zii, oltretutto senza aver ricevuto nemmeno un messaggio dagli amici Ron e Hermione. Colpa di Dobby, elfo domestico che ha intercettato la posta per convincere il ragazzo a lasciare la scuola di magia di Hogwarts dove",
+        "poster": "https://image.tmdb.org/t/p/w342/fuW3lmo0SNI59riA7rKaLv3HT8F.jpg",
+        "runtime": 161,
+        "title": "Harry Potter e la camera dei segreti",
+        "tmdb_id": 672,
+        "type": "movie",
+        "vote": 7.7,
+        "vote_count": 24527,
+        "year": 2002
+      },
+      {
+        "genres": [
+          "Avventura",
+          "Fantasy",
+          "Azione"
+        ],
+        "overview": "La Compagnia dell'Anello è divisa, e ogni speranza è riposta ora in Frodo e Sam, che stanno tentando di attraversare non visti i confini di Mordor, tallonati dall'infido Gollum: Aragorn, Gimli e Legolas sono invece sulle tracce di Merry e Pipino, rapiti dagli Uruk-Hai di Saruman ",
+        "poster": "https://image.tmdb.org/t/p/w342/jIhivyKlNwLmFJ2W6X98vh2XFwu.jpg",
+        "runtime": 180,
+        "title": "Il Signore degli Anelli - Le due torri",
+        "tmdb_id": 121,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 25157,
+        "year": 2002
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Avventura",
+          "Fantasy"
+        ],
+        "overview": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo",
+        "poster": "https://image.tmdb.org/t/p/w342/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
+        "runtime": 0,
+        "title": "Wildwood - I segreti del bosco proibito",
+        "tmdb_id": 791523,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 371,
+        "year": 2026
+      }
+    ],
     "movie:673": [
       {
         "genres": [
@@ -4190,8 +4396,23 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11748,
+        "vote_count": 11754,
         "year": 2004
+      },
+      {
+        "genres": [
+          "Avventura",
+          "Fantasy"
+        ],
+        "overview": "Harry Potter vive con gli zii e il cuginetto sin dalla più tenera età dopo la morte dei suoi genitori. I parenti non lo amano per nulla. Harry sta ormai per compiere undici anni e viene guardato male anche per alcune sue capacità 'magiche'. Che sono effettive perché Harry è figli",
+        "poster": "https://image.tmdb.org/t/p/w342/4PBGbvbZKYBuTv5segH7i96sl9X.jpg",
+        "runtime": 152,
+        "title": "Harry Potter e la pietra filosofale",
+        "tmdb_id": 671,
+        "type": "movie",
+        "vote": 7.9,
+        "vote_count": 30787,
+        "year": 2001
       },
       {
         "genres": [
@@ -4207,7 +4428,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19359,
+        "vote_count": 19365,
         "year": 2001
       },
       {
@@ -4222,7 +4443,7 @@
         "tmdb_id": 674,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23063,
+        "vote_count": 23071,
         "year": 2005
       },
       {
@@ -4238,7 +4459,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23221,
+        "vote_count": 23227,
         "year": 2003
       },
       {
@@ -4254,7 +4475,7 @@
         "tmdb_id": 122,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 28002,
+        "vote_count": 28008,
         "year": 2003
       },
       {
@@ -4270,7 +4491,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 360,
+        "vote_count": 371,
         "year": 2026
       },
       {
@@ -4286,24 +4507,8 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 5900,
+        "vote_count": 5918,
         "year": 2026
-      },
-      {
-        "genres": [
-          "Avventura",
-          "Fantasy",
-          "Animazione"
-        ],
-        "overview": "In seguito allo scontro con un animale posseduto da un demone il principe Ashitaka viene contaminato da una maledizione mortale. Si mette dunque in viaggio per scoprirne l'origine e chiedere una cura al grande Dio Bestia, l'unico in grado di guarirlo. Arrivato nelle regioni da cu",
-        "poster": "https://image.tmdb.org/t/p/w342/3alL6upCn0GX9Rp1RXtGzmJbEQa.jpg",
-        "runtime": 0,
-        "title": "Princess Mononoke",
-        "tmdb_id": 128,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 9535,
-        "year": 1997
       }
     ],
     "movie:687163": [
@@ -4320,7 +4525,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7433,
+        "vote_count": 7463,
         "year": 2026
       },
       {
@@ -4336,7 +4541,7 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9235,
+        "vote_count": 9238,
         "year": 2023
       },
       {
@@ -4352,7 +4557,7 @@
         "tmdb_id": 83533,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4790,
+        "vote_count": 4795,
         "year": 2025
       },
       {
@@ -4368,7 +4573,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 5862,
+        "vote_count": 5865,
         "year": 2025
       },
       {
@@ -4383,7 +4588,7 @@
         "tmdb_id": 329,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18731,
+        "vote_count": 18734,
         "year": 1993
       },
       {
@@ -4399,7 +4604,7 @@
         "tmdb_id": 118340,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 30793,
+        "vote_count": 30797,
         "year": 2014
       },
       {
@@ -4431,7 +4636,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5465,
+        "vote_count": 5470,
         "year": 2024
       }
     ],
@@ -4450,7 +4655,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1506,
+        "vote_count": 1508,
         "year": 2026
       },
       {
@@ -4467,7 +4672,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2341,
+        "vote_count": 2343,
         "year": 2026
       },
       {
@@ -4483,7 +4688,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11748,
+        "vote_count": 11754,
         "year": 2004
       },
       {
@@ -4500,7 +4705,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19359,
+        "vote_count": 19365,
         "year": 2001
       },
       {
@@ -4516,7 +4721,7 @@
         "tmdb_id": 128,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9535,
+        "vote_count": 9540,
         "year": 1997
       },
       {
@@ -4534,7 +4739,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11403,
+        "vote_count": 11406,
         "year": 2023
       },
       {
@@ -4570,7 +4775,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19715,
+        "vote_count": 19720,
         "year": 2001
       }
     ],
@@ -4656,7 +4861,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24289,
+        "vote_count": 24293,
         "year": 2015
       },
       {
@@ -4673,7 +4878,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -4704,7 +4909,7 @@
         "tmdb_id": 154385,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 1100,
+        "vote_count": 1101,
         "year": 2023
       }
     ],
@@ -4723,7 +4928,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22514,
+        "vote_count": 22520,
         "year": 2009
       },
       {
@@ -4741,7 +4946,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19715,
+        "vote_count": 19720,
         "year": 2001
       },
       {
@@ -4759,7 +4964,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11403,
+        "vote_count": 11406,
         "year": 2023
       },
       {
@@ -4777,7 +4982,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9455,
+        "vote_count": 9457,
         "year": 2022
       },
       {
@@ -4794,7 +4999,7 @@
         "tmdb_id": 269149,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 18846,
+        "vote_count": 18853,
         "year": 2016
       },
       {
@@ -4812,7 +5017,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24289,
+        "vote_count": 24293,
         "year": 2015
       },
       {
@@ -4829,7 +5034,7 @@
         "tmdb_id": 1022789,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 7234,
+        "vote_count": 7235,
         "year": 2024
       },
       {
@@ -4863,7 +5068,7 @@
         "tmdb_id": 603692,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 8620,
+        "vote_count": 8624,
         "year": 2023
       },
       {
@@ -4879,7 +5084,7 @@
         "tmdb_id": 385687,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 6674,
+        "vote_count": 6675,
         "year": 2023
       },
       {
@@ -4912,7 +5117,7 @@
         "tmdb_id": 1621552,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 1013,
+        "vote_count": 1012,
         "year": 2026
       },
       {
@@ -4945,7 +5150,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25453,
+        "vote_count": 25456,
         "year": 2012
       },
       {
@@ -4961,7 +5166,7 @@
         "tmdb_id": 155,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 37600,
+        "vote_count": 37608,
         "year": 2008
       },
       {
@@ -4977,140 +5182,8 @@
         "tmdb_id": 575264,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 5579,
+        "vote_count": 5582,
         "year": 2023
-      }
-    ],
-    "movie:891621": [
-      {
-        "genres": [
-          "Thriller",
-          "Crime",
-          "Commedia"
-        ],
-        "overview": "Un gruppo di ex rivoluzionari si riunisce quando un loro perfido nemico riemerge dal loro passato, dopo sedici anni di silenzio. Il gruppo avrà il duro compito di salvare la figlia di uno di loro, prima che accada l'inevitabile.",
-        "poster": "https://image.tmdb.org/t/p/w342/3TjxuSfBSkhB8OvBov7Dk4L0Bcd.jpg",
-        "runtime": 162,
-        "title": "Una battaglia dopo l’altra",
-        "tmdb_id": 1054867,
-        "type": "movie",
-        "vote": 7.3,
-        "vote_count": 4649,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Thriller",
-          "Crime",
-          "Commedia"
-        ],
-        "overview": "Le vite di due gangster, di un pugile e della moglie di un potente boss della malavita finiscono per intrecciarsi in una paradossale storia di violenza, vendetta e redenzione.",
-        "poster": "https://image.tmdb.org/t/p/w342/hOpN58hkQGZph5LHhyRrryy1hzF.jpg",
-        "runtime": 154,
-        "title": "Pulp Fiction",
-        "tmdb_id": 680,
-        "type": "movie",
-        "vote": 8.5,
-        "vote_count": 31499,
-        "year": 1994
-      },
-      {
-        "genres": [
-          "Crime",
-          "Azione",
-          "Thriller"
-        ],
-        "overview": "Messico, 2016. Due poliziotti incrociano l'obiettivo di un'operazione militare finita male. Si tratta di uno dei killer più pericolosi al mondo al soldo di un cartello criminale.",
-        "poster": "https://image.tmdb.org/t/p/w342/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
-        "runtime": 91,
-        "title": "La captura",
-        "tmdb_id": 1621552,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 1013,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Thriller",
-          "Dramma",
-          "Azione",
-          "Crime"
-        ],
-        "overview": "Dopo il rapimento del figlio, un candidato a sindaco di Los Angeles e la moglie tentano di racimolare il riscatto affrontando scelte che rischiano di distruggere la loro vita.",
-        "poster": "https://image.tmdb.org/t/p/w342/2bSbPh4m29yW4vj3zLWFGou9E9K.jpg",
-        "runtime": 109,
-        "title": "Animals",
-        "tmdb_id": 1236045,
-        "type": "movie",
-        "vote": 6.8,
-        "vote_count": 785,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Azione",
-          "Crime",
-          "Thriller"
-        ],
-        "overview": "La brutale campagna di vendetta di un uomo assume una portata nazionale dopo che si scopre che è un ex agente di una potente organizzazione clandestina nota come \"Apicoltori\".",
-        "poster": "https://image.tmdb.org/t/p/w342/ctJLZO2E4gWkSwXG06y9bE2jfTN.jpg",
-        "runtime": 106,
-        "title": "The Beekeeper",
-        "tmdb_id": 866398,
-        "type": "movie",
-        "vote": 7.3,
-        "vote_count": 4771,
-        "year": 2024
-      },
-      {
-        "genres": [
-          "Azione",
-          "Crime",
-          "Dramma",
-          "Thriller"
-        ],
-        "overview": "La polizia di Macao richiama in servizio un agente esperto nel tracciamento, attualmente in pensione, per aiutarli a catturare una pericolosa banda di ladri professionisti.",
-        "poster": "https://image.tmdb.org/t/p/w342/aTq2VZLuQzwfCPiBlWeJG8z6XKD.jpg",
-        "runtime": 142,
-        "title": "The Shadow's Edge - Colpo su colpo",
-        "tmdb_id": 1419406,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 1648,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Crime",
-          "Thriller",
-          "Dramma"
-        ],
-        "overview": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato",
-        "poster": "https://image.tmdb.org/t/p/w342/y1AthYH1r2j4N4cYn2HdrEGgrnJ.jpg",
-        "runtime": 122,
-        "title": "Joker",
-        "tmdb_id": 475557,
-        "type": "movie",
-        "vote": 8.1,
-        "vote_count": 28843,
-        "year": 2019
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
-        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
-        "runtime": 180,
-        "title": "The Wolf of Wall Street",
-        "tmdb_id": 106646,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 27101,
-        "year": 2013
       }
     ],
     "movie:911430": [
@@ -5144,7 +5217,7 @@
         "tmdb_id": 929590,
         "type": "movie",
         "vote": 6.8,
-        "vote_count": 4794,
+        "vote_count": 4796,
         "year": 2024
       },
       {
@@ -5176,7 +5249,7 @@
         "tmdb_id": 361743,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 12030,
+        "vote_count": 12032,
         "year": 2022
       },
       {
@@ -5192,7 +5265,7 @@
         "tmdb_id": 98,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22022,
+        "vote_count": 22027,
         "year": 2000
       },
       {
@@ -5207,7 +5280,7 @@
         "tmdb_id": 346,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 4507,
+        "vote_count": 4508,
         "year": 1954
       },
       {
@@ -5223,7 +5296,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23662,
+        "vote_count": 23666,
         "year": 2005
       },
       {
@@ -5239,7 +5312,7 @@
         "tmdb_id": 263115,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 21192,
+        "vote_count": 21195,
         "year": 2017
       }
     ],
@@ -5257,7 +5330,7 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9235,
+        "vote_count": 9238,
         "year": 2023
       },
       {
@@ -5273,7 +5346,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 5862,
+        "vote_count": 5865,
         "year": 2025
       },
       {
@@ -5289,7 +5362,7 @@
         "tmdb_id": 118340,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 30793,
+        "vote_count": 30797,
         "year": 2014
       },
       {
@@ -5321,7 +5394,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5465,
+        "vote_count": 5470,
         "year": 2024
       },
       {
@@ -5337,7 +5410,7 @@
         "tmdb_id": 653346,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 4627,
+        "vote_count": 4630,
         "year": 2024
       },
       {
@@ -5353,7 +5426,7 @@
         "tmdb_id": 667538,
         "type": "movie",
         "vote": 7.1,
-        "vote_count": 5564,
+        "vote_count": 5565,
         "year": 2023
       },
       {
@@ -5370,7 +5443,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9660,
+        "vote_count": 9665,
         "year": 2023
       }
     ],
@@ -5389,7 +5462,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -5421,7 +5494,7 @@
         "tmdb_id": 114410,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2407,
+        "vote_count": 2409,
         "year": 2022
       },
       {
@@ -5438,7 +5511,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6202,
+        "vote_count": 6204,
         "year": 2021
       },
       {
@@ -5454,7 +5527,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6377,
+        "vote_count": 6378,
         "year": 2021
       },
       {
@@ -5470,7 +5543,7 @@
         "tmdb_id": 91363,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4793,
+        "vote_count": 4794,
         "year": 2021
       },
       {
@@ -5521,7 +5594,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -5554,7 +5627,7 @@
         "tmdb_id": 205715,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 1695,
+        "vote_count": 1696,
         "year": 2023
       },
       {
@@ -5586,7 +5659,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18436,
+        "vote_count": 18439,
         "year": 2010
       },
       {
@@ -5618,7 +5691,7 @@
         "tmdb_id": 94997,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 7373,
+        "vote_count": 7376,
         "year": 2022
       },
       {
@@ -5705,7 +5778,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11662,
+        "vote_count": 11665,
         "year": 2013
       },
       {
@@ -5773,7 +5846,7 @@
         "tmdb_id": 52814,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 3343,
+        "vote_count": 3344,
         "year": 2022
       }
     ],
@@ -5790,7 +5863,7 @@
         "tmdb_id": 113962,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 1781,
+        "vote_count": 1783,
         "year": 2023
       },
       {
@@ -5805,7 +5878,7 @@
         "tmdb_id": 4613,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 4528,
+        "vote_count": 4532,
         "year": 2001
       },
       {
@@ -5853,7 +5926,7 @@
         "tmdb_id": 106379,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 3314,
+        "vote_count": 3317,
         "year": 2024
       },
       {
@@ -5870,7 +5943,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -5885,7 +5958,7 @@
         "tmdb_id": 911430,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 5129,
+        "vote_count": 5134,
         "year": 2025
       },
       {
@@ -5901,7 +5974,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4538,
+        "vote_count": 4542,
         "year": 2023
       }
     ],
@@ -5988,7 +6061,7 @@
         "tmdb_id": 246,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5280,
+        "vote_count": 5282,
         "year": 2005
       },
       {
@@ -6020,7 +6093,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3196,
+        "vote_count": 3198,
         "year": 2022
       },
       {
@@ -6054,7 +6127,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5083,
+        "vote_count": 5085,
         "year": 2008
       },
       {
@@ -6070,7 +6143,7 @@
         "tmdb_id": 76669,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 9454,
+        "vote_count": 9455,
         "year": 2018
       },
       {
@@ -6085,7 +6158,7 @@
         "tmdb_id": 62560,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 5758,
+        "vote_count": 5760,
         "year": 2015
       },
       {
@@ -6100,7 +6173,7 @@
         "tmdb_id": 1398,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 3848,
+        "vote_count": 3850,
         "year": 1999
       },
       {
@@ -6116,7 +6189,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28843,
+        "vote_count": 28849,
         "year": 2019
       },
       {
@@ -6131,7 +6204,7 @@
         "tmdb_id": 311,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 6359,
+        "vote_count": 6360,
         "year": 1984
       },
       {
@@ -6146,7 +6219,7 @@
         "tmdb_id": 278,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 32045,
+        "vote_count": 32048,
         "year": 1994
       },
       {
@@ -6161,7 +6234,7 @@
         "tmdb_id": 238,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 24132,
+        "vote_count": 24135,
         "year": 1972
       }
     ],
@@ -6179,7 +6252,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4439,
+        "vote_count": 4440,
         "year": 1999
       },
       {
@@ -6195,7 +6268,7 @@
         "tmdb_id": 497,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 20266,
+        "vote_count": 20271,
         "year": 1999
       },
       {
@@ -6211,7 +6284,7 @@
         "tmdb_id": 76669,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 9454,
+        "vote_count": 9455,
         "year": 2018
       },
       {
@@ -6226,7 +6299,7 @@
         "tmdb_id": 62560,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 5758,
+        "vote_count": 5760,
         "year": 2015
       },
       {
@@ -6241,7 +6314,7 @@
         "tmdb_id": 1396,
         "type": "tv",
         "vote": 9.0,
-        "vote_count": 19284,
+        "vote_count": 19291,
         "year": 2008
       },
       {
@@ -6257,7 +6330,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28843,
+        "vote_count": 28849,
         "year": 2019
       },
       {
@@ -6272,7 +6345,7 @@
         "tmdb_id": 311,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 6359,
+        "vote_count": 6360,
         "year": 1984
       },
       {
@@ -6287,7 +6360,7 @@
         "tmdb_id": 278,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 32045,
+        "vote_count": 32048,
         "year": 1994
       }
     ],
@@ -6306,7 +6379,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2661,
+        "vote_count": 2662,
         "year": 2009
       },
       {
@@ -6322,7 +6395,7 @@
         "tmdb_id": 1399,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 28301,
+        "vote_count": 28308,
         "year": 2011
       },
       {
@@ -6339,7 +6412,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -6355,7 +6428,7 @@
         "tmdb_id": 106379,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 3314,
+        "vote_count": 3317,
         "year": 2024
       },
       {
@@ -6404,7 +6477,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6202,
+        "vote_count": 6204,
         "year": 2021
       },
       {
@@ -6420,7 +6493,7 @@
         "tmdb_id": 94997,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 7373,
+        "vote_count": 7376,
         "year": 2022
       }
     ],
@@ -6470,7 +6543,7 @@
         "tmdb_id": 2288,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6316,
+        "vote_count": 6319,
         "year": 2005
       },
       {
@@ -6486,7 +6559,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23662,
+        "vote_count": 23666,
         "year": 2005
       },
       {
@@ -6517,7 +6590,7 @@
         "tmdb_id": 1396,
         "type": "tv",
         "vote": 9.0,
-        "vote_count": 19284,
+        "vote_count": 19291,
         "year": 2008
       },
       {
@@ -6533,7 +6606,7 @@
         "tmdb_id": 4607,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 5521,
+        "vote_count": 5524,
         "year": 2004
       },
       {
@@ -6547,7 +6620,7 @@
         "tmdb_id": 1408,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 8098,
+        "vote_count": 8100,
         "year": 2004
       }
     ],
@@ -6566,7 +6639,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11662,
+        "vote_count": 11665,
         "year": 2013
       },
       {
@@ -6666,7 +6739,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -6683,7 +6756,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2190,
+        "vote_count": 2191,
         "year": 2022
       }
     ],
@@ -6701,7 +6774,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3196,
+        "vote_count": 3198,
         "year": 2022
       },
       {
@@ -6733,7 +6806,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6778,
+        "vote_count": 6780,
         "year": 2011
       },
       {
@@ -6749,7 +6822,7 @@
         "tmdb_id": 90669,
         "type": "tv",
         "vote": 7.4,
-        "vote_count": 1647,
+        "vote_count": 1649,
         "year": 2022
       },
       {
@@ -6765,7 +6838,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13106,
+        "vote_count": 13107,
         "year": 2021
       },
       {
@@ -6798,7 +6871,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8051,
+        "vote_count": 8052,
         "year": 2017
       },
       {
@@ -6833,7 +6906,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18436,
+        "vote_count": 18439,
         "year": 2010
       },
       {
@@ -6849,7 +6922,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6778,
+        "vote_count": 6780,
         "year": 2011
       },
       {
@@ -6882,7 +6955,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2661,
+        "vote_count": 2662,
         "year": 2009
       },
       {
@@ -6898,7 +6971,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3196,
+        "vote_count": 3198,
         "year": 2022
       },
       {
@@ -6947,7 +7020,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       }
     ],
@@ -6966,7 +7039,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6202,
+        "vote_count": 6204,
         "year": 2021
       },
       {
@@ -6983,7 +7056,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2661,
+        "vote_count": 2662,
         "year": 2009
       },
       {
@@ -6999,7 +7072,7 @@
         "tmdb_id": 106379,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 3314,
+        "vote_count": 3317,
         "year": 2024
       },
       {
@@ -7016,7 +7089,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2190,
+        "vote_count": 2191,
         "year": 2022
       },
       {
@@ -7032,7 +7105,7 @@
         "tmdb_id": 205715,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 1695,
+        "vote_count": 1696,
         "year": 2023
       },
       {
@@ -7084,137 +7157,6 @@
         "year": 2022
       }
     ],
-    "tv:2190": [
-      {
-        "genres": [
-          "Action & Adventure",
-          "Commedia",
-          "Animazione"
-        ],
-        "overview": "Un ragazzo con un cappello di paglia e dal corpo interamente fatto di gomma parte per l'avventura con un unico sogno: diventare il Re dei pirati. Ma per farlo, come prima cosa dovrà raggruppare una valida ciurma...",
-        "poster": "https://image.tmdb.org/t/p/w342/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
-        "runtime": 0,
-        "title": "One Piece",
-        "tmdb_id": 37854,
-        "type": "tv",
-        "vote": 8.8,
-        "vote_count": 5685,
-        "year": 1999
-      },
-      {
-        "genres": [
-          "Famiglia",
-          "Commedia",
-          "Animazione",
-          "Avventura"
-        ],
-        "overview": "Guidati da Woody, i giocattoli di Andy vivono felici nella sua stanza fino al compleanno di Andy che porta Buzz Lightyear sulla scena. Temendo di perdere il suo posto nel cuore di Andy, Woody trama contro Buzz. Ma quando le circostanze separano Buzz e Woody dal loro proprietario,",
-        "poster": "https://image.tmdb.org/t/p/w342/9E1UvfLS9PIO9c8TJEOQ7kfFq3Z.jpg",
-        "runtime": 81,
-        "title": "Toy Story - Il mondo dei giocattoli",
-        "tmdb_id": 862,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 20945,
-        "year": 1995
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Ippo Makunouchi è un liceale dal carattere timido e gentile. Orfano di padre, infatti, è costretto ad aiutare sua madre nella gestione dell'azienda ittica di famiglia. A scuola, poi, è vittima di un terzetto di bulli, i quali lo tormentano, picchiandolo e insultandolo per il suo ",
-        "poster": "https://image.tmdb.org/t/p/w342/umMYjHm7FjsyllUnC8lWDy9rrZQ.jpg",
-        "runtime": 0,
-        "title": "Hajime no Ippo",
-        "tmdb_id": 42705,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1254,
-        "year": 2000
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia"
-        ],
-        "overview": "Hanamichi Sakuragi è un giovane teppista attaccabrighe che si iscrive al primo anno della scuola superiore Shohoku, nella prefettura di Kanagawa. È particolarmente sfortunato con le ragazze e ciò lo rende il triste bersaglio delle ripetute prese in giro da parte dei suoi amici Mi",
-        "poster": "https://image.tmdb.org/t/p/w342/jabve6ukmlej2TQu2Q7DOm01DUk.jpg",
-        "runtime": 0,
-        "title": "Slam Dunk",
-        "tmdb_id": 42573,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 998,
-        "year": 1993
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Famiglia",
-          "Commedia"
-        ],
-        "overview": "Jesper, il peggior studente dell'Accademia delle Poste, viene spedito su un'isola ghiacciata, oltre il Circolo Polare Artico, dove la gente del posto fatica a scambiare qualche parola e tanto meno lettere. Jesper sta per arrendersi quando trova un'alleata in Alva, un'insegnante d",
-        "poster": "https://image.tmdb.org/t/p/w342/5u38V38eaIkGXAa4gyVHNUfAU4Z.jpg",
-        "runtime": 97,
-        "title": "Klaus - I segreti del Natale",
-        "tmdb_id": 508965,
-        "type": "movie",
-        "vote": 8.2,
-        "vote_count": 4949,
-        "year": 2019
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Famiglia",
-          "Avventura"
-        ],
-        "overview": "Carl Fredricksen ha trascorso tutta la vita sognando di esplorare il mondo e di vivere appieno ogni istante. Ma a 78 anni, la vita sembra essergli sfuggita di mano, finché un colpo di fortuna (e un tenace esploratore di 8 anni di nome Russell) non gli regala una nuova prospettiva",
-        "poster": "https://image.tmdb.org/t/p/w342/j3Ga41uc0y3W8KbKjSfPHQiZYVn.jpg",
-        "runtime": 104,
-        "title": "Up",
-        "tmdb_id": 14160,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 22514,
-        "year": 2009
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Fry, giovane fattorino senza stimoli, consegna una pizza a un laboratorio scientifico e qui rimane intrappolato in una camera criogenica la quale si riapre solo mille anni più tardi. Dopo lo stupore e l’entusiasmo iniziali per essere finito nella New York del 3000, Fry scopre di ",
-        "poster": "https://image.tmdb.org/t/p/w342/xsw6c2dXj2Htf45yQCSWV6z3377.jpg",
-        "runtime": 0,
-        "title": "Futurama",
-        "tmdb_id": 615,
-        "type": "tv",
-        "vote": 8.4,
-        "vote_count": 4021,
-        "year": 1999
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia"
-        ],
-        "overview": "Nella fittizia cittadina di Quahog, nel Rhode Island, la dissacrante famiglia guidata da Peter Griffin e dalla moglie Lois vive assurde vicissitudini quotidiane. Tra i grotteschi problemi dei figli Meg e Chris, i piani di conquista del mondo del neonato Stewie e le ciniche rifles",
-        "poster": "https://image.tmdb.org/t/p/w342/6IwwpmNmOta9UDz5gfvSokPFELL.jpg",
-        "runtime": 0,
-        "title": "I Griffin",
-        "tmdb_id": 1434,
-        "type": "tv",
-        "vote": 7.4,
-        "vote_count": 5251,
-        "year": 1999
-      }
-    ],
     "tv:2316": [
       {
         "genres": [
@@ -7227,7 +7169,7 @@
         "tmdb_id": 1100,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6146,
+        "vote_count": 6147,
         "year": 2005
       },
       {
@@ -7258,7 +7200,7 @@
         "tmdb_id": 81356,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 8114,
+        "vote_count": 8115,
         "year": 2019
       },
       {
@@ -7389,7 +7331,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -7405,7 +7347,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7871,
+        "vote_count": 7872,
         "year": 2013
       },
       {
@@ -7422,7 +7364,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2190,
+        "vote_count": 2191,
         "year": 2022
       },
       {
@@ -7439,7 +7381,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2661,
+        "vote_count": 2662,
         "year": 2009
       },
       {
@@ -7455,7 +7397,7 @@
         "tmdb_id": 246,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5280,
+        "vote_count": 5282,
         "year": 2005
       },
       {
@@ -7523,7 +7465,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6778,
+        "vote_count": 6780,
         "year": 2011
       },
       {
@@ -7539,7 +7481,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18436,
+        "vote_count": 18439,
         "year": 2010
       },
       {
@@ -7586,7 +7528,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27101,
+        "vote_count": 27107,
         "year": 2013
       },
       {
@@ -7602,7 +7544,7 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6335,
+        "vote_count": 6337,
         "year": 2011
       }
     ],
@@ -7620,7 +7562,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6778,
+        "vote_count": 6780,
         "year": 2011
       },
       {
@@ -7652,7 +7594,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18436,
+        "vote_count": 18439,
         "year": 2010
       },
       {
@@ -7715,7 +7657,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27101,
+        "vote_count": 27107,
         "year": 2013
       },
       {
@@ -7731,7 +7673,7 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6335,
+        "vote_count": 6337,
         "year": 2011
       }
     ],
@@ -7785,7 +7727,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11662,
+        "vote_count": 11665,
         "year": 2013
       },
       {
@@ -7906,7 +7848,7 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6335,
+        "vote_count": 6337,
         "year": 2011
       },
       {
@@ -7922,7 +7864,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3196,
+        "vote_count": 3198,
         "year": 2022
       },
       {
@@ -7987,7 +7929,7 @@
         "tmdb_id": 90669,
         "type": "tv",
         "vote": 7.4,
-        "vote_count": 1647,
+        "vote_count": 1649,
         "year": 2022
       },
       {
@@ -8003,7 +7945,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13106,
+        "vote_count": 13107,
         "year": 2021
       }
     ],
@@ -8022,7 +7964,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20945,
+        "vote_count": 20949,
         "year": 1995
       },
       {
@@ -8060,21 +8002,6 @@
       },
       {
         "genres": [
-          "Commedia",
-          "Animazione"
-        ],
-        "overview": "Stanley \"Stan\" Marsh, Eric Cartman e Kyle Broflosky e Kenneth \"Kenny\" McCormick, quattro ragazzi che frequentano la scuola elementare e vivono nella cittadina di South Park, in Colorado. Pestiferi, osceni e sfacciatamente intelligenti i ragazzacci affrontano temi di attualità con",
-        "poster": "https://image.tmdb.org/t/p/w342/2n7yTDBKvBf3B4NRcxnGTTSuPTJ.jpg",
-        "runtime": 0,
-        "title": "South Park",
-        "tmdb_id": 2190,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 5318,
-        "year": 1997
-      },
-      {
-        "genres": [
           "Animazione",
           "Famiglia",
           "Commedia"
@@ -8103,7 +8030,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22514,
+        "vote_count": 22520,
         "year": 2009
       },
       {
@@ -8138,6 +8065,23 @@
         "vote": 8.0,
         "vote_count": 887,
         "year": 2023
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Dramma",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "In questa serie animata musicale per adulti Charlie, la principessa dell’Inferno, persegue l’arduo scopo di riabilitare i demoni per ridurre in maniera pacifica la questione del sovrappopolamento nel suo regno. Per mettere fine allo sterminio annuale imposto dal Paradiso, apre un",
+        "poster": "https://image.tmdb.org/t/p/w342/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
+        "runtime": 0,
+        "title": "Hazbin Hotel",
+        "tmdb_id": 94954,
+        "type": "tv",
+        "vote": 8.5,
+        "vote_count": 1683,
+        "year": 2024
       }
     ],
     "tv:42705": [
@@ -8203,7 +8147,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -8237,7 +8181,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6202,
+        "vote_count": 6204,
         "year": 2021
       },
       {
@@ -8322,7 +8266,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18436,
+        "vote_count": 18439,
         "year": 2010
       },
       {
@@ -8372,7 +8316,7 @@
         "tmdb_id": 48866,
         "type": "tv",
         "vote": 7.9,
-        "vote_count": 8915,
+        "vote_count": 8916,
         "year": 2014
       },
       {
@@ -8388,7 +8332,7 @@
         "tmdb_id": 1412,
         "type": "tv",
         "vote": 6.8,
-        "vote_count": 6596,
+        "vote_count": 6598,
         "year": 2012
       },
       {
@@ -8437,7 +8381,7 @@
         "tmdb_id": 126308,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 2023,
+        "vote_count": 2024,
         "year": 2024
       },
       {
@@ -8468,7 +8412,7 @@
         "tmdb_id": 113962,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 1781,
+        "vote_count": 1783,
         "year": 2023
       },
       {
@@ -8500,7 +8444,7 @@
         "tmdb_id": 1398,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 3848,
+        "vote_count": 3850,
         "year": 1999
       },
       {
@@ -8516,7 +8460,7 @@
         "tmdb_id": 4604,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 4701,
+        "vote_count": 4702,
         "year": 2001
       },
       {
@@ -8583,7 +8527,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -8599,7 +8543,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7871,
+        "vote_count": 7872,
         "year": 2013
       },
       {
@@ -8616,7 +8560,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2190,
+        "vote_count": 2191,
         "year": 2022
       },
       {
@@ -8648,7 +8592,7 @@
         "tmdb_id": 246,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5280,
+        "vote_count": 5282,
         "year": 2005
       },
       {
@@ -8665,7 +8609,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6202,
+        "vote_count": 6204,
         "year": 2021
       }
     ],
@@ -8716,7 +8660,7 @@
         "tmdb_id": 210577,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20813,
+        "vote_count": 20818,
         "year": 2014
       },
       {
@@ -8732,7 +8676,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6778,
+        "vote_count": 6780,
         "year": 2011
       },
       {
@@ -8764,7 +8708,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3196,
+        "vote_count": 3198,
         "year": 2022
       },
       {
@@ -8780,7 +8724,7 @@
         "tmdb_id": 76669,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 9454,
+        "vote_count": 9455,
         "year": 2018
       },
       {
@@ -8814,7 +8758,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6778,
+        "vote_count": 6780,
         "year": 2011
       },
       {
@@ -8863,7 +8807,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3196,
+        "vote_count": 3198,
         "year": 2022
       },
       {
@@ -8895,7 +8839,7 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6335,
+        "vote_count": 6337,
         "year": 2011
       },
       {
@@ -8911,7 +8855,7 @@
         "tmdb_id": 90669,
         "type": "tv",
         "vote": 7.4,
-        "vote_count": 1647,
+        "vote_count": 1649,
         "year": 2022
       },
       {
@@ -8927,7 +8871,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13106,
+        "vote_count": 13107,
         "year": 2021
       }
     ],
@@ -8962,7 +8906,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2190,
+        "vote_count": 2191,
         "year": 2022
       },
       {
@@ -8977,7 +8921,7 @@
         "tmdb_id": 84773,
         "type": "tv",
         "vote": 7.2,
-        "vote_count": 4205,
+        "vote_count": 4212,
         "year": 2022
       },
       {
@@ -8994,7 +8938,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -9026,7 +8970,7 @@
         "tmdb_id": 106379,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 3314,
+        "vote_count": 3317,
         "year": 2024
       },
       {
@@ -9058,7 +9002,7 @@
         "tmdb_id": 94997,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 7373,
+        "vote_count": 7376,
         "year": 2022
       }
     ],
@@ -9076,7 +9020,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27101,
+        "vote_count": 27107,
         "year": 2013
       },
       {
@@ -9092,7 +9036,7 @@
         "tmdb_id": 61889,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 5555,
+        "vote_count": 5556,
         "year": 2015
       },
       {
@@ -9107,7 +9051,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7172,
+        "vote_count": 7175,
         "year": 2015
       },
       {
@@ -9123,7 +9067,7 @@
         "tmdb_id": 76669,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 9454,
+        "vote_count": 9455,
         "year": 2018
       },
       {
@@ -9155,7 +9099,7 @@
         "tmdb_id": 60708,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 3873,
+        "vote_count": 3875,
         "year": 2014
       },
       {
@@ -9172,7 +9116,7 @@
         "tmdb_id": 48866,
         "type": "tv",
         "vote": 7.9,
-        "vote_count": 8915,
+        "vote_count": 8916,
         "year": 2014
       },
       {
@@ -9187,7 +9131,7 @@
         "tmdb_id": 1398,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 3848,
+        "vote_count": 3850,
         "year": 1999
       }
     ],
@@ -9254,7 +9198,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18845,
+        "vote_count": 18848,
         "year": 2016
       },
       {
@@ -9269,7 +9213,7 @@
         "tmdb_id": 81356,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 8114,
+        "vote_count": 8115,
         "year": 2019
       },
       {
@@ -9301,7 +9245,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27101,
+        "vote_count": 27107,
         "year": 2013
       },
       {
@@ -9318,7 +9262,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8051,
+        "vote_count": 8052,
         "year": 2017
       }
     ],
@@ -9336,7 +9280,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4207,
+        "vote_count": 4209,
         "year": 2018
       },
       {
@@ -9353,7 +9297,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8051,
+        "vote_count": 8052,
         "year": 2017
       },
       {
@@ -9369,7 +9313,7 @@
         "tmdb_id": 69050,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13842,
+        "vote_count": 13843,
         "year": 2017
       },
       {
@@ -9385,7 +9329,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5083,
+        "vote_count": 5085,
         "year": 2008
       },
       {
@@ -9417,7 +9361,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4439,
+        "vote_count": 4440,
         "year": 1999
       },
       {
@@ -9433,7 +9377,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6940,
+        "vote_count": 6944,
         "year": 2010
       },
       {
@@ -9449,7 +9393,7 @@
         "tmdb_id": 1405,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 6102,
+        "vote_count": 6105,
         "year": 2006
       }
     ],
@@ -9484,7 +9428,7 @@
         "tmdb_id": 88329,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 3951,
+        "vote_count": 3952,
         "year": 2021
       },
       {
@@ -9515,7 +9459,7 @@
         "tmdb_id": 81356,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 8114,
+        "vote_count": 8115,
         "year": 2019
       },
       {
@@ -9547,7 +9491,7 @@
         "tmdb_id": 85077,
         "type": "tv",
         "vote": 8.9,
-        "vote_count": 1106,
+        "vote_count": 1107,
         "year": 2019
       },
       {
@@ -9563,7 +9507,7 @@
         "tmdb_id": 75006,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 10246,
+        "vote_count": 10249,
         "year": 2019
       },
       {
@@ -9579,7 +9523,7 @@
         "tmdb_id": 496243,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 21883,
+        "vote_count": 21890,
         "year": 2019
       }
     ],
@@ -9613,7 +9557,7 @@
         "tmdb_id": 496243,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 21883,
+        "vote_count": 21890,
         "year": 2019
       },
       {
@@ -9693,7 +9637,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27101,
+        "vote_count": 27107,
         "year": 2013
       },
       {
@@ -9709,7 +9653,7 @@
         "tmdb_id": 88329,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 3951,
+        "vote_count": 3952,
         "year": 2021
       }
     ],
@@ -9726,7 +9670,7 @@
         "tmdb_id": 52814,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 3343,
+        "vote_count": 3344,
         "year": 2022
       },
       {
@@ -9759,7 +9703,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2190,
+        "vote_count": 2191,
         "year": 2022
       },
       {
@@ -9776,7 +9720,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -9808,7 +9752,7 @@
         "tmdb_id": 106379,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 3314,
+        "vote_count": 3317,
         "year": 2024
       },
       {
@@ -9840,7 +9784,7 @@
         "tmdb_id": 94997,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 7373,
+        "vote_count": 7376,
         "year": 2022
       }
     ],
@@ -9858,7 +9802,7 @@
         "tmdb_id": 90669,
         "type": "tv",
         "vote": 7.4,
-        "vote_count": 1647,
+        "vote_count": 1649,
         "year": 2022
       },
       {
@@ -9891,7 +9835,7 @@
         "tmdb_id": 124364,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 4512,
+        "vote_count": 4514,
         "year": 2022
       },
       {
@@ -9907,7 +9851,7 @@
         "tmdb_id": 83659,
         "type": "tv",
         "vote": 7.4,
-        "vote_count": 1113,
+        "vote_count": 1114,
         "year": 2022
       },
       {
@@ -9923,7 +9867,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13106,
+        "vote_count": 13107,
         "year": 2021
       },
       {
@@ -9971,7 +9915,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6778,
+        "vote_count": 6780,
         "year": 2011
       }
     ],
@@ -9990,7 +9934,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2190,
+        "vote_count": 2191,
         "year": 2022
       },
       {
@@ -10025,7 +9969,7 @@
         "tmdb_id": 209867,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 1051,
+        "vote_count": 1052,
         "year": 2023
       },
       {
@@ -10042,7 +9986,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6202,
+        "vote_count": 6204,
         "year": 2021
       },
       {
@@ -10058,7 +10002,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6377,
+        "vote_count": 6378,
         "year": 2021
       },
       {
@@ -10074,7 +10018,7 @@
         "tmdb_id": 91363,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4793,
+        "vote_count": 4794,
         "year": 2021
       },
       {
@@ -10130,7 +10074,7 @@
           "tmdb_id": 687163,
           "type": "movie",
           "vote": 8.6,
-          "vote_count": 9190,
+          "vote_count": 9200,
           "year": 2026
         },
         {
@@ -10146,7 +10090,7 @@
           "tmdb_id": 969681,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 7433,
+          "vote_count": 7463,
           "year": 2026
         },
         {
@@ -10162,7 +10106,7 @@
           "tmdb_id": 95396,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 3196,
+          "vote_count": 3198,
           "year": 2022
         },
         {
@@ -10178,7 +10122,7 @@
           "tmdb_id": 447365,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 9235,
+          "vote_count": 9238,
           "year": 2023
         },
         {
@@ -10211,7 +10155,7 @@
           "tmdb_id": 105248,
           "type": "tv",
           "vote": 8.5,
-          "vote_count": 2190,
+          "vote_count": 2191,
           "year": 2022
         },
         {
@@ -10226,7 +10170,7 @@
           "tmdb_id": 126308,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 2023,
+          "vote_count": 2024,
           "year": 2024
         },
         {
@@ -10242,7 +10186,7 @@
           "tmdb_id": 106379,
           "type": "tv",
           "vote": 8.1,
-          "vote_count": 3314,
+          "vote_count": 3317,
           "year": 2024
         },
         {
@@ -10257,7 +10201,7 @@
           "tmdb_id": 911430,
           "type": "movie",
           "vote": 7.8,
-          "vote_count": 5129,
+          "vote_count": 5134,
           "year": 2025
         },
         {
@@ -10272,7 +10216,7 @@
           "tmdb_id": 52814,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 3343,
+          "vote_count": 3344,
           "year": 2022
         }
       ],
@@ -10295,7 +10239,7 @@
           "tmdb_id": 378064,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 4816,
+          "vote_count": 4819,
           "year": 2016
         },
         {
@@ -10326,7 +10270,7 @@
           "tmdb_id": 10494,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 3480,
+          "vote_count": 3483,
           "year": 1998
         },
         {
@@ -10358,7 +10302,7 @@
           "tmdb_id": 466420,
           "type": "movie",
           "vote": 7.4,
-          "vote_count": 4538,
+          "vote_count": 4542,
           "year": 2023
         },
         {
@@ -10374,7 +10318,7 @@
           "tmdb_id": 866398,
           "type": "movie",
           "vote": 7.3,
-          "vote_count": 4771,
+          "vote_count": 4773,
           "year": 2024
         },
         {
@@ -10491,7 +10435,7 @@
           "tmdb_id": 1402,
           "type": "tv",
           "vote": 8.1,
-          "vote_count": 18436,
+          "vote_count": 18439,
           "year": 2010
         },
         {
@@ -10539,7 +10483,7 @@
           "tmdb_id": 42009,
           "type": "tv",
           "vote": 8.3,
-          "vote_count": 6778,
+          "vote_count": 6780,
           "year": 2011
         },
         {
@@ -10554,7 +10498,7 @@
           "tmdb_id": 81356,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 8114,
+          "vote_count": 8115,
           "year": 2019
         },
         {
@@ -10601,7 +10545,7 @@
           "tmdb_id": 62560,
           "type": "tv",
           "vote": 8.3,
-          "vote_count": 5758,
+          "vote_count": 5760,
           "year": 2015
         },
         {
@@ -10615,7 +10559,7 @@
           "tmdb_id": 37680,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 6080,
+          "vote_count": 6081,
           "year": 2011
         },
         {
@@ -10646,7 +10590,7 @@
           "tmdb_id": 46648,
           "type": "tv",
           "vote": 8.3,
-          "vote_count": 4542,
+          "vote_count": 4544,
           "year": 2014
         },
         {
@@ -10662,7 +10606,7 @@
           "tmdb_id": 76669,
           "type": "tv",
           "vote": 8.0,
-          "vote_count": 9454,
+          "vote_count": 9455,
           "year": 2018
         }
       ],
@@ -10672,22 +10616,6 @@
     {
       "id": "anime",
       "items": [
-        {
-          "genres": [
-            "Action & Adventure",
-            "Commedia",
-            "Animazione"
-          ],
-          "overview": "Un ragazzo con un cappello di paglia e dal corpo interamente fatto di gomma parte per l'avventura con un unico sogno: diventare il Re dei pirati. Ma per farlo, come prima cosa dovrà raggruppare una valida ciurma...",
-          "poster": "https://image.tmdb.org/t/p/w342/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
-          "runtime": 0,
-          "title": "One Piece",
-          "tmdb_id": 37854,
-          "type": "tv",
-          "vote": 8.8,
-          "vote_count": 5685,
-          "year": 1999
-        },
         {
           "genres": [
             "Animazione",
@@ -10702,7 +10630,7 @@
           "tmdb_id": 129,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 19359,
+          "vote_count": 19365,
           "year": 2001
         },
         {
@@ -10718,7 +10646,7 @@
           "tmdb_id": 1429,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 7871,
+          "vote_count": 7872,
           "year": 2013
         },
         {
@@ -10734,8 +10662,24 @@
           "tmdb_id": 372058,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 13271,
+          "vote_count": 13277,
           "year": 2016
+        },
+        {
+          "genres": [
+            "Action & Adventure",
+            "Commedia",
+            "Animazione"
+          ],
+          "overview": "Un ragazzo con un cappello di paglia e dal corpo interamente fatto di gomma parte per l'avventura con un unico sogno: diventare il Re dei pirati. Ma per farlo, come prima cosa dovrà raggruppare una valida ciurma...",
+          "poster": "https://image.tmdb.org/t/p/w342/8f33Q5AuM2G5ZqFeusbIqDjr3cI.jpg",
+          "runtime": 0,
+          "title": "One Piece",
+          "tmdb_id": 37854,
+          "type": "tv",
+          "vote": 8.8,
+          "vote_count": 5685,
+          "year": 1999
         },
         {
           "genres": [
@@ -10766,7 +10710,7 @@
           "tmdb_id": 4935,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 11748,
+          "vote_count": 11754,
           "year": 2004
         },
         {
@@ -10799,7 +10743,7 @@
           "tmdb_id": 13916,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 5313,
+          "vote_count": 5314,
           "year": 2006
         },
         {
@@ -10816,7 +10760,7 @@
           "tmdb_id": 209867,
           "type": "tv",
           "vote": 8.8,
-          "vote_count": 1051,
+          "vote_count": 1052,
           "year": 2023
         },
         {
@@ -10832,7 +10776,7 @@
           "tmdb_id": 128,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 9535,
+          "vote_count": 9540,
           "year": 1997
         },
         {
@@ -10880,7 +10824,7 @@
           "tmdb_id": 1311031,
           "type": "movie",
           "vote": 8.8,
-          "vote_count": 2422,
+          "vote_count": 2424,
           "year": 2025
         },
         {
@@ -10916,7 +10860,7 @@
           "tmdb_id": 2316,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 5806,
+          "vote_count": 5807,
           "year": 2005
         },
         {
@@ -10933,7 +10877,7 @@
           "tmdb_id": 354912,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 21996,
+          "vote_count": 21999,
           "year": 2017
         },
         {
@@ -10948,23 +10892,8 @@
           "tmdb_id": 1396,
           "type": "tv",
           "vote": 9.0,
-          "vote_count": 19284,
+          "vote_count": 19291,
           "year": 2008
-        },
-        {
-          "genres": [
-            "Commedia",
-            "Animazione"
-          ],
-          "overview": "Stanley \"Stan\" Marsh, Eric Cartman e Kyle Broflosky e Kenneth \"Kenny\" McCormick, quattro ragazzi che frequentano la scuola elementare e vivono nella cittadina di South Park, in Colorado. Pestiferi, osceni e sfacciatamente intelligenti i ragazzacci affrontano temi di attualità con",
-          "poster": "https://image.tmdb.org/t/p/w342/2n7yTDBKvBf3B4NRcxnGTTSuPTJ.jpg",
-          "runtime": 0,
-          "title": "South Park",
-          "tmdb_id": 2190,
-          "type": "tv",
-          "vote": 8.3,
-          "vote_count": 5318,
-          "year": 1997
         },
         {
           "genres": [
@@ -10978,7 +10907,7 @@
           "tmdb_id": 4613,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 4528,
+          "vote_count": 4532,
           "year": 2001
         },
         {
@@ -10995,21 +10924,6 @@
           "vote": 8.3,
           "vote_count": 9877,
           "year": 2009
-        },
-        {
-          "genres": [
-            "Crime",
-            "Dramma"
-          ],
-          "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
-          "poster": "https://image.tmdb.org/t/p/w342/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
-          "runtime": 0,
-          "title": "I Soprano",
-          "tmdb_id": 1398,
-          "type": "tv",
-          "vote": 8.7,
-          "vote_count": 3848,
-          "year": 1999
         },
         {
           "genres": [
@@ -11030,6 +10944,21 @@
         {
           "genres": [
             "Crime",
+            "Dramma"
+          ],
+          "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
+          "poster": "https://image.tmdb.org/t/p/w342/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
+          "runtime": 0,
+          "title": "I Soprano",
+          "tmdb_id": 1398,
+          "type": "tv",
+          "vote": 8.7,
+          "vote_count": 3850,
+          "year": 1999
+        },
+        {
+          "genres": [
+            "Crime",
             "Thriller",
             "Dramma"
           ],
@@ -11040,7 +10969,7 @@
           "tmdb_id": 475557,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 28843,
+          "vote_count": 28849,
           "year": 2019
         },
         {
@@ -11056,7 +10985,7 @@
           "tmdb_id": 567,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 7555,
+          "vote_count": 7556,
           "year": 1954
         },
         {
@@ -11070,8 +10999,23 @@
           "tmdb_id": 1416,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 11163,
+          "vote_count": 11164,
           "year": 2005
+        },
+        {
+          "genres": [
+            "Dramma",
+            "Crime"
+          ],
+          "overview": "Il quartiere ebraico della New York anni '20 costituisce il campo delle gesta di una piccola banda di ragazzini. Li capeggiano Max e Noodles, la strada è il loro regno per scippi, furterelli, ricatti al poliziotto di zona e così via. Ma i ragazzi crescono, e l'epoca del proibizio",
+          "poster": "https://image.tmdb.org/t/p/w342/A0Va4hHmMfuU6WPIIeSXFUl5gjN.jpg",
+          "runtime": 229,
+          "title": "C'era una volta in America",
+          "tmdb_id": 311,
+          "type": "movie",
+          "vote": 8.4,
+          "vote_count": 6360,
+          "year": 1984
         },
         {
           "genres": [
@@ -11085,7 +11029,7 @@
           "tmdb_id": 12445,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 22870,
+          "vote_count": 22876,
           "year": 2011
         }
       ],
@@ -11095,21 +11039,6 @@
     {
       "id": "classics",
       "items": [
-        {
-          "genres": [
-            "Dramma",
-            "Crime"
-          ],
-          "overview": "Il quartiere ebraico della New York anni '20 costituisce il campo delle gesta di una piccola banda di ragazzini. Li capeggiano Max e Noodles, la strada è il loro regno per scippi, furterelli, ricatti al poliziotto di zona e così via. Ma i ragazzi crescono, e l'epoca del proibizio",
-          "poster": "https://image.tmdb.org/t/p/w342/A0Va4hHmMfuU6WPIIeSXFUl5gjN.jpg",
-          "runtime": 229,
-          "title": "C'era una volta in America",
-          "tmdb_id": 311,
-          "type": "movie",
-          "vote": 8.4,
-          "vote_count": 6359,
-          "year": 1984
-        },
         {
           "genres": [
             "Crime",
@@ -11123,7 +11052,7 @@
           "tmdb_id": 106646,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 27101,
+          "vote_count": 27107,
           "year": 2013
         },
         {
@@ -11153,7 +11082,7 @@
           "tmdb_id": 278,
           "type": "movie",
           "vote": 8.7,
-          "vote_count": 32045,
+          "vote_count": 32048,
           "year": 1994
         },
         {
@@ -11168,23 +11097,8 @@
           "tmdb_id": 673,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 24110,
+          "vote_count": 24116,
           "year": 2004
-        },
-        {
-          "genres": [
-            "Avventura",
-            "Fantascienza"
-          ],
-          "overview": "Il ricchissimo industriale John Hammond è riuscito a costruire un parco dei divertimenti a tema incentrato sui dinosauri (riportati in vita grazie ad una complessa operazione di ingegneria genetica), il \"Jurassic Park\". Hammond invita alcuni esperti e scienziati a compiere un sop",
-          "poster": "https://image.tmdb.org/t/p/w342/y6JuwymU5jzxKx4oLTrlpFZg0vj.jpg",
-          "runtime": 126,
-          "title": "Jurassic Park",
-          "tmdb_id": 329,
-          "type": "movie",
-          "vote": 8.0,
-          "vote_count": 18731,
-          "year": 1993
         },
         {
           "genres": [
@@ -11200,8 +11114,23 @@
           "tmdb_id": 862,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 20945,
+          "vote_count": 20949,
           "year": 1995
+        },
+        {
+          "genres": [
+            "Avventura",
+            "Fantascienza"
+          ],
+          "overview": "Il ricchissimo industriale John Hammond è riuscito a costruire un parco dei divertimenti a tema incentrato sui dinosauri (riportati in vita grazie ad una complessa operazione di ingegneria genetica), il \"Jurassic Park\". Hammond invita alcuni esperti e scienziati a compiere un sop",
+          "poster": "https://image.tmdb.org/t/p/w342/y6JuwymU5jzxKx4oLTrlpFZg0vj.jpg",
+          "runtime": 126,
+          "title": "Jurassic Park",
+          "tmdb_id": 329,
+          "type": "movie",
+          "vote": 8.0,
+          "vote_count": 18734,
+          "year": 1993
         },
         {
           "genres": [
@@ -11217,7 +11146,7 @@
           "tmdb_id": 205596,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 18767,
+          "vote_count": 18772,
           "year": 2014
         },
         {
@@ -11232,7 +11161,7 @@
           "tmdb_id": 24,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 19846,
+          "vote_count": 19848,
           "year": 2003
         },
         {
@@ -11249,7 +11178,7 @@
           "tmdb_id": 14160,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 22514,
+          "vote_count": 22520,
           "year": 2009
         },
         {
@@ -11264,7 +11193,7 @@
           "tmdb_id": 238,
           "type": "movie",
           "vote": 8.7,
-          "vote_count": 24132,
+          "vote_count": 24135,
           "year": 1972
         },
         {
@@ -11280,8 +11209,23 @@
           "tmdb_id": 118340,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 30793,
+          "vote_count": 30797,
           "year": 2014
+        },
+        {
+          "genres": [
+            "Avventura",
+            "Fantasy"
+          ],
+          "overview": "Harry Potter vive con gli zii e il cuginetto sin dalla più tenera età dopo la morte dei suoi genitori. I parenti non lo amano per nulla. Harry sta ormai per compiere undici anni e viene guardato male anche per alcune sue capacità 'magiche'. Che sono effettive perché Harry è figli",
+          "poster": "https://image.tmdb.org/t/p/w342/4PBGbvbZKYBuTv5segH7i96sl9X.jpg",
+          "runtime": 152,
+          "title": "Harry Potter e la pietra filosofale",
+          "tmdb_id": 671,
+          "type": "movie",
+          "vote": 7.9,
+          "vote_count": 30787,
+          "year": 2001
         }
       ],
       "subtitle": "Film memorabili che superano la prova del tempo",
@@ -11302,7 +11246,7 @@
           "tmdb_id": 1339713,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 6922,
+          "vote_count": 6932,
           "year": 2026
         },
         {
@@ -11318,7 +11262,7 @@
           "tmdb_id": 1368337,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 5900,
+          "vote_count": 5918,
           "year": 2026
         },
         {
@@ -11334,23 +11278,7 @@
           "tmdb_id": 791523,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 360,
-          "year": 2026
-        },
-        {
-          "genres": [
-            "Commedia",
-            "Crime",
-            "Thriller"
-          ],
-          "overview": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
-          "poster": "https://image.tmdb.org/t/p/w342/og5qagWp4ZqVl28nbBwiBHZprJM.jpg",
-          "runtime": 0,
-          "title": "Wild Horse Nine",
-          "tmdb_id": 891621,
-          "type": "movie",
-          "vote": 7.9,
-          "vote_count": 330,
+          "vote_count": 371,
           "year": 2026
         },
         {
@@ -11365,8 +11293,22 @@
           "tmdb_id": 84773,
           "type": "tv",
           "vote": 7.2,
-          "vote_count": 4205,
+          "vote_count": 4212,
           "year": 2022
+        },
+        {
+          "genres": [
+            "Documentario"
+          ],
+          "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
+          "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+          "runtime": 0,
+          "title": "You Can See Everything",
+          "tmdb_id": 1765072,
+          "type": "movie",
+          "vote": 8.3,
+          "vote_count": 457,
+          "year": 2026
         }
       ],
       "subtitle": "Nuove uscite selezionate per consenso e rilevanza",
