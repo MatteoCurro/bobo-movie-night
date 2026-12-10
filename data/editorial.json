@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:05:12+00:00",
+  "generated_at": "2026-12-10T10:27:21+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -17,7 +17,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23672,
+        "vote_count": 23674,
         "year": 2005
       },
       {
@@ -66,7 +66,7 @@
         "tmdb_id": 278,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 32055,
+        "vote_count": 32059,
         "year": 1994
       },
       {
@@ -103,6 +103,22 @@
       {
         "genres": [
           "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
           "Dramma"
         ],
         "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
@@ -114,21 +130,6 @@
         "vote": 8.7,
         "vote_count": 3851,
         "year": 1999
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Un insegnante di chimica con un cancro allo stadio terminale comincia a produrre e spacciare metanfetamina con un suo ex studente per assicurare un futuro alla famiglia.",
-        "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
-        "runtime": 0,
-        "title": "Breaking Bad",
-        "tmdb_id": 1396,
-        "type": "tv",
-        "vote": 9.0,
-        "vote_count": 19293,
-        "year": 2008
       }
     ],
     "movie:1022256": [
@@ -177,7 +178,7 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22001,
+        "vote_count": 22004,
         "year": 2017
       },
       {
@@ -191,7 +192,7 @@
         "tmdb_id": 1765072,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 466,
+        "vote_count": 475,
         "year": 2026
       },
       {
@@ -234,7 +235,7 @@
         "tmdb_id": 936075,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 4864,
+        "vote_count": 4866,
         "year": 2026
       },
       {
@@ -250,7 +251,7 @@
         "tmdb_id": 244786,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 17552,
+        "vote_count": 17559,
         "year": 2014
       }
     ],
@@ -284,7 +285,7 @@
         "tmdb_id": 128,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9542,
+        "vote_count": 9546,
         "year": 1997
       },
       {
@@ -351,7 +352,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20954,
+        "vote_count": 20956,
         "year": 1995
       },
       {
@@ -368,7 +369,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19368,
+        "vote_count": 19372,
         "year": 2001
       },
       {
@@ -391,22 +392,6 @@
     "movie:106646": [
       {
         "genres": [
-          "Commedia",
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Quando l'aristocratico Eddie eredita le proprietà di famiglia, trova anche un enorme impero della marijuana... i cui proprietari non hanno nessuna intenzione di andarsene.",
-        "poster": "https://image.tmdb.org/t/p/w342/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
-        "runtime": 0,
-        "title": "The Gentlemen",
-        "tmdb_id": 236235,
-        "type": "tv",
-        "vote": 7.9,
-        "vote_count": 1110,
-        "year": 2024
-      },
-      {
-        "genres": [
           "Crime",
           "Dramma",
           "Commedia"
@@ -420,6 +405,22 @@
         "vote": 8.3,
         "vote_count": 3004,
         "year": 2022
+      },
+      {
+        "genres": [
+          "Commedia",
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Quando l'aristocratico Eddie eredita le proprietà di famiglia, trova anche un enorme impero della marijuana... i cui proprietari non hanno nessuna intenzione di andarsene.",
+        "poster": "https://image.tmdb.org/t/p/w342/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
+        "runtime": 0,
+        "title": "The Gentlemen",
+        "tmdb_id": 236235,
+        "type": "tv",
+        "vote": 7.9,
+        "vote_count": 1110,
+        "year": 2024
       },
       {
         "genres": [
@@ -449,7 +450,7 @@
         "tmdb_id": 34524,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 4851,
+        "vote_count": 4852,
         "year": 2011
       },
       {
@@ -479,7 +480,7 @@
         "tmdb_id": 48891,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 4296,
+        "vote_count": 4297,
         "year": 2013
       },
       {
@@ -529,7 +530,7 @@
         "tmdb_id": 378064,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 4819,
+        "vote_count": 4821,
         "year": 2016
       },
       {
@@ -545,7 +546,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13279,
+        "vote_count": 13282,
         "year": 2016
       },
       {
@@ -576,7 +577,7 @@
         "tmdb_id": 597,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 28226,
+        "vote_count": 28231,
         "year": 1997
       },
       {
@@ -607,7 +608,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18853,
+        "vote_count": 18856,
         "year": 2016
       },
       {
@@ -639,7 +640,7 @@
         "tmdb_id": 13,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31076,
+        "vote_count": 31092,
         "year": 1994
       }
     ],
@@ -657,7 +658,7 @@
         "tmdb_id": 100402,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 20855,
+        "vote_count": 20858,
         "year": 2014
       },
       {
@@ -673,7 +674,7 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25495,
+        "vote_count": 25498,
         "year": 2015
       },
       {
@@ -689,7 +690,7 @@
         "tmdb_id": 76341,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 25084,
+        "vote_count": 25089,
         "year": 2015
       },
       {
@@ -705,7 +706,7 @@
         "tmdb_id": 68721,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 24298,
+        "vote_count": 24300,
         "year": 2013
       },
       {
@@ -721,7 +722,7 @@
         "tmdb_id": 140607,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 21237,
+        "vote_count": 21239,
         "year": 2015
       },
       {
@@ -737,7 +738,7 @@
         "tmdb_id": 102899,
         "type": "movie",
         "vote": 7.1,
-        "vote_count": 21587,
+        "vote_count": 21591,
         "year": 2015
       },
       {
@@ -753,7 +754,7 @@
         "tmdb_id": 101299,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 19259,
+        "vote_count": 19262,
         "year": 2013
       },
       {
@@ -769,7 +770,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7479,
+        "vote_count": 7486,
         "year": 2026
       }
     ],
@@ -805,7 +806,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20456,
+        "vote_count": 20458,
         "year": 2012
       },
       {
@@ -820,7 +821,7 @@
         "tmdb_id": 12444,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 21173,
+        "vote_count": 21175,
         "year": 2010
       },
       {
@@ -836,7 +837,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 382,
+        "vote_count": 386,
         "year": 2026
       },
       {
@@ -851,7 +852,7 @@
         "tmdb_id": 673,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 24120,
+        "vote_count": 24122,
         "year": 2004
       },
       {
@@ -867,7 +868,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11756,
+        "vote_count": 11761,
         "year": 2004
       },
       {
@@ -883,7 +884,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 5929,
+        "vote_count": 5940,
         "year": 2026
       },
       {
@@ -900,7 +901,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19368,
+        "vote_count": 19372,
         "year": 2001
       }
     ],
@@ -918,7 +919,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 382,
+        "vote_count": 386,
         "year": 2026
       },
       {
@@ -934,7 +935,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11756,
+        "vote_count": 11761,
         "year": 2004
       },
       {
@@ -951,7 +952,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19368,
+        "vote_count": 19372,
         "year": 2001
       },
       {
@@ -968,7 +969,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1509,
+        "vote_count": 1510,
         "year": 2026
       },
       {
@@ -1004,7 +1005,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19722,
+        "vote_count": 19726,
         "year": 2001
       },
       {
@@ -1022,7 +1023,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11409,
+        "vote_count": 11411,
         "year": 2023
       },
       {
@@ -1040,7 +1041,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9459,
+        "vote_count": 9462,
         "year": 2022
       }
     ],
@@ -1060,7 +1061,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19722,
+        "vote_count": 19726,
         "year": 2001
       },
       {
@@ -1096,7 +1097,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11409,
+        "vote_count": 11411,
         "year": 2023
       },
       {
@@ -1114,7 +1115,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9459,
+        "vote_count": 9462,
         "year": 2022
       },
       {
@@ -1131,7 +1132,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2345,
+        "vote_count": 2346,
         "year": 2026
       },
       {
@@ -1148,7 +1149,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20639,
+        "vote_count": 20642,
         "year": 2001
       },
       {
@@ -1164,7 +1165,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11756,
+        "vote_count": 11761,
         "year": 2004
       },
       {
@@ -1181,7 +1182,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20954,
+        "vote_count": 20956,
         "year": 1995
       }
     ],
@@ -1200,7 +1201,7 @@
         "tmdb_id": 1218925,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 1360,
+        "vote_count": 1361,
         "year": 2025
       },
       {
@@ -1217,7 +1218,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1509,
+        "vote_count": 1510,
         "year": 2026
       },
       {
@@ -1251,7 +1252,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 382,
+        "vote_count": 386,
         "year": 2026
       },
       {
@@ -1267,7 +1268,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 5929,
+        "vote_count": 5940,
         "year": 2026
       },
       {
@@ -1284,7 +1285,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2345,
+        "vote_count": 2346,
         "year": 2026
       },
       {
@@ -1300,7 +1301,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11756,
+        "vote_count": 11761,
         "year": 2004
       },
       {
@@ -1317,7 +1318,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19368,
+        "vote_count": 19372,
         "year": 2001
       }
     ],
@@ -1337,7 +1338,7 @@
         "tmdb_id": 61617,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1876,
+        "vote_count": 1877,
         "year": 2014
       },
       {
@@ -1356,7 +1357,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3685,
+        "vote_count": 3686,
         "year": 2012
       },
       {
@@ -1373,7 +1374,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20954,
+        "vote_count": 20956,
         "year": 1995
       },
       {
@@ -1390,7 +1391,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19368,
+        "vote_count": 19372,
         "year": 2001
       },
       {
@@ -1439,7 +1440,7 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22001,
+        "vote_count": 22004,
         "year": 2017
       },
       {
@@ -1456,7 +1457,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22522,
+        "vote_count": 22526,
         "year": 2009
       }
     ],
@@ -1474,7 +1475,7 @@
         "tmdb_id": 1233413,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 5705,
+        "vote_count": 5709,
         "year": 2025
       },
       {
@@ -1489,7 +1490,7 @@
         "tmdb_id": 507089,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 5321,
+        "vote_count": 5323,
         "year": 2023
       },
       {
@@ -1565,7 +1566,7 @@
         "tmdb_id": 694,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 19820,
+        "vote_count": 19828,
         "year": 1980
       },
       {
@@ -1581,7 +1582,7 @@
         "tmdb_id": 539,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11533,
+        "vote_count": 11534,
         "year": 1960
       }
     ],
@@ -1634,7 +1635,7 @@
         "tmdb_id": 94954,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 1684,
+        "vote_count": 1685,
         "year": 2024
       },
       {
@@ -1668,7 +1669,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24296,
+        "vote_count": 24298,
         "year": 2015
       },
       {
@@ -1699,7 +1700,7 @@
         "tmdb_id": 77169,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 7084,
+        "vote_count": 7085,
         "year": 2018
       },
       {
@@ -1734,7 +1735,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1509,
+        "vote_count": 1510,
         "year": 2026
       },
       {
@@ -1768,7 +1769,7 @@
         "tmdb_id": 639933,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5470,
+        "vote_count": 5472,
         "year": 2022
       },
       {
@@ -1784,7 +1785,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20456,
+        "vote_count": 20458,
         "year": 2012
       },
       {
@@ -1800,7 +1801,7 @@
         "tmdb_id": 453395,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 11275,
+        "vote_count": 11279,
         "year": 2022
       },
       {
@@ -1832,7 +1833,7 @@
         "tmdb_id": 284052,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 24349,
+        "vote_count": 24350,
         "year": 2016
       },
       {
@@ -1848,7 +1849,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23228,
+        "vote_count": 23231,
         "year": 2003
       }
     ],
@@ -1867,7 +1868,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20954,
+        "vote_count": 20956,
         "year": 1995
       },
       {
@@ -1885,7 +1886,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19722,
+        "vote_count": 19726,
         "year": 2001
       },
       {
@@ -1903,7 +1904,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11409,
+        "vote_count": 11411,
         "year": 2023
       },
       {
@@ -1921,7 +1922,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9459,
+        "vote_count": 9462,
         "year": 2022
       },
       {
@@ -1938,7 +1939,7 @@
         "tmdb_id": 269149,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 18857,
+        "vote_count": 18859,
         "year": 2016
       },
       {
@@ -1956,7 +1957,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24296,
+        "vote_count": 24298,
         "year": 2015
       },
       {
@@ -1973,7 +1974,7 @@
         "tmdb_id": 1022789,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 7238,
+        "vote_count": 7241,
         "year": 2024
       },
       {
@@ -2006,7 +2007,7 @@
         "tmdb_id": 1022256,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 629,
+        "vote_count": 630,
         "year": 2022
       },
       {
@@ -2083,7 +2084,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13093,
+        "vote_count": 13096,
         "year": 2023
       },
       {
@@ -2099,7 +2100,7 @@
         "tmdb_id": 424,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 18302,
+        "vote_count": 18306,
         "year": 1993
       },
       {
@@ -2115,7 +2116,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25332,
+        "vote_count": 25337,
         "year": 2009
       },
       {
@@ -2131,7 +2132,7 @@
         "tmdb_id": 244786,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 17552,
+        "vote_count": 17559,
         "year": 2014
       },
       {
@@ -2147,7 +2148,7 @@
         "tmdb_id": 210577,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20819,
+        "vote_count": 20823,
         "year": 2014
       },
       {
@@ -2163,7 +2164,7 @@
         "tmdb_id": 567,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7559,
+        "vote_count": 7560,
         "year": 1954
       },
       {
@@ -2179,7 +2180,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28853,
+        "vote_count": 28858,
         "year": 2019
       },
       {
@@ -2195,7 +2196,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4545,
+        "vote_count": 4547,
         "year": 2023
       }
     ],
@@ -2234,6 +2235,22 @@
       {
         "genres": [
           "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
           "Dramma"
         ],
         "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
@@ -2258,7 +2275,7 @@
         "tmdb_id": 1396,
         "type": "tv",
         "vote": 9.0,
-        "vote_count": 19293,
+        "vote_count": 19294,
         "year": 2008
       },
       {
@@ -2274,7 +2291,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28853,
+        "vote_count": 28858,
         "year": 2019
       },
       {
@@ -2289,7 +2306,7 @@
         "tmdb_id": 311,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 6363,
+        "vote_count": 6364,
         "year": 1984
       },
       {
@@ -2304,24 +2321,8 @@
         "tmdb_id": 278,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 32055,
+        "vote_count": 32059,
         "year": 1994
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
-        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
-        "runtime": 180,
-        "title": "The Wolf of Wall Street",
-        "tmdb_id": 106646,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 27109,
-        "year": 2013
       }
     ],
     "movie:24": [
@@ -2338,7 +2339,7 @@
         "tmdb_id": 101,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 16908,
+        "vote_count": 16911,
         "year": 1994
       },
       {
@@ -2354,7 +2355,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23672,
+        "vote_count": 23674,
         "year": 2005
       },
       {
@@ -2370,7 +2371,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4773,
+        "vote_count": 4774,
         "year": 2024
       },
       {
@@ -2386,7 +2387,7 @@
         "tmdb_id": 603692,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 8628,
+        "vote_count": 8631,
         "year": 2023
       },
       {
@@ -2402,7 +2403,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25462,
+        "vote_count": 25466,
         "year": 2012
       },
       {
@@ -2418,7 +2419,7 @@
         "tmdb_id": 385687,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 6676,
+        "vote_count": 6677,
         "year": 2023
       },
       {
@@ -2434,7 +2435,7 @@
         "tmdb_id": 27205,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 40963,
+        "vote_count": 40968,
         "year": 2010
       },
       {
@@ -2450,7 +2451,7 @@
         "tmdb_id": 1621552,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 1013,
+        "vote_count": 1014,
         "year": 2026
       }
     ],
@@ -2468,7 +2469,7 @@
         "tmdb_id": 101,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 16908,
+        "vote_count": 16911,
         "year": 1994
       },
       {
@@ -2505,6 +2506,22 @@
       {
         "genres": [
           "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
           "Dramma"
         ],
         "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
@@ -2529,7 +2546,7 @@
         "tmdb_id": 1396,
         "type": "tv",
         "vote": 9.0,
-        "vote_count": 19293,
+        "vote_count": 19294,
         "year": 2008
       },
       {
@@ -2545,7 +2562,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28853,
+        "vote_count": 28858,
         "year": 2019
       },
       {
@@ -2560,23 +2577,8 @@
         "tmdb_id": 311,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 6363,
+        "vote_count": 6364,
         "year": 1984
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produtto",
-        "poster": "https://image.tmdb.org/t/p/w342/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
-        "runtime": 175,
-        "title": "Il padrino",
-        "tmdb_id": 238,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 24141,
-        "year": 1972
       }
     ],
     "movie:311": [
@@ -2614,6 +2616,22 @@
       {
         "genres": [
           "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
           "Dramma"
         ],
         "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
@@ -2638,7 +2656,7 @@
         "tmdb_id": 1396,
         "type": "tv",
         "vote": 9.0,
-        "vote_count": 19293,
+        "vote_count": 19294,
         "year": 2008
       },
       {
@@ -2654,7 +2672,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28853,
+        "vote_count": 28858,
         "year": 2019
       },
       {
@@ -2669,7 +2687,7 @@
         "tmdb_id": 278,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 32055,
+        "vote_count": 32059,
         "year": 1994
       },
       {
@@ -2684,24 +2702,8 @@
         "tmdb_id": 238,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 24141,
+        "vote_count": 24144,
         "year": 1972
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
-        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
-        "runtime": 180,
-        "title": "The Wolf of Wall Street",
-        "tmdb_id": 106646,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 27109,
-        "year": 2013
       }
     ],
     "movie:329": [
@@ -2718,7 +2720,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7479,
+        "vote_count": 7486,
         "year": 2026
       },
       {
@@ -2733,7 +2735,7 @@
         "tmdb_id": 687163,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 9207,
+        "vote_count": 9216,
         "year": 2026
       },
       {
@@ -2749,7 +2751,7 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9242,
+        "vote_count": 9245,
         "year": 2023
       },
       {
@@ -2765,7 +2767,7 @@
         "tmdb_id": 118340,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 30802,
+        "vote_count": 30808,
         "year": 2014
       },
       {
@@ -2781,7 +2783,7 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25495,
+        "vote_count": 25498,
         "year": 2015
       },
       {
@@ -2797,7 +2799,7 @@
         "tmdb_id": 83533,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4800,
+        "vote_count": 4802,
         "year": 2025
       },
       {
@@ -2813,7 +2815,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5029,
+        "vote_count": 5031,
         "year": 2024
       },
       {
@@ -2829,7 +2831,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5472,
+        "vote_count": 5474,
         "year": 2024
       }
     ],
@@ -2848,7 +2850,7 @@
         "tmdb_id": 269149,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 18857,
+        "vote_count": 18859,
         "year": 2016
       },
       {
@@ -2865,7 +2867,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20954,
+        "vote_count": 20956,
         "year": 1995
       },
       {
@@ -2882,7 +2884,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22522,
+        "vote_count": 22526,
         "year": 2009
       },
       {
@@ -2899,7 +2901,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19368,
+        "vote_count": 19372,
         "year": 2001
       },
       {
@@ -2917,7 +2919,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24296,
+        "vote_count": 24298,
         "year": 2015
       },
       {
@@ -2934,7 +2936,7 @@
         "tmdb_id": 9806,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 19641,
+        "vote_count": 19643,
         "year": 2004
       },
       {
@@ -2970,7 +2972,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19722,
+        "vote_count": 19726,
         "year": 2001
       }
     ],
@@ -2986,7 +2988,7 @@
         "tmdb_id": 1765072,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 466,
+        "vote_count": 475,
         "year": 2026
       },
       {
@@ -3001,7 +3003,7 @@
         "tmdb_id": 1022256,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 629,
+        "vote_count": 630,
         "year": 2022
       },
       {
@@ -3078,7 +3080,7 @@
         "tmdb_id": 378064,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 4819,
+        "vote_count": 4821,
         "year": 2016
       },
       {
@@ -3094,7 +3096,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18853,
+        "vote_count": 18856,
         "year": 2016
       },
       {
@@ -3112,7 +3114,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24296,
+        "vote_count": 24298,
         "year": 2015
       },
       {
@@ -3161,7 +3163,7 @@
         "tmdb_id": 11216,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 5090,
+        "vote_count": 5091,
         "year": 1988
       },
       {
@@ -3211,7 +3213,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13279,
+        "vote_count": 13282,
         "year": 2016
       },
       {
@@ -3227,7 +3229,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18853,
+        "vote_count": 18856,
         "year": 2016
       },
       {
@@ -3245,7 +3247,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24296,
+        "vote_count": 24298,
         "year": 2015
       },
       {
@@ -3294,7 +3296,7 @@
         "tmdb_id": 11216,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 5090,
+        "vote_count": 5091,
         "year": 1988
       },
       {
@@ -3343,7 +3345,7 @@
         "tmdb_id": 1022256,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 629,
+        "vote_count": 630,
         "year": 2022
       },
       {
@@ -3359,7 +3361,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4545,
+        "vote_count": 4547,
         "year": 2023
       },
       {
@@ -3375,7 +3377,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13093,
+        "vote_count": 13096,
         "year": 2023
       },
       {
@@ -3407,7 +3409,7 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22001,
+        "vote_count": 22004,
         "year": 2017
       },
       {
@@ -3424,7 +3426,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18772,
+        "vote_count": 18774,
         "year": 2014
       },
       {
@@ -3438,7 +3440,7 @@
         "tmdb_id": 1765072,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 466,
+        "vote_count": 475,
         "year": 2026
       },
       {
@@ -3487,7 +3489,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9669,
+        "vote_count": 9674,
         "year": 2023
       },
       {
@@ -3503,7 +3505,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7479,
+        "vote_count": 7486,
         "year": 2026
       },
       {
@@ -3519,7 +3521,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5029,
+        "vote_count": 5031,
         "year": 2024
       },
       {
@@ -3535,7 +3537,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5472,
+        "vote_count": 5474,
         "year": 2024
       },
       {
@@ -3551,7 +3553,7 @@
         "tmdb_id": 76600,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 15004,
+        "vote_count": 15007,
         "year": 2022
       },
       {
@@ -3567,7 +3569,7 @@
         "tmdb_id": 653346,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 4633,
+        "vote_count": 4635,
         "year": 2024
       },
       {
@@ -3583,11 +3585,27 @@
         "tmdb_id": 545611,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 8789,
+        "vote_count": 8792,
         "year": 2022
       }
     ],
     "movie:466420": [
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
+      },
       {
         "genres": [
           "Dramma",
@@ -3601,7 +3619,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13093,
+        "vote_count": 13096,
         "year": 2023
       },
       {
@@ -3648,22 +3666,6 @@
         "type": "tv",
         "vote": 8.1,
         "vote_count": 1149,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3004,
         "year": 2022
       },
       {
@@ -3727,7 +3729,7 @@
         "tmdb_id": 274,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 19005,
+        "vote_count": 19008,
         "year": 1991
       },
       {
@@ -3825,24 +3827,24 @@
         "tmdb_id": 496243,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 21895,
+        "vote_count": 21901,
         "year": 2019
       },
       {
         "genres": [
-          "Mistero",
           "Crime",
-          "Dramma"
+          "Dramma",
+          "Commedia"
         ],
-        "overview": "Un uomo pericolosamente carismatico e ossessivo ricorre a misure estreme per entrare nelle vite delle donne che lo affascinano.",
-        "poster": "https://image.tmdb.org/t/p/w342/oANi0vEE92nuijiZQgPZ88FSxqQ.jpg",
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
         "runtime": 0,
-        "title": "You",
-        "tmdb_id": 78191,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
         "type": "tv",
-        "vote": 8.0,
-        "vote_count": 4210,
-        "year": 2018
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
       }
     ],
     "movie:4935": [
@@ -3860,7 +3862,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19368,
+        "vote_count": 19372,
         "year": 2001
       },
       {
@@ -3876,7 +3878,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 382,
+        "vote_count": 386,
         "year": 2026
       },
       {
@@ -3892,7 +3894,7 @@
         "tmdb_id": 128,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9542,
+        "vote_count": 9546,
         "year": 1997
       },
       {
@@ -3910,7 +3912,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19722,
+        "vote_count": 19726,
         "year": 2001
       },
       {
@@ -3927,7 +3929,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1509,
+        "vote_count": 1510,
         "year": 2026
       },
       {
@@ -3963,7 +3965,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11409,
+        "vote_count": 11411,
         "year": 2023
       },
       {
@@ -3981,7 +3983,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9459,
+        "vote_count": 9462,
         "year": 2022
       }
     ],
@@ -4036,7 +4038,7 @@
         "tmdb_id": 82728,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 770,
+        "vote_count": 771,
         "year": 2018
       },
       {
@@ -4070,7 +4072,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20954,
+        "vote_count": 20956,
         "year": 1995
       },
       {
@@ -4087,7 +4089,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22522,
+        "vote_count": 22526,
         "year": 2009
       },
       {
@@ -4104,7 +4106,7 @@
         "tmdb_id": 508947,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 6175,
+        "vote_count": 6176,
         "year": 2022
       },
       {
@@ -4122,7 +4124,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9459,
+        "vote_count": 9462,
         "year": 2022
       }
     ],
@@ -4140,7 +4142,7 @@
         "tmdb_id": 210577,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20819,
+        "vote_count": 20823,
         "year": 2014
       },
       {
@@ -4173,7 +4175,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 26978,
+        "vote_count": 26983,
         "year": 2010
       },
       {
@@ -4189,7 +4191,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3200,
+        "vote_count": 3201,
         "year": 2022
       },
       {
@@ -4285,7 +4287,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28853,
+        "vote_count": 28858,
         "year": 2019
       },
       {
@@ -4301,7 +4303,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3200,
+        "vote_count": 3201,
         "year": 2022
       },
       {
@@ -4317,7 +4319,7 @@
         "tmdb_id": 77169,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 7084,
+        "vote_count": 7085,
         "year": 2018
       },
       {
@@ -4338,18 +4340,18 @@
       },
       {
         "genres": [
-          "Mistero",
+          "Crime",
           "Dramma",
-          "Sci-Fi & Fantasy"
+          "Commedia"
         ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
         "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
         "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4518,
+        "vote": 8.3,
+        "vote_count": 3004,
         "year": 2022
       },
       {
@@ -4396,7 +4398,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11756,
+        "vote_count": 11761,
         "year": 2004
       },
       {
@@ -4413,7 +4415,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19368,
+        "vote_count": 19372,
         "year": 2001
       },
       {
@@ -4428,7 +4430,7 @@
         "tmdb_id": 674,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23073,
+        "vote_count": 23075,
         "year": 2005
       },
       {
@@ -4444,7 +4446,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23228,
+        "vote_count": 23231,
         "year": 2003
       },
       {
@@ -4460,7 +4462,7 @@
         "tmdb_id": 122,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 28013,
+        "vote_count": 28017,
         "year": 2003
       },
       {
@@ -4476,7 +4478,7 @@
         "tmdb_id": 791523,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 382,
+        "vote_count": 386,
         "year": 2026
       },
       {
@@ -4492,7 +4494,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 5929,
+        "vote_count": 5940,
         "year": 2026
       },
       {
@@ -4508,7 +4510,7 @@
         "tmdb_id": 128,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9542,
+        "vote_count": 9546,
         "year": 1997
       }
     ],
@@ -4526,7 +4528,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7479,
+        "vote_count": 7486,
         "year": 2026
       },
       {
@@ -4542,7 +4544,7 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9242,
+        "vote_count": 9245,
         "year": 2023
       },
       {
@@ -4558,7 +4560,7 @@
         "tmdb_id": 83533,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4800,
+        "vote_count": 4802,
         "year": 2025
       },
       {
@@ -4574,7 +4576,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 5869,
+        "vote_count": 5872,
         "year": 2025
       },
       {
@@ -4589,7 +4591,7 @@
         "tmdb_id": 329,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18737,
+        "vote_count": 18740,
         "year": 1993
       },
       {
@@ -4605,7 +4607,7 @@
         "tmdb_id": 118340,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 30802,
+        "vote_count": 30808,
         "year": 2014
       },
       {
@@ -4621,7 +4623,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5029,
+        "vote_count": 5031,
         "year": 2024
       },
       {
@@ -4637,7 +4639,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5472,
+        "vote_count": 5474,
         "year": 2024
       }
     ],
@@ -4656,7 +4658,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1509,
+        "vote_count": 1510,
         "year": 2026
       },
       {
@@ -4673,7 +4675,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2345,
+        "vote_count": 2346,
         "year": 2026
       },
       {
@@ -4689,7 +4691,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11756,
+        "vote_count": 11761,
         "year": 2004
       },
       {
@@ -4706,7 +4708,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19368,
+        "vote_count": 19372,
         "year": 2001
       },
       {
@@ -4722,7 +4724,7 @@
         "tmdb_id": 128,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9542,
+        "vote_count": 9546,
         "year": 1997
       },
       {
@@ -4740,7 +4742,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11409,
+        "vote_count": 11411,
         "year": 2023
       },
       {
@@ -4776,7 +4778,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19722,
+        "vote_count": 19726,
         "year": 2001
       }
     ],
@@ -4795,7 +4797,7 @@
         "tmdb_id": 94954,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 1684,
+        "vote_count": 1685,
         "year": 2024
       },
       {
@@ -4862,7 +4864,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24296,
+        "vote_count": 24298,
         "year": 2015
       },
       {
@@ -4884,6 +4886,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Animazione",
           "Mistero",
           "Dramma"
@@ -4896,21 +4914,6 @@
         "type": "tv",
         "vote": 8.7,
         "vote_count": 727,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Commedia",
-          "Dramma"
-        ],
-        "overview": "Un muratore in crisi e un'imprenditrice insoddisfatta rimangono coinvolti in un incidente causato dalla rabbia al volante. La faida che segue fa emergere i loro istinti più cupi.",
-        "poster": "https://image.tmdb.org/t/p/w342/jVJvxBSk7nXTzyFZVAswPZuTQza.jpg",
-        "runtime": 0,
-        "title": "BEEF - LO SCONTRO",
-        "tmdb_id": 154385,
-        "type": "tv",
-        "vote": 7.8,
-        "vote_count": 1101,
         "year": 2023
       }
     ],
@@ -4929,7 +4932,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22522,
+        "vote_count": 22526,
         "year": 2009
       },
       {
@@ -4947,7 +4950,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19722,
+        "vote_count": 19726,
         "year": 2001
       },
       {
@@ -4965,7 +4968,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11409,
+        "vote_count": 11411,
         "year": 2023
       },
       {
@@ -4983,7 +4986,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9459,
+        "vote_count": 9462,
         "year": 2022
       },
       {
@@ -5000,7 +5003,7 @@
         "tmdb_id": 269149,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 18857,
+        "vote_count": 18859,
         "year": 2016
       },
       {
@@ -5018,7 +5021,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24296,
+        "vote_count": 24298,
         "year": 2015
       },
       {
@@ -5035,7 +5038,7 @@
         "tmdb_id": 1022789,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 7238,
+        "vote_count": 7241,
         "year": 2024
       },
       {
@@ -5069,7 +5072,7 @@
         "tmdb_id": 603692,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 8628,
+        "vote_count": 8631,
         "year": 2023
       },
       {
@@ -5085,7 +5088,7 @@
         "tmdb_id": 385687,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 6676,
+        "vote_count": 6677,
         "year": 2023
       },
       {
@@ -5118,7 +5121,7 @@
         "tmdb_id": 1621552,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 1013,
+        "vote_count": 1014,
         "year": 2026
       },
       {
@@ -5151,7 +5154,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25462,
+        "vote_count": 25466,
         "year": 2012
       },
       {
@@ -5167,7 +5170,7 @@
         "tmdb_id": 155,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 37618,
+        "vote_count": 37622,
         "year": 2008
       },
       {
@@ -5183,7 +5186,7 @@
         "tmdb_id": 575264,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 5584,
+        "vote_count": 5586,
         "year": 2023
       }
     ],
@@ -5218,7 +5221,7 @@
         "tmdb_id": 929590,
         "type": "movie",
         "vote": 6.8,
-        "vote_count": 4797,
+        "vote_count": 4798,
         "year": 2024
       },
       {
@@ -5251,7 +5254,7 @@
         "tmdb_id": 101,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 16908,
+        "vote_count": 16911,
         "year": 1994
       },
       {
@@ -5266,7 +5269,7 @@
         "tmdb_id": 361743,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 12035,
+        "vote_count": 12037,
         "year": 2022
       },
       {
@@ -5282,7 +5285,7 @@
         "tmdb_id": 98,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22031,
+        "vote_count": 22034,
         "year": 2000
       },
       {
@@ -5297,7 +5300,7 @@
         "tmdb_id": 346,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 4508,
+        "vote_count": 4510,
         "year": 1954
       },
       {
@@ -5313,7 +5316,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23672,
+        "vote_count": 23674,
         "year": 2005
       }
     ],
@@ -5331,7 +5334,7 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9242,
+        "vote_count": 9245,
         "year": 2023
       },
       {
@@ -5347,7 +5350,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 5869,
+        "vote_count": 5872,
         "year": 2025
       },
       {
@@ -5363,7 +5366,7 @@
         "tmdb_id": 118340,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 30802,
+        "vote_count": 30808,
         "year": 2014
       },
       {
@@ -5379,7 +5382,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5029,
+        "vote_count": 5031,
         "year": 2024
       },
       {
@@ -5395,7 +5398,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5472,
+        "vote_count": 5474,
         "year": 2024
       },
       {
@@ -5411,7 +5414,7 @@
         "tmdb_id": 653346,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 4633,
+        "vote_count": 4635,
         "year": 2024
       },
       {
@@ -5444,7 +5447,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9669,
+        "vote_count": 9674,
         "year": 2023
       }
     ],
@@ -5544,7 +5547,7 @@
         "tmdb_id": 91363,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4794,
+        "vote_count": 4796,
         "year": 2021
       },
       {
@@ -5644,7 +5647,7 @@
         "tmdb_id": 202411,
         "type": "tv",
         "vote": 7.7,
-        "vote_count": 1451,
+        "vote_count": 1453,
         "year": 2023
       },
       {
@@ -5660,7 +5663,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18443,
+        "vote_count": 18445,
         "year": 2010
       },
       {
@@ -5708,7 +5711,7 @@
         "tmdb_id": 90802,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 2829,
+        "vote_count": 2830,
         "year": 2022
       }
     ],
@@ -5815,7 +5818,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3685,
+        "vote_count": 3686,
         "year": 2012
       },
       {
@@ -5847,139 +5850,8 @@
         "tmdb_id": 52814,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 3345,
+        "vote_count": 3346,
         "year": 2022
-      }
-    ],
-    "tv:124364": [
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Mark guida un team di impiegati la cui memoria è stata chirurgicamente scissa per dividere i ricordi della vita lavorativa da quelli della vita privata. Quando un misterioso collega compare fuori dalla Lumon Corporation, inizia un viaggio alla scoperta della verità riguardo al lo",
-        "poster": "https://image.tmdb.org/t/p/w342/jnwqpZpmwvEo0CFLjDwfnnAf4ow.jpg",
-        "runtime": 0,
-        "title": "Scissione",
-        "tmdb_id": 95396,
-        "type": "tv",
-        "vote": 8.4,
-        "vote_count": 3200,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Alcuni eventi misteriosi modificano la rotta di una nave di migranti diretta a New York nel 1899, portando i passeggeri perplessi di fronte a un enigma spiazzante.",
-        "poster": "https://image.tmdb.org/t/p/w342/ryTInWwfswcSvD3COT8qYGp4KNa.jpg",
-        "runtime": 0,
-        "title": "1899",
-        "tmdb_id": 90669,
-        "type": "tv",
-        "vote": 7.4,
-        "vote_count": 1650,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Sci-Fi & Fantasy",
-          "Action & Adventure",
-          "Mistero"
-        ],
-        "overview": "Una potente maga nel corpo di una donna cieca incontra un uomo di una famiglia prestigiosa, che vuole il suo aiuto per cambiare il suo destino.",
-        "poster": "https://image.tmdb.org/t/p/w342/pGs6UA4rPUZEokDyTwAGdRvwrAD.jpg",
-        "runtime": 0,
-        "title": "Alchemy of Souls",
-        "tmdb_id": 135157,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 834,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Strani incubi si susseguono negli otto spaventosi racconti di questa collezione horror dalle immagini mozzafiato curata da Guillermo del Toro.",
-        "poster": "https://image.tmdb.org/t/p/w342/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
-        "runtime": 0,
-        "title": "Guillermo del Toro's Cabinet of Curiosities",
-        "tmdb_id": 83659,
-        "type": "tv",
-        "vote": 7.4,
-        "vote_count": 1114,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Wanda Maximoff e Visione, due esseri dotati di superpoteri che conducono una tranquilla vita di periferia, iniziano a sospettare che niente sia come sembra.",
-        "poster": "https://image.tmdb.org/t/p/w342/ijWWwINc8h71NQ8j1LTJMFSj5wr.jpg",
-        "runtime": 0,
-        "title": "WandaVision",
-        "tmdb_id": 85271,
-        "type": "tv",
-        "vote": 8.2,
-        "vote_count": 13110,
-        "year": 2021
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "La serie presenta diverse storie horror auto conclusive ambientate nell'universo di American Horror Story.",
-        "poster": "https://image.tmdb.org/t/p/w342/8b9FGJ9WhpkeGFOHYgKjPT5AXS6.jpg",
-        "runtime": 0,
-        "title": "American Horror Stories",
-        "tmdb_id": 113036,
-        "type": "tv",
-        "vote": 7.7,
-        "vote_count": 1018,
-        "year": 2021
-      },
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Niklaus Mikaelson è l'ibrido appartenente alla famiglia dei Vampiri Originali che si trasferisce dalla cittadina di Mystic Falls (Virginia) a New Orleans, città che lui e i suoi fratelli contribuirono a costruire ma che poi abbandonarono per fuggire da loro padre, che gli dava la",
-        "poster": "https://image.tmdb.org/t/p/w342/keJOhJXGiLL54EW6QocbyvQGquA.jpg",
-        "runtime": 0,
-        "title": "The Originals",
-        "tmdb_id": 46896,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 3711,
-        "year": 2013
-      },
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Una serie antologica di racconti angosciosi e spiazzanti che rivelano i tratti umani più oscuri, le innovazioni più sensazionali e tanto altro ancora.",
-        "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
-        "runtime": 0,
-        "title": "Black Mirror",
-        "tmdb_id": 42009,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 6780,
-        "year": 2011
       }
     ],
     "tv:126308": [
@@ -5995,7 +5867,7 @@
         "tmdb_id": 113962,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 1783,
+        "vote_count": 1784,
         "year": 2023
       },
       {
@@ -6010,7 +5882,7 @@
         "tmdb_id": 4613,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 4533,
+        "vote_count": 4536,
         "year": 2001
       },
       {
@@ -6026,7 +5898,7 @@
         "tmdb_id": 44217,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 8070,
+        "vote_count": 8073,
         "year": 2013
       },
       {
@@ -6058,7 +5930,7 @@
         "tmdb_id": 106379,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 3318,
+        "vote_count": 3320,
         "year": 2024
       },
       {
@@ -6090,7 +5962,7 @@
         "tmdb_id": 911430,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 5138,
+        "vote_count": 5139,
         "year": 2025
       },
       {
@@ -6106,7 +5978,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4545,
+        "vote_count": 4547,
         "year": 2023
       }
     ],
@@ -6126,7 +5998,7 @@
         "tmdb_id": 61617,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1876,
+        "vote_count": 1877,
         "year": 2014
       },
       {
@@ -6145,7 +6017,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3685,
+        "vote_count": 3686,
         "year": 2012
       },
       {
@@ -6177,7 +6049,7 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8887,
+        "vote_count": 8889,
         "year": 2005
       },
       {
@@ -6193,7 +6065,7 @@
         "tmdb_id": 246,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5283,
+        "vote_count": 5285,
         "year": 2005
       },
       {
@@ -6225,7 +6097,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3200,
+        "vote_count": 3201,
         "year": 2022
       },
       {
@@ -6296,6 +6168,22 @@
       {
         "genres": [
           "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
           "Dramma"
         ],
         "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
@@ -6321,7 +6209,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28853,
+        "vote_count": 28858,
         "year": 2019
       },
       {
@@ -6336,7 +6224,7 @@
         "tmdb_id": 311,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 6363,
+        "vote_count": 6364,
         "year": 1984
       },
       {
@@ -6351,23 +6239,8 @@
         "tmdb_id": 278,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 32055,
+        "vote_count": 32059,
         "year": 1994
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produtto",
-        "poster": "https://image.tmdb.org/t/p/w342/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
-        "runtime": 175,
-        "title": "Il padrino",
-        "tmdb_id": 238,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 24141,
-        "year": 1972
       }
     ],
     "tv:1398": [
@@ -6384,7 +6257,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4440,
+        "vote_count": 4441,
         "year": 1999
       },
       {
@@ -6400,7 +6273,7 @@
         "tmdb_id": 497,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 20274,
+        "vote_count": 20278,
         "year": 1999
       },
       {
@@ -6436,6 +6309,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Dramma",
           "Crime"
         ],
@@ -6446,7 +6335,7 @@
         "tmdb_id": 1396,
         "type": "tv",
         "vote": 9.0,
-        "vote_count": 19293,
+        "vote_count": 19294,
         "year": 2008
       },
       {
@@ -6462,7 +6351,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28853,
+        "vote_count": 28858,
         "year": 2019
       },
       {
@@ -6477,23 +6366,8 @@
         "tmdb_id": 311,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 6363,
+        "vote_count": 6364,
         "year": 1984
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
-        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
-        "runtime": 142,
-        "title": "Le ali della libertà",
-        "tmdb_id": 278,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 32055,
-        "year": 1994
       }
     ],
     "tv:1402": [
@@ -6527,7 +6401,7 @@
         "tmdb_id": 1399,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 28313,
+        "vote_count": 28317,
         "year": 2011
       },
       {
@@ -6560,7 +6434,7 @@
         "tmdb_id": 106379,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 3318,
+        "vote_count": 3320,
         "year": 2024
       },
       {
@@ -6576,7 +6450,7 @@
         "tmdb_id": 1403,
         "type": "tv",
         "vote": 7.5,
-        "vote_count": 3974,
+        "vote_count": 3977,
         "year": 2013
       },
       {
@@ -6643,7 +6517,7 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8887,
+        "vote_count": 8889,
         "year": 2005
       },
       {
@@ -6675,7 +6549,7 @@
         "tmdb_id": 2288,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6319,
+        "vote_count": 6321,
         "year": 2005
       },
       {
@@ -6691,7 +6565,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23672,
+        "vote_count": 23674,
         "year": 2005
       },
       {
@@ -6722,7 +6596,7 @@
         "tmdb_id": 1396,
         "type": "tv",
         "vote": 9.0,
-        "vote_count": 19293,
+        "vote_count": 19294,
         "year": 2008
       },
       {
@@ -6738,7 +6612,7 @@
         "tmdb_id": 4607,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 5526,
+        "vote_count": 5527,
         "year": 2004
       },
       {
@@ -6752,7 +6626,7 @@
         "tmdb_id": 1408,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 8101,
+        "vote_count": 8102,
         "year": 2004
       }
     ],
@@ -6806,7 +6680,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3685,
+        "vote_count": 3686,
         "year": 2012
       },
       {
@@ -6892,6 +6766,134 @@
         "year": 2022
       }
     ],
+    "tv:153312": [
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
+        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
+        "runtime": 180,
+        "title": "The Wolf of Wall Street",
+        "tmdb_id": 106646,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 27115,
+        "year": 2013
+      },
+      {
+        "genres": [
+          "Commedia",
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Quando l'aristocratico Eddie eredita le proprietà di famiglia, trova anche un enorme impero della marijuana... i cui proprietari non hanno nessuna intenzione di andarsene.",
+        "poster": "https://image.tmdb.org/t/p/w342/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
+        "runtime": 0,
+        "title": "The Gentlemen",
+        "tmdb_id": 236235,
+        "type": "tv",
+        "vote": 7.9,
+        "vote_count": 1110,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Crime",
+          "Storia",
+          "Dramma"
+        ],
+        "overview": "All’inizio del XX secolo, la scoperta del petrolio trasformò l’esistenza degli Osage che diventarono da un giorno all’altro immensamente ricchi. L’improvviso benessere di questi nativi americani attirò l’interesse dei bianchi che iniziarono a manipolare, estorcere e sottrarre con",
+        "poster": "https://image.tmdb.org/t/p/w342/l7CXClIApqEWrUaaSNFBMvFtKQ2.jpg",
+        "runtime": 206,
+        "title": "Killers of the Flower Moon",
+        "tmdb_id": 466420,
+        "type": "movie",
+        "vote": 7.4,
+        "vote_count": 4547,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia",
+          "Fantascienza"
+        ],
+        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
+        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
+        "runtime": 102,
+        "title": "Il mio amico Robot",
+        "tmdb_id": 838240,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 887,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Jimmy Keene sta per scontare una condanna a 10 anni, ma riceve un'offerta incredibile, che potrebbe ridargli la libertà: deve riuscire a far confessare Larry Hall, un presunto killer. Compiere la missione si rivela una sfida senza precedenti.",
+        "poster": "https://image.tmdb.org/t/p/w342/qu312pwM61NPTr7nexvovCClDNP.jpg",
+        "runtime": 0,
+        "title": "Black Bird",
+        "tmdb_id": 155537,
+        "type": "tv",
+        "vote": 8.1,
+        "vote_count": 1149,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma"
+        ],
+        "overview": "Una serie antologica su crimini o assassini di alto profilo che hanno catturato l'attenzione e la notorietà del pubblico come Jeffry Dahmer, i fatelli Menendez e Ed Gein.",
+        "poster": "https://image.tmdb.org/t/p/w342/eybs7GZjX4AUS4Auhvx8MJN4K42.jpg",
+        "runtime": 0,
+        "title": "DAHMER - Mostro: la storia di Jeffrey Dahmer",
+        "tmdb_id": 113988,
+        "type": "tv",
+        "vote": 8.0,
+        "vote_count": 2993,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Commedia",
+          "Crime",
+          "Mistero"
+        ],
+        "overview": "L'egocentrico multimilardiario Miles Bron, proprietario della Alpha Industries, invita i suoi amici a una fuga sulla sua isola greca privata. Quando qualcuno viene trovato morto, l'investigatore Benoit Blanc si occupa del caso.",
+        "poster": "https://image.tmdb.org/t/p/w342/yhCxL5ebwiBwkmYrjL8gqJBZKNS.jpg",
+        "runtime": 139,
+        "title": "Glass Onion - Knives Out",
+        "tmdb_id": 661374,
+        "type": "movie",
+        "vote": 7.0,
+        "vote_count": 7494,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Carmy, un giovane chef di cucina raffinata, torna a casa a Chicago per gestire il negozio di sandwich di famiglia. Mentre lotta per trasformare il negozio e sé stesso, lavora insieme a un team di cucina sopra le righe che alla fine si rivela essere la sua famiglia scelta.",
+        "poster": "https://image.tmdb.org/t/p/w342/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+        "runtime": 0,
+        "title": "The Bear",
+        "tmdb_id": 136315,
+        "type": "tv",
+        "vote": 8.1,
+        "vote_count": 2092,
+        "year": 2022
+      }
+    ],
     "tv:1622": [
       {
         "genres": [
@@ -6906,7 +6908,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3200,
+        "vote_count": 3201,
         "year": 2022
       },
       {
@@ -6940,22 +6942,6 @@
         "vote": 8.3,
         "vote_count": 6780,
         "year": 2011
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4518,
-        "year": 2022
       },
       {
         "genres": [
@@ -7021,6 +7007,23 @@
         "vote": 8.4,
         "vote_count": 8054,
         "year": 2017
+      },
+      {
+        "genres": [
+          "Sci-Fi & Fantasy",
+          "Dramma",
+          "Mistero",
+          "Action & Adventure"
+        ],
+        "overview": "Ethan Chandler è un esibizionista americano molto abile nell’uso di armi da fuoco, anche per questo viene assunto da Vanessa Ives che gli affida un lavoro notturno. In realtà la donna assieme a Sir Malcolm Murray è coinvolta nella caccia ad una strana creatura che ha rapito la fi",
+        "poster": "https://image.tmdb.org/t/p/w342/hQSdrXBYTbLGHYDIseHkBOPXTgL.jpg",
+        "runtime": 0,
+        "title": "Penny Dreadful",
+        "tmdb_id": 54671,
+        "type": "tv",
+        "vote": 7.8,
+        "vote_count": 1602,
+        "year": 2014
       }
     ],
     "tv:18165": [
@@ -7037,7 +7040,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18443,
+        "vote_count": 18445,
         "year": 2010
       },
       {
@@ -7069,7 +7072,7 @@
         "tmdb_id": 34524,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 4851,
+        "vote_count": 4852,
         "year": 2011
       },
       {
@@ -7102,7 +7105,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3200,
+        "vote_count": 3201,
         "year": 2022
       },
       {
@@ -7203,7 +7206,7 @@
         "tmdb_id": 106379,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 3318,
+        "vote_count": 3320,
         "year": 2024
       },
       {
@@ -7252,7 +7255,7 @@
         "tmdb_id": 202411,
         "type": "tv",
         "vote": 7.7,
-        "vote_count": 1451,
+        "vote_count": 1453,
         "year": 2023
       },
       {
@@ -7300,7 +7303,7 @@
         "tmdb_id": 1100,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6149,
+        "vote_count": 6150,
         "year": 2005
       },
       {
@@ -7347,7 +7350,7 @@
         "tmdb_id": 77169,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 7084,
+        "vote_count": 7085,
         "year": 2018
       },
       {
@@ -7528,7 +7531,7 @@
         "tmdb_id": 246,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5283,
+        "vote_count": 5285,
         "year": 2005
       },
       {
@@ -7580,7 +7583,7 @@
         "tmdb_id": 94954,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 1684,
+        "vote_count": 1685,
         "year": 2024
       },
       {
@@ -7612,7 +7615,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18443,
+        "vote_count": 18445,
         "year": 2010
       },
       {
@@ -7643,7 +7646,7 @@
         "tmdb_id": 18165,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 9879,
+        "vote_count": 9881,
         "year": 2009
       },
       {
@@ -7659,7 +7662,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27109,
+        "vote_count": 27115,
         "year": 2013
       },
       {
@@ -7675,7 +7678,7 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6338,
+        "vote_count": 6339,
         "year": 2011
       }
     ],
@@ -7709,7 +7712,7 @@
         "tmdb_id": 34524,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 4851,
+        "vote_count": 4852,
         "year": 2011
       },
       {
@@ -7725,7 +7728,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18443,
+        "vote_count": 18445,
         "year": 2010
       },
       {
@@ -7757,7 +7760,7 @@
         "tmdb_id": 44217,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 8070,
+        "vote_count": 8073,
         "year": 2013
       },
       {
@@ -7772,7 +7775,7 @@
         "tmdb_id": 18165,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 9879,
+        "vote_count": 9881,
         "year": 2009
       },
       {
@@ -7788,7 +7791,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27109,
+        "vote_count": 27115,
         "year": 2013
       },
       {
@@ -7804,7 +7807,7 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6338,
+        "vote_count": 6339,
         "year": 2011
       }
     ],
@@ -7894,7 +7897,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3685,
+        "vote_count": 3686,
         "year": 2012
       },
       {
@@ -7979,7 +7982,7 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6338,
+        "vote_count": 6339,
         "year": 2011
       },
       {
@@ -7995,7 +7998,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3200,
+        "vote_count": 3201,
         "year": 2022
       },
       {
@@ -8011,24 +8014,8 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8887,
+        "vote_count": 8889,
         "year": 2005
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4518,
-        "year": 2022
       },
       {
         "genres": [
@@ -8078,6 +8065,22 @@
         "vote": 7.4,
         "vote_count": 1650,
         "year": 2022
+      },
+      {
+        "genres": [
+          "Sci-Fi & Fantasy",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Wanda Maximoff e Visione, due esseri dotati di superpoteri che conducono una tranquilla vita di periferia, iniziano a sospettare che niente sia come sembra.",
+        "poster": "https://image.tmdb.org/t/p/w342/ijWWwINc8h71NQ8j1LTJMFSj5wr.jpg",
+        "runtime": 0,
+        "title": "WandaVision",
+        "tmdb_id": 85271,
+        "type": "tv",
+        "vote": 8.2,
+        "vote_count": 13110,
+        "year": 2021
       }
     ],
     "tv:42573": [
@@ -8095,7 +8098,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 20954,
+        "vote_count": 20956,
         "year": 1995
       },
       {
@@ -8161,7 +8164,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22522,
+        "vote_count": 22526,
         "year": 2009
       },
       {
@@ -8211,7 +8214,7 @@
         "tmdb_id": 94954,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 1684,
+        "vote_count": 1685,
         "year": 2024
       }
     ],
@@ -8261,7 +8264,7 @@
         "tmdb_id": 77169,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 7084,
+        "vote_count": 7085,
         "year": 2018
       },
       {
@@ -8329,7 +8332,7 @@
         "tmdb_id": 94954,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 1684,
+        "vote_count": 1685,
         "year": 2024
       },
       {
@@ -8381,7 +8384,7 @@
         "tmdb_id": 1403,
         "type": "tv",
         "vote": 7.5,
-        "vote_count": 3974,
+        "vote_count": 3977,
         "year": 2013
       },
       {
@@ -8397,7 +8400,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18443,
+        "vote_count": 18445,
         "year": 2010
       },
       {
@@ -8447,7 +8450,7 @@
         "tmdb_id": 48866,
         "type": "tv",
         "vote": 7.9,
-        "vote_count": 8916,
+        "vote_count": 8917,
         "year": 2014
       },
       {
@@ -8479,7 +8482,7 @@
         "tmdb_id": 77169,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 7084,
+        "vote_count": 7085,
         "year": 2018
       }
     ],
@@ -8497,7 +8500,7 @@
         "tmdb_id": 44217,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 8070,
+        "vote_count": 8073,
         "year": 2013
       },
       {
@@ -8543,7 +8546,7 @@
         "tmdb_id": 113962,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 1783,
+        "vote_count": 1784,
         "year": 2023
       },
       {
@@ -8591,7 +8594,7 @@
         "tmdb_id": 4604,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 4702,
+        "vote_count": 4704,
         "year": 2001
       },
       {
@@ -8723,7 +8726,7 @@
         "tmdb_id": 246,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5283,
+        "vote_count": 5285,
         "year": 2005
       },
       {
@@ -8791,7 +8794,7 @@
         "tmdb_id": 210577,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20819,
+        "vote_count": 20823,
         "year": 2014
       },
       {
@@ -8839,7 +8842,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3200,
+        "vote_count": 3201,
         "year": 2022
       },
       {
@@ -8871,7 +8874,7 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8887,
+        "vote_count": 8889,
         "year": 2005
       }
     ],
@@ -8938,7 +8941,7 @@
         "tmdb_id": 95396,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 3200,
+        "vote_count": 3201,
         "year": 2022
       },
       {
@@ -8954,24 +8957,8 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8887,
+        "vote_count": 8889,
         "year": 2005
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4518,
-        "year": 2022
       },
       {
         "genres": [
@@ -8986,7 +8973,7 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6338,
+        "vote_count": 6339,
         "year": 2011
       },
       {
@@ -9004,6 +8991,22 @@
         "vote": 7.4,
         "vote_count": 1650,
         "year": 2022
+      },
+      {
+        "genres": [
+          "Sci-Fi & Fantasy",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Wanda Maximoff e Visione, due esseri dotati di superpoteri che conducono una tranquilla vita di periferia, iniziano a sospettare che niente sia come sembra.",
+        "poster": "https://image.tmdb.org/t/p/w342/ijWWwINc8h71NQ8j1LTJMFSj5wr.jpg",
+        "runtime": 0,
+        "title": "WandaVision",
+        "tmdb_id": 85271,
+        "type": "tv",
+        "vote": 8.2,
+        "vote_count": 13110,
+        "year": 2021
       }
     ],
     "tv:52814": [
@@ -9038,21 +9041,6 @@
         "type": "tv",
         "vote": 8.5,
         "vote_count": 2191,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Migliaia di anni prima degli eventi raccontati ne Lo Hobbit e Il Signore degli Anelli, durante un periodo di relativa pace, nel corso della Seconda Era della Terra di Mezzo, si assiste alla forgiatura degli Anelli del Potere, all'ascesa dell'Oscuro Signore Sauron, alla caduta del",
-        "poster": "https://image.tmdb.org/t/p/w342/oA9c49FoSJDTGKBfngC6L8XnmU9.jpg",
-        "runtime": 0,
-        "title": "Il Signore degli Anelli: Gli Anelli del Potere",
-        "tmdb_id": 84773,
-        "type": "tv",
-        "vote": 7.2,
-        "vote_count": 4214,
         "year": 2022
       },
       {
@@ -9101,7 +9089,7 @@
         "tmdb_id": 106379,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 3318,
+        "vote_count": 3320,
         "year": 2024
       },
       {
@@ -9135,6 +9123,22 @@
         "vote": 8.4,
         "vote_count": 7378,
         "year": 2022
+      },
+      {
+        "genres": [
+          "Sci-Fi & Fantasy",
+          "Mistero",
+          "Action & Adventure"
+        ],
+        "overview": "Il mite Steven Grant ha un disturbo dell'identità e condivide il proprio corpo con un mercenario.",
+        "poster": "https://image.tmdb.org/t/p/w342/oQ8D99pDbsLxcdCMqErm6qVMh3C.jpg",
+        "runtime": 0,
+        "title": "Moon Knight",
+        "tmdb_id": 92749,
+        "type": "tv",
+        "vote": 7.6,
+        "vote_count": 3839,
+        "year": 2022
       }
     ],
     "tv:62560": [
@@ -9151,7 +9155,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27109,
+        "vote_count": 27115,
         "year": 2013
       },
       {
@@ -9167,7 +9171,7 @@
         "tmdb_id": 61889,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 5557,
+        "vote_count": 5559,
         "year": 2015
       },
       {
@@ -9182,7 +9186,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7175,
+        "vote_count": 7176,
         "year": 2015
       },
       {
@@ -9247,23 +9251,24 @@
         "tmdb_id": 48866,
         "type": "tv",
         "vote": 7.9,
-        "vote_count": 8916,
+        "vote_count": 8917,
         "year": 2014
       },
       {
         "genres": [
           "Crime",
-          "Dramma"
+          "Dramma",
+          "Commedia"
         ],
-        "overview": "La famiglia Soprano, i cui avi italiani sono originari di Avellino, vanta importanti contatti con le cosche newyorkesi e mantiene relazioni affaristiche con la Camorra napoletana. Il boss è soggetto ad attacchi di panico che lo portano sul lettino di una psicoanalista, alla quale",
-        "poster": "https://image.tmdb.org/t/p/w342/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg",
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
         "runtime": 0,
-        "title": "I Soprano",
-        "tmdb_id": 1398,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
         "type": "tv",
-        "vote": 8.7,
-        "vote_count": 3851,
-        "year": 1999
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
       }
     ],
     "tv:67915": [
@@ -9280,7 +9285,7 @@
         "tmdb_id": 34524,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 4851,
+        "vote_count": 4852,
         "year": 2011
       },
       {
@@ -9297,7 +9302,7 @@
         "tmdb_id": 94954,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 1684,
+        "vote_count": 1685,
         "year": 2024
       },
       {
@@ -9313,7 +9318,7 @@
         "tmdb_id": 77169,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 7084,
+        "vote_count": 7085,
         "year": 2018
       },
       {
@@ -9329,7 +9334,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18853,
+        "vote_count": 18856,
         "year": 2016
       },
       {
@@ -9376,7 +9381,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27109,
+        "vote_count": 27115,
         "year": 2013
       },
       {
@@ -9492,7 +9497,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4440,
+        "vote_count": 4441,
         "year": 1999
       },
       {
@@ -9508,7 +9513,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6944,
+        "vote_count": 6945,
         "year": 2010
       },
       {
@@ -9524,7 +9529,7 @@
         "tmdb_id": 1405,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 6108,
+        "vote_count": 6110,
         "year": 2006
       }
     ],
@@ -9622,7 +9627,7 @@
         "tmdb_id": 85077,
         "type": "tv",
         "vote": 8.9,
-        "vote_count": 1108,
+        "vote_count": 1109,
         "year": 2019
       },
       {
@@ -9638,7 +9643,7 @@
         "tmdb_id": 75006,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 10249,
+        "vote_count": 10250,
         "year": 2019
       },
       {
@@ -9654,7 +9659,7 @@
         "tmdb_id": 496243,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 21895,
+        "vote_count": 21901,
         "year": 2019
       }
     ],
@@ -9672,7 +9677,7 @@
         "tmdb_id": 77169,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 7084,
+        "vote_count": 7085,
         "year": 2018
       },
       {
@@ -9688,7 +9693,7 @@
         "tmdb_id": 496243,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 21895,
+        "vote_count": 21901,
         "year": 2019
       },
       {
@@ -9706,6 +9711,22 @@
         "vote": 8.6,
         "vote_count": 3155,
         "year": 2016
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3004,
+        "year": 2022
       },
       {
         "genres": [
@@ -9752,7 +9773,7 @@
         "tmdb_id": 34524,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 4851,
+        "vote_count": 4852,
         "year": 2011
       },
       {
@@ -9768,174 +9789,11 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27109,
+        "vote_count": 27115,
         "year": 2013
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Commedia",
-          "Action & Adventure"
-        ],
-        "overview": "L'ex Vendicatore Clint Barton ha una missione apparentemente semplice: tornare dalla sua famiglia per Natale. Possibile? Magari con l'aiuto di Kate Bishop, un'arciere di 22 anni con il sogno di diventare un supereroe. I due sono costretti a lavorare insieme quando una presenza de",
-        "poster": "https://image.tmdb.org/t/p/w342/2hVSIuRLmYsguq2oAoIaInwMVyT.jpg",
-        "runtime": 0,
-        "title": "Hawkeye",
-        "tmdb_id": 88329,
-        "type": "tv",
-        "vote": 7.8,
-        "vote_count": 3955,
-        "year": 2021
-      }
-    ],
-    "tv:84773": [
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Action & Adventure"
-        ],
-        "overview": "Halo segue un epico conflitto del XXVI secolo tra l'umanità e una minaccia aliena nota come Covenant. Tra azione, avventura e un'immaginifica visione del futuro si intrecceranno varie storie personali.",
-        "poster": "https://image.tmdb.org/t/p/w342/bkY581ZsjtmJLaSendIewrUcpw2.jpg",
-        "runtime": 0,
-        "title": "Halo",
-        "tmdb_id": 52814,
-        "type": "tv",
-        "vote": 8.2,
-        "vote_count": 3345,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Sci-Fi & Fantasy",
-          "Commedia"
-        ],
-        "overview": "Christopher Smith, alias Peacemaker, è un vigilante vanaglorioso che insegue la pace a ogni costo e con ogni mezzo, senza riguardo per quante persone deve uccidere per raggiungere il suo obiettivo.\n\nLa serie è ambientata 5 mesi dopo gli eventi accaduti nel film \"The Suicide Squad",
-        "poster": "https://image.tmdb.org/t/p/w342/yb4F1Oocq8GfQt6iIuAgYEBokhG.jpg",
-        "runtime": 0,
-        "title": "Peacemaker",
-        "tmdb_id": 110492,
-        "type": "tv",
-        "vote": 8.2,
-        "vote_count": 3661,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Action & Adventure",
-          "Sci-Fi & Fantasy",
-          "Crime"
-        ],
-        "overview": "Nella spietata Night City, una metropoli ossessionata da tecnologia e potenziamenti corporei, il giovane David Martinez cerca di sopravvivere tra ristrettezze economiche e soprusi. Travolto da un'improvvisa tragedia personale, David si fa impiantare il Sandevistan, un innesto cib",
-        "poster": "https://image.tmdb.org/t/p/w342/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
-        "runtime": 0,
-        "title": "Cyberpunk: Edgerunners",
-        "tmdb_id": 105248,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 2191,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Action & Adventure",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Sconfitto il Re Demone dopo un'impresa durata dieci anni, la maga elfica Frieren e la sua compagnia di eroi si sciolgono per tornare alla vita di tutti i giorni. Dotata di una longevità straordinaria, Frieren vede gli anni scorrere in un soffio finché la morte del compagno Himmel",
-        "poster": "https://image.tmdb.org/t/p/w342/8R68IpqR97EOxlKb6KgLsBAudsy.jpg",
-        "runtime": 0,
-        "title": "Frieren - Oltre la Fine del Viaggio",
-        "tmdb_id": 209867,
-        "type": "tv",
-        "vote": 8.8,
-        "vote_count": 1053,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Sci-Fi & Fantasy",
-          "Action & Adventure"
-        ],
-        "overview": "Dotato di una straordinaria forza fisica, il liceale Yuji Itadori ingoia il dito dello Spettro  Bifronte per salvare il suo amico, diventando l'ospite di Ryomen Sukuna, il Re delle Maledizioni. Sotto la tutela del potente stregone Satoru Gojo, Yuji entra nell'Istituto di Magia di",
-        "poster": "https://image.tmdb.org/t/p/w342/zKFkzRn1UyE11Jv9CJjVmvmQFvR.jpg",
-        "runtime": 0,
-        "title": "Jujutsu Kaisen",
-        "tmdb_id": 95479,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 4770,
-        "year": 2020
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Sci-Fi & Fantasy",
-          "Dramma"
-        ],
-        "overview": "Basato su una delle serie di videogiochi più grandi di sempre, Fallout è la storia di chi ha e chi non ha, in un mondo in cui non è rimasto quasi più nulla da possedere. 200 anni dopo l'apocalisse, gli abitanti dei lussuosi rifugi antiatomici sono costretti a tornare nell'irradia",
-        "poster": "https://image.tmdb.org/t/p/w342/bnayCOZ739OHS2DHPy7ZQDGC8iv.jpg",
-        "runtime": 0,
-        "title": "Fallout",
-        "tmdb_id": 106379,
-        "type": "tv",
-        "vote": 8.1,
-        "vote_count": 3318,
-        "year": 2024
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Un liceo diventa ground zero per un'epidemia di virus zombi. Gli studenti intrappolati devono combattere per uscire o trasformarsi in uno dei rabbiosi infetti.",
-        "poster": "https://image.tmdb.org/t/p/w342/9nBbvUnYK7N1k2P4bldLcCOCtNx.jpg",
-        "runtime": 0,
-        "title": "Non siamo più vivi",
-        "tmdb_id": 99966,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 4536,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "La serie prequel vede la dinastia Targaryen all'apice assoluto del suo potere, con più di 15 draghi sotto il loro giogo. La maggior parte degli imperi, che siano reali o immaginari, crollano quando raggiungono tali poteri e tali altezze. Nel caso dei Targaryen, la loro lenta cadu",
-        "poster": "https://image.tmdb.org/t/p/w342/paD01zRRCY3lXo038pvs2Avu0Q7.jpg",
-        "runtime": 0,
-        "title": "House of the Dragon",
-        "tmdb_id": 94997,
-        "type": "tv",
-        "vote": 8.4,
-        "vote_count": 7378,
-        "year": 2022
       }
     ],
     "tv:95396": [
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4518,
-        "year": 2022
-      },
       {
         "genres": [
           "Mistero",
@@ -9967,6 +9825,22 @@
         "type": "tv",
         "vote": 8.6,
         "vote_count": 834,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Mistero",
+          "Dramma",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
+        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
+        "runtime": 0,
+        "title": "FROM",
+        "tmdb_id": 124364,
+        "type": "tv",
+        "vote": 8.5,
+        "vote_count": 4520,
         "year": 2022
       },
       {
@@ -10149,7 +10023,7 @@
         "tmdb_id": 91363,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4794,
+        "vote_count": 4796,
         "year": 2021
       },
       {
@@ -10205,23 +10079,7 @@
           "tmdb_id": 687163,
           "type": "movie",
           "vote": 8.6,
-          "vote_count": 9207,
-          "year": 2026
-        },
-        {
-          "genres": [
-            "Fantascienza",
-            "Azione",
-            "Avventura"
-          ],
-          "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato",
-          "poster": "https://image.tmdb.org/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-          "runtime": 144,
-          "title": "Spider-Man: Brand New Day",
-          "tmdb_id": 969681,
-          "type": "movie",
-          "vote": 8.4,
-          "vote_count": 7479,
+          "vote_count": 9216,
           "year": 2026
         },
         {
@@ -10237,8 +10095,24 @@
           "tmdb_id": 95396,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 3200,
+          "vote_count": 3201,
           "year": 2022
+        },
+        {
+          "genres": [
+            "Fantascienza",
+            "Azione",
+            "Avventura"
+          ],
+          "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato",
+          "poster": "https://image.tmdb.org/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+          "runtime": 144,
+          "title": "Spider-Man: Brand New Day",
+          "tmdb_id": 969681,
+          "type": "movie",
+          "vote": 8.4,
+          "vote_count": 7486,
+          "year": 2026
         },
         {
           "genres": [
@@ -10253,7 +10127,7 @@
           "tmdb_id": 447365,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 9242,
+          "vote_count": 9245,
           "year": 2023
         },
         {
@@ -10317,7 +10191,7 @@
           "tmdb_id": 106379,
           "type": "tv",
           "vote": 8.1,
-          "vote_count": 3318,
+          "vote_count": 3320,
           "year": 2024
         },
         {
@@ -10332,7 +10206,7 @@
           "tmdb_id": 911430,
           "type": "movie",
           "vote": 7.8,
-          "vote_count": 5138,
+          "vote_count": 5139,
           "year": 2025
         },
         {
@@ -10347,7 +10221,7 @@
           "tmdb_id": 52814,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 3345,
+          "vote_count": 3346,
           "year": 2022
         }
       ],
@@ -10370,7 +10244,7 @@
           "tmdb_id": 378064,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 4819,
+          "vote_count": 4821,
           "year": 2016
         },
         {
@@ -10401,7 +10275,7 @@
           "tmdb_id": 10494,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 3484,
+          "vote_count": 3486,
           "year": 1998
         },
         {
@@ -10433,7 +10307,7 @@
           "tmdb_id": 466420,
           "type": "movie",
           "vote": 7.4,
-          "vote_count": 4545,
+          "vote_count": 4547,
           "year": 2023
         },
         {
@@ -10449,7 +10323,7 @@
           "tmdb_id": 866398,
           "type": "movie",
           "vote": 7.3,
-          "vote_count": 4773,
+          "vote_count": 4774,
           "year": 2024
         },
         {
@@ -10464,7 +10338,7 @@
           "tmdb_id": 1022256,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 629,
+          "vote_count": 630,
           "year": 2022
         },
         {
@@ -10566,7 +10440,7 @@
           "tmdb_id": 1402,
           "type": "tv",
           "vote": 8.1,
-          "vote_count": 18443,
+          "vote_count": 18445,
           "year": 2010
         },
         {
@@ -10582,7 +10456,7 @@
           "tmdb_id": 34524,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 4851,
+          "vote_count": 4852,
           "year": 2011
         },
         {
@@ -10676,7 +10550,7 @@
           "tmdb_id": 77169,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 7084,
+          "vote_count": 7085,
           "year": 2018
         },
         {
@@ -10706,7 +10580,7 @@
           "tmdb_id": 44217,
           "type": "tv",
           "vote": 8.1,
-          "vote_count": 8070,
+          "vote_count": 8073,
           "year": 2013
         },
         {
@@ -10761,7 +10635,7 @@
           "tmdb_id": 129,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 19368,
+          "vote_count": 19372,
           "year": 2001
         },
         {
@@ -10793,7 +10667,7 @@
           "tmdb_id": 372058,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 13279,
+          "vote_count": 13282,
           "year": 2016
         },
         {
@@ -10841,7 +10715,7 @@
           "tmdb_id": 4935,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 11756,
+          "vote_count": 11761,
           "year": 2004
         },
         {
@@ -10896,6 +10770,22 @@
         },
         {
           "genres": [
+            "Avventura",
+            "Fantasy",
+            "Animazione"
+          ],
+          "overview": "In seguito allo scontro con un animale posseduto da un demone il principe Ashitaka viene contaminato da una maledizione mortale. Si mette dunque in viaggio per scoprirne l'origine e chiedere una cura al grande Dio Bestia, l'unico in grado di guarirlo. Arrivato nelle regioni da cu",
+          "poster": "https://image.tmdb.org/t/p/w342/3alL6upCn0GX9Rp1RXtGzmJbEQa.jpg",
+          "runtime": 0,
+          "title": "Princess Mononoke",
+          "tmdb_id": 128,
+          "type": "movie",
+          "vote": 8.3,
+          "vote_count": 9546,
+          "year": 1997
+        },
+        {
+          "genres": [
             "Animazione",
             "Sci-Fi & Fantasy",
             "Action & Adventure"
@@ -10912,22 +10802,6 @@
         },
         {
           "genres": [
-            "Avventura",
-            "Fantasy",
-            "Animazione"
-          ],
-          "overview": "In seguito allo scontro con un animale posseduto da un demone il principe Ashitaka viene contaminato da una maledizione mortale. Si mette dunque in viaggio per scoprirne l'origine e chiedere una cura al grande Dio Bestia, l'unico in grado di guarirlo. Arrivato nelle regioni da cu",
-          "poster": "https://image.tmdb.org/t/p/w342/3alL6upCn0GX9Rp1RXtGzmJbEQa.jpg",
-          "runtime": 0,
-          "title": "Princess Mononoke",
-          "tmdb_id": 128,
-          "type": "movie",
-          "vote": 8.3,
-          "vote_count": 9542,
-          "year": 1997
-        },
-        {
-          "genres": [
             "Animazione",
             "Azione",
             "Fantasy"
@@ -10939,7 +10813,7 @@
           "tmdb_id": 1311031,
           "type": "movie",
           "vote": 8.8,
-          "vote_count": 2425,
+          "vote_count": 2427,
           "year": 2025
         },
         {
@@ -10993,7 +10867,7 @@
           "tmdb_id": 101,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 16908,
+          "vote_count": 16911,
           "year": 1994
         },
         {
@@ -11022,7 +10896,7 @@
           "tmdb_id": 1396,
           "type": "tv",
           "vote": 9.0,
-          "vote_count": 19293,
+          "vote_count": 19294,
           "year": 2008
         },
         {
@@ -11039,7 +10913,7 @@
           "tmdb_id": 354912,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 22001,
+          "vote_count": 22004,
           "year": 2017
         },
         {
@@ -11054,7 +10928,7 @@
           "tmdb_id": 4613,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 4533,
+          "vote_count": 4536,
           "year": 2001
         },
         {
@@ -11069,7 +10943,7 @@
           "tmdb_id": 18165,
           "type": "tv",
           "vote": 8.3,
-          "vote_count": 9879,
+          "vote_count": 9881,
           "year": 2009
         },
         {
@@ -11100,7 +10974,7 @@
           "tmdb_id": 1622,
           "type": "tv",
           "vote": 8.3,
-          "vote_count": 8887,
+          "vote_count": 8889,
           "year": 2005
         },
         {
@@ -11116,7 +10990,7 @@
           "tmdb_id": 475557,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 28853,
+          "vote_count": 28858,
           "year": 2019
         },
         {
@@ -11132,7 +11006,7 @@
           "tmdb_id": 567,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 7559,
+          "vote_count": 7560,
           "year": 1954
         },
         {
@@ -11161,7 +11035,7 @@
           "tmdb_id": 311,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 6363,
+          "vote_count": 6364,
           "year": 1984
         }
       ],
@@ -11183,8 +11057,23 @@
           "tmdb_id": 12445,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 22878,
+          "vote_count": 22880,
           "year": 2011
+        },
+        {
+          "genres": [
+            "Dramma",
+            "Romance"
+          ],
+          "overview": "E' la storia dell'amicizia tra Alfredo, proiezionista del cinematografo parrocchiale del paesino di Giancaldo in Sicilia, e Salvatore, diventato poi da grande affermato regista a Roma. Alla notizia della morte di Alfredo, Salvatore ripercorre nella sua memoria i momenti più signi",
+          "poster": "https://image.tmdb.org/t/p/w342/3hcXpztAe9L6VLpDGwohS01ZSxw.jpg",
+          "runtime": 155,
+          "title": "Nuovo Cinema Paradiso",
+          "tmdb_id": 11216,
+          "type": "movie",
+          "vote": 8.4,
+          "vote_count": 5091,
+          "year": 1988
         },
         {
           "genres": [
@@ -11199,23 +11088,8 @@
           "tmdb_id": 106646,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 27109,
+          "vote_count": 27115,
           "year": 2013
-        },
-        {
-          "genres": [
-            "Dramma",
-            "Romance"
-          ],
-          "overview": "E' la storia dell'amicizia tra Alfredo, proiezionista del cinematografo parrocchiale del paesino di Giancaldo in Sicilia, e Salvatore, diventato poi da grande affermato regista a Roma. Alla notizia della morte di Alfredo, Salvatore ripercorre nella sua memoria i momenti più signi",
-          "poster": "https://image.tmdb.org/t/p/w342/3hcXpztAe9L6VLpDGwohS01ZSxw.jpg",
-          "runtime": 155,
-          "title": "Nuovo Cinema Paradiso",
-          "tmdb_id": 11216,
-          "type": "movie",
-          "vote": 8.4,
-          "vote_count": 5090,
-          "year": 1988
         },
         {
           "genres": [
@@ -11229,7 +11103,7 @@
           "tmdb_id": 278,
           "type": "movie",
           "vote": 8.7,
-          "vote_count": 32055,
+          "vote_count": 32059,
           "year": 1994
         },
         {
@@ -11244,7 +11118,7 @@
           "tmdb_id": 673,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 24120,
+          "vote_count": 24122,
           "year": 2004
         },
         {
@@ -11261,7 +11135,7 @@
           "tmdb_id": 862,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 20954,
+          "vote_count": 20956,
           "year": 1995
         },
         {
@@ -11276,7 +11150,7 @@
           "tmdb_id": 329,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 18737,
+          "vote_count": 18740,
           "year": 1993
         },
         {
@@ -11293,7 +11167,7 @@
           "tmdb_id": 205596,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 18772,
+          "vote_count": 18774,
           "year": 2014
         },
         {
@@ -11308,7 +11182,7 @@
           "tmdb_id": 24,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 19851,
+          "vote_count": 19855,
           "year": 2003
         },
         {
@@ -11323,7 +11197,7 @@
           "tmdb_id": 238,
           "type": "movie",
           "vote": 8.7,
-          "vote_count": 24141,
+          "vote_count": 24144,
           "year": 1972
         },
         {
@@ -11340,7 +11214,7 @@
           "tmdb_id": 14160,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 22522,
+          "vote_count": 22526,
           "year": 2009
         },
         {
@@ -11356,7 +11230,7 @@
           "tmdb_id": 118340,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 30802,
+          "vote_count": 30808,
           "year": 2014
         }
       ],
@@ -11378,24 +11252,8 @@
           "tmdb_id": 1339713,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 6941,
+          "vote_count": 6946,
           "year": 2026
-        },
-        {
-          "genres": [
-            "Mistero",
-            "Dramma",
-            "Sci-Fi & Fantasy"
-          ],
-          "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-          "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-          "runtime": 0,
-          "title": "FROM",
-          "tmdb_id": 124364,
-          "type": "tv",
-          "vote": 8.5,
-          "vote_count": 4518,
-          "year": 2022
         },
         {
           "genres": [
@@ -11410,8 +11268,24 @@
           "tmdb_id": 1368337,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 5929,
+          "vote_count": 5940,
           "year": 2026
+        },
+        {
+          "genres": [
+            "Crime",
+            "Dramma",
+            "Commedia"
+          ],
+          "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+          "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+          "runtime": 0,
+          "title": "Tulsa King",
+          "tmdb_id": 153312,
+          "type": "tv",
+          "vote": 8.3,
+          "vote_count": 3004,
+          "year": 2022
         },
         {
           "genres": [
@@ -11426,23 +11300,8 @@
           "tmdb_id": 791523,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 382,
+          "vote_count": 386,
           "year": 2026
-        },
-        {
-          "genres": [
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ],
-          "overview": "Migliaia di anni prima degli eventi raccontati ne Lo Hobbit e Il Signore degli Anelli, durante un periodo di relativa pace, nel corso della Seconda Era della Terra di Mezzo, si assiste alla forgiatura degli Anelli del Potere, all'ascesa dell'Oscuro Signore Sauron, alla caduta del",
-          "poster": "https://image.tmdb.org/t/p/w342/oA9c49FoSJDTGKBfngC6L8XnmU9.jpg",
-          "runtime": 0,
-          "title": "Il Signore degli Anelli: Gli Anelli del Potere",
-          "tmdb_id": 84773,
-          "type": "tv",
-          "vote": 7.2,
-          "vote_count": 4214,
-          "year": 2022
         },
         {
           "genres": [
@@ -11455,7 +11314,7 @@
           "tmdb_id": 1765072,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 466,
+          "vote_count": 475,
           "year": 2026
         }
       ],
