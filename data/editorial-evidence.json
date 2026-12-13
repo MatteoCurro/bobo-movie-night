@@ -2,25 +2,25 @@
   "schema": 1,
   "titles": {
     "movie:100402": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.2953,
+      "observed_at": "2026-12-13",
+      "popularity": 17.0142,
       "source": "TMDB",
       "vote_average": 7.651,
-      "vote_count": 20872
+      "vote_count": 20877
     },
     "movie:1007757": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.7301,
+      "observed_at": "2026-12-13",
+      "popularity": 23.9917,
       "source": "TMDB",
-      "vote_average": 8.8,
-      "vote_count": 2347
+      "vote_average": 8.81,
+      "vote_count": 2348
     },
     "movie:101": {
-      "observed_at": "2026-12-10",
-      "popularity": 27.1037,
+      "observed_at": "2026-12-13",
+      "popularity": 25.3501,
       "source": "TMDB",
       "vote_average": 8.288,
-      "vote_count": 16911
+      "vote_count": 16928
     },
     "movie:10127": {
       "observed_at": "2026-11-26",
@@ -30,18 +30,18 @@
       "vote_count": 566
     },
     "movie:101299": {
-      "observed_at": "2026-12-12",
-      "popularity": 35.4393,
+      "observed_at": "2026-12-13",
+      "popularity": 34.701,
       "source": "TMDB",
       "vote_average": 7.43,
-      "vote_count": 19282
+      "vote_count": 19293
     },
     "movie:10138": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.9978,
+      "observed_at": "2026-12-13",
+      "popularity": 25.6089,
       "source": "TMDB",
       "vote_average": 6.856,
-      "vote_count": 23389
+      "vote_count": 23394
     },
     "movie:1019105": {
       "observed_at": "2026-11-26",
@@ -51,32 +51,32 @@
       "vote_count": 39
     },
     "movie:10195": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.8113,
+      "observed_at": "2026-12-13",
+      "popularity": 23.0376,
       "source": "TMDB",
-      "vote_average": 6.8,
-      "vote_count": 23202
+      "vote_average": 6.771,
+      "vote_count": 23207
     },
     "movie:1022256": {
-      "observed_at": "2026-12-12",
-      "popularity": 6.905,
+      "observed_at": "2026-12-13",
+      "popularity": 8.7822,
       "source": "TMDB",
-      "vote_average": 8.421,
-      "vote_count": 634
+      "vote_average": 8.423,
+      "vote_count": 636
     },
     "movie:1022789": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.3766,
+      "observed_at": "2026-12-13",
+      "popularity": 30.7868,
       "source": "TMDB",
       "vote_average": 7.533,
-      "vote_count": 7249
+      "vote_count": 7254
     },
     "movie:102899": {
-      "observed_at": "2026-12-12",
-      "popularity": 20.0977,
+      "observed_at": "2026-12-13",
+      "popularity": 21.7,
       "source": "TMDB",
       "vote_average": 7.066,
-      "vote_count": 21604
+      "vote_count": 21608
     },
     "movie:1037929": {
       "observed_at": "2026-12-11",
@@ -86,46 +86,46 @@
       "vote_count": 57
     },
     "movie:10494": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.4761,
+      "observed_at": "2026-12-13",
+      "popularity": 16.3009,
       "source": "TMDB",
-      "vote_average": 8.295,
-      "vote_count": 3492
+      "vote_average": 8.292,
+      "vote_count": 3494
     },
     "movie:105": {
-      "observed_at": "2026-12-12",
-      "popularity": 30.8861,
+      "observed_at": "2026-12-13",
+      "popularity": 30.409,
       "source": "TMDB",
       "vote_average": 8.332,
-      "vote_count": 22947
+      "vote_count": 22951
     },
     "movie:1054867": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.3428,
+      "observed_at": "2026-12-13",
+      "popularity": 22.7235,
       "source": "TMDB",
-      "vote_average": 7.343,
-      "vote_count": 4670
+      "vote_average": 7.344,
+      "vote_count": 4676
     },
     "movie:1061474": {
-      "observed_at": "2026-12-12",
-      "popularity": 27.1841,
+      "observed_at": "2026-12-13",
+      "popularity": 28.249,
       "source": "TMDB",
       "vote_average": 7.309,
-      "vote_count": 5882
+      "vote_count": 5890
     },
     "movie:106646": {
-      "observed_at": "2026-12-12",
-      "popularity": 31.7718,
+      "observed_at": "2026-12-13",
+      "popularity": 33.2453,
       "source": "TMDB",
       "vote_average": 8.026,
-      "vote_count": 27133
+      "vote_count": 27144
     },
     "movie:10681": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.8619,
+      "observed_at": "2026-12-13",
+      "popularity": 27.271,
       "source": "TMDB",
       "vote_average": 8.13,
-      "vote_count": 21341
+      "vote_count": 21350
     },
     "movie:1072751": {
       "observed_at": "2026-11-28",
@@ -149,18 +149,18 @@
       "vote_count": 550
     },
     "movie:11": {
-      "observed_at": "2026-12-12",
-      "popularity": 35.4151,
+      "observed_at": "2026-12-13",
+      "popularity": 36.3925,
       "source": "TMDB",
       "vote_average": 8.207,
-      "vote_count": 23327
+      "vote_count": 23335
     },
     "movie:11216": {
-      "observed_at": "2026-12-12",
-      "popularity": 13.0934,
+      "observed_at": "2026-12-13",
+      "popularity": 13.1617,
       "source": "TMDB",
       "vote_average": 8.4,
-      "vote_count": 5095
+      "vote_count": 5096
     },
     "movie:11281": {
       "observed_at": "2026-11-26",
@@ -170,11 +170,11 @@
       "vote_count": 2389
     },
     "movie:11324": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.9814,
+      "observed_at": "2026-12-13",
+      "popularity": 24.6567,
       "source": "TMDB",
-      "vote_average": 8.194,
-      "vote_count": 27002
+      "vote_average": 8.2,
+      "vote_count": 27006
     },
     "movie:1134789": {
       "observed_at": "2026-11-26",
@@ -205,18 +205,18 @@
       "vote_count": 979
     },
     "movie:118340": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.2984,
+      "observed_at": "2026-12-13",
+      "popularity": 15.9227,
       "source": "TMDB",
       "vote_average": 7.907,
-      "vote_count": 30822
+      "vote_count": 30828
     },
     "movie:1184918": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.621,
+      "observed_at": "2026-12-13",
+      "popularity": 29.1785,
       "source": "TMDB",
-      "vote_average": 8.303,
-      "vote_count": 6952
+      "vote_average": 8.302,
+      "vote_count": 6957
     },
     "movie:1192330": {
       "observed_at": "2026-11-29",
@@ -226,53 +226,53 @@
       "vote_count": 29
     },
     "movie:12": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.9023,
+      "observed_at": "2026-12-13",
+      "popularity": 26.6347,
       "source": "TMDB",
       "vote_average": 7.824,
-      "vote_count": 21351
+      "vote_count": 21358
     },
     "movie:120": {
-      "observed_at": "2026-12-12",
-      "popularity": 45.5272,
+      "observed_at": "2026-12-13",
+      "popularity": 48.0759,
       "source": "TMDB",
       "vote_average": 8.453,
-      "vote_count": 29096
+      "vote_count": 29107
     },
     "movie:121": {
-      "observed_at": "2026-12-12",
-      "popularity": 30.3074,
+      "observed_at": "2026-12-13",
+      "popularity": 31.2198,
       "source": "TMDB",
       "vote_average": 8.435,
-      "vote_count": 25184
+      "vote_count": 25193
     },
     "movie:1218925": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.0396,
+      "observed_at": "2026-12-13",
+      "popularity": 27.8966,
       "source": "TMDB",
       "vote_average": 8.553,
-      "vote_count": 1367
+      "vote_count": 1368
     },
     "movie:122": {
-      "observed_at": "2026-12-12",
-      "popularity": 43.4017,
+      "observed_at": "2026-12-13",
+      "popularity": 42.863,
       "source": "TMDB",
       "vote_average": 8.51,
-      "vote_count": 28036
+      "vote_count": 28047
     },
     "movie:1232449": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.1935,
+      "observed_at": "2026-12-13",
+      "popularity": 13.9748,
       "source": "TMDB",
-      "vote_average": 8.538,
-      "vote_count": 343
+      "vote_average": 8.536,
+      "vote_count": 344
     },
     "movie:1233413": {
-      "observed_at": "2026-12-12",
-      "popularity": 26.8212,
+      "observed_at": "2026-12-13",
+      "popularity": 27.6969,
       "source": "TMDB",
       "vote_average": 7.524,
-      "vote_count": 5726
+      "vote_count": 5730
     },
     "movie:1236045": {
       "observed_at": "2026-11-26",
@@ -282,22 +282,22 @@
       "vote_count": 785
     },
     "movie:12444": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.7912,
+      "observed_at": "2026-12-13",
+      "popularity": 28.649,
       "source": "TMDB",
       "vote_average": 7.732,
-      "vote_count": 21186
+      "vote_count": 21195
     },
     "movie:12445": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.37,
+      "observed_at": "2026-12-13",
+      "popularity": 28.2623,
       "source": "TMDB",
       "vote_average": 8.081,
-      "vote_count": 22893
+      "vote_count": 22905
     },
     "movie:12493": {
-      "observed_at": "2026-12-12",
-      "popularity": 12.0086,
+      "observed_at": "2026-12-13",
+      "popularity": 10.8316,
       "source": "TMDB",
       "vote_average": 8.39,
       "vote_count": 1262
@@ -310,39 +310,39 @@
       "vote_count": 329
     },
     "movie:128": {
-      "observed_at": "2026-12-12",
-      "popularity": 27.3019,
+      "observed_at": "2026-12-13",
+      "popularity": 27.6094,
       "source": "TMDB",
       "vote_average": 8.323,
-      "vote_count": 9556
+      "vote_count": 9560
     },
     "movie:129": {
-      "observed_at": "2026-12-12",
-      "popularity": 48.801,
+      "observed_at": "2026-12-13",
+      "popularity": 51.2463,
       "source": "TMDB",
-      "vote_average": 8.5,
-      "vote_count": 19389
+      "vote_average": 8.537,
+      "vote_count": 19395
     },
     "movie:1291559": {
-      "observed_at": "2026-12-12",
-      "popularity": 3.8401,
+      "observed_at": "2026-12-13",
+      "popularity": 3.9668,
       "source": "TMDB",
       "vote_average": 8.418,
       "vote_count": 243
     },
     "movie:13": {
-      "observed_at": "2026-12-12",
-      "popularity": 33.2897,
+      "observed_at": "2026-12-13",
+      "popularity": 34.3952,
       "source": "TMDB",
       "vote_average": 8.461,
-      "vote_count": 31110
+      "vote_count": 31118
     },
     "movie:1311031": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.7504,
+      "observed_at": "2026-12-13",
+      "popularity": 30.3665,
       "source": "TMDB",
       "vote_average": 8.785,
-      "vote_count": 2431
+      "vote_count": 2433
     },
     "movie:13151": {
       "observed_at": "2026-12-02",
@@ -352,11 +352,11 @@
       "vote_count": 901
     },
     "movie:1317149": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.1756,
+      "observed_at": "2026-12-13",
+      "popularity": 14.9685,
       "source": "TMDB",
       "vote_average": 8.289,
-      "vote_count": 729
+      "vote_count": 733
     },
     "movie:13187": {
       "observed_at": "2026-12-02",
@@ -373,18 +373,18 @@
       "vote_count": 172
     },
     "movie:1330021": {
-      "observed_at": "2026-12-12",
-      "popularity": 10.3838,
+      "observed_at": "2026-12-13",
+      "popularity": 9.9608,
       "source": "TMDB",
-      "vote_average": 8.302,
+      "vote_average": 8.3,
       "vote_count": 1057
     },
     "movie:1339713": {
-      "observed_at": "2026-12-12",
-      "popularity": 61.916,
+      "observed_at": "2026-12-13",
+      "popularity": 60.0726,
       "source": "TMDB",
       "vote_average": 8.143,
-      "vote_count": 6970
+      "vote_count": 6980
     },
     "movie:13398": {
       "observed_at": "2026-11-29",
@@ -394,25 +394,25 @@
       "vote_count": 1605
     },
     "movie:135397": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.3254,
+      "observed_at": "2026-12-13",
+      "popularity": 16.1682,
       "source": "TMDB",
       "vote_average": 6.702,
-      "vote_count": 22218
+      "vote_count": 22221
     },
     "movie:1368337": {
-      "observed_at": "2026-12-12",
-      "popularity": 238.8007,
+      "observed_at": "2026-12-13",
+      "popularity": 225.6694,
       "source": "TMDB",
-      "vote_average": 8.045,
-      "vote_count": 5981
+      "vote_average": 8.047,
+      "vote_count": 6018
     },
     "movie:140607": {
-      "observed_at": "2026-12-12",
-      "popularity": 18.0249,
+      "observed_at": "2026-12-13",
+      "popularity": 17.0566,
       "source": "TMDB",
       "vote_average": 7.236,
-      "vote_count": 21256
+      "vote_count": 21261
     },
     "movie:141": {
       "observed_at": "2026-11-30",
@@ -422,29 +422,29 @@
       "vote_count": 14017
     },
     "movie:14160": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.0383,
+      "observed_at": "2026-12-13",
+      "popularity": 26.4486,
       "source": "TMDB",
       "vote_average": 7.96,
-      "vote_count": 22541
+      "vote_count": 22547
     },
     "movie:1419406": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.6957,
+      "observed_at": "2026-12-13",
+      "popularity": 26.48,
       "source": "TMDB",
       "vote_average": 8.358,
-      "vote_count": 1651
+      "vote_count": 1652
     },
     "movie:14537": {
-      "observed_at": "2026-12-12",
-      "popularity": 11.306,
+      "observed_at": "2026-12-13",
+      "popularity": 11.082,
       "source": "TMDB",
-      "vote_average": 8.477,
-      "vote_count": 1359
+      "vote_average": 8.476,
+      "vote_count": 1360
     },
     "movie:1466115": {
-      "observed_at": "2026-12-12",
-      "popularity": 4.9475,
+      "observed_at": "2026-12-13",
+      "popularity": 4.9074,
       "source": "TMDB",
       "vote_average": 8.506,
       "vote_count": 266
@@ -457,11 +457,11 @@
       "vote_count": 1031
     },
     "movie:150540": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.4291,
+      "observed_at": "2026-12-13",
+      "popularity": 26.6919,
       "source": "TMDB",
       "vote_average": 7.906,
-      "vote_count": 24310
+      "vote_count": 24315
     },
     "movie:1507275": {
       "observed_at": "2026-12-09",
@@ -478,11 +478,11 @@
       "vote_count": 6
     },
     "movie:155": {
-      "observed_at": "2026-12-12",
-      "popularity": 59.4627,
+      "observed_at": "2026-12-13",
+      "popularity": 59.6574,
       "source": "TMDB",
       "vote_average": 8.542,
-      "vote_count": 37648
+      "vote_count": 37660
     },
     "movie:1551025": {
       "observed_at": "2026-11-26",
@@ -499,11 +499,11 @@
       "vote_count": 28
     },
     "movie:1560520": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.6655,
+      "observed_at": "2026-12-13",
+      "popularity": 28.9674,
       "source": "TMDB",
-      "vote_average": 9.022,
-      "vote_count": 534
+      "vote_average": 9.006,
+      "vote_count": 541
     },
     "movie:1567605": {
       "observed_at": "2026-11-28",
@@ -520,11 +520,11 @@
       "vote_count": 87
     },
     "movie:157336": {
-      "observed_at": "2026-12-12",
-      "popularity": 70.1182,
+      "observed_at": "2026-12-13",
+      "popularity": 70.9416,
       "source": "TMDB",
       "vote_average": 8.494,
-      "vote_count": 42239
+      "vote_count": 42248
     },
     "movie:1588626": {
       "observed_at": "2026-12-03",
@@ -555,25 +555,25 @@
       "vote_count": 14259
     },
     "movie:1621552": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.3659,
+      "observed_at": "2026-12-13",
+      "popularity": 14.2401,
       "source": "TMDB",
       "vote_average": 8.7,
       "vote_count": 1014
     },
     "movie:1630423": {
-      "observed_at": "2026-12-12",
-      "popularity": 10.3999,
+      "observed_at": "2026-12-13",
+      "popularity": 10.3487,
       "source": "TMDB",
       "vote_average": 8.527,
       "vote_count": 328
     },
     "movie:16869": {
-      "observed_at": "2026-12-12",
-      "popularity": 42.6594,
+      "observed_at": "2026-12-13",
+      "popularity": 38.2085,
       "source": "TMDB",
       "vote_average": 8.217,
-      "vote_count": 25356
+      "vote_count": 25364
     },
     "movie:1715686": {
       "observed_at": "2026-11-30",
@@ -590,11 +590,11 @@
       "vote_count": 5
     },
     "movie:1726": {
-      "observed_at": "2026-12-12",
-      "popularity": 37.9976,
+      "observed_at": "2026-12-13",
+      "popularity": 38.3811,
       "source": "TMDB",
       "vote_average": 7.669,
-      "vote_count": 29444
+      "vote_count": 29451
     },
     "movie:1750432": {
       "observed_at": "2026-11-26",
@@ -611,88 +611,88 @@
       "vote_count": 80
     },
     "movie:1765072": {
-      "observed_at": "2026-12-12",
-      "popularity": 84.8531,
+      "observed_at": "2026-12-13",
+      "popularity": 80.1494,
       "source": "TMDB",
-      "vote_average": 8.323,
-      "vote_count": 503
+      "vote_average": 8.3,
+      "vote_count": 516
     },
     "movie:1771": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.7443,
+      "observed_at": "2026-12-13",
+      "popularity": 18.1699,
       "source": "TMDB",
       "vote_average": 7.013,
-      "vote_count": 23661
+      "vote_count": 23667
     },
     "movie:18785": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.8469,
+      "observed_at": "2026-12-13",
+      "popularity": 17.4914,
       "source": "TMDB",
       "vote_average": 7.34,
-      "vote_count": 18863
+      "vote_count": 18869
     },
     "movie:1891": {
-      "observed_at": "2026-12-12",
-      "popularity": 17.1247,
+      "observed_at": "2026-12-13",
+      "popularity": 16.7326,
       "source": "TMDB",
       "vote_average": 8.393,
-      "vote_count": 19280
+      "vote_count": 19286
     },
     "movie:1930": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.434,
+      "observed_at": "2026-12-13",
+      "popularity": 21.9826,
       "source": "TMDB",
       "vote_average": 6.768,
-      "vote_count": 19477
+      "vote_count": 19483
     },
     "movie:198663": {
-      "observed_at": "2026-12-12",
-      "popularity": 27.8805,
+      "observed_at": "2026-12-13",
+      "popularity": 27.0651,
       "source": "TMDB",
       "vote_average": 7.186,
-      "vote_count": 18748
+      "vote_count": 18749
     },
     "movie:19995": {
-      "observed_at": "2026-12-12",
-      "popularity": 31.3031,
+      "observed_at": "2026-12-13",
+      "popularity": 32.5795,
       "source": "TMDB",
       "vote_average": 7.613,
-      "vote_count": 35202
+      "vote_count": 35208
     },
     "movie:205596": {
-      "observed_at": "2026-12-12",
-      "popularity": 22.0792,
+      "observed_at": "2026-12-13",
+      "popularity": 21.4729,
       "source": "TMDB",
       "vote_average": 7.975,
-      "vote_count": 18784
+      "vote_count": 18789
     },
     "movie:2062": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.5873,
+      "observed_at": "2026-12-13",
+      "popularity": 21.8643,
       "source": "TMDB",
       "vote_average": 7.852,
-      "vote_count": 19343
+      "vote_count": 19351
     },
     "movie:207": {
-      "observed_at": "2026-12-12",
-      "popularity": 20.707,
+      "observed_at": "2026-12-13",
+      "popularity": 21.2012,
       "source": "TMDB",
-      "vote_average": 8.291,
-      "vote_count": 13310
+      "vote_average": 8.3,
+      "vote_count": 13315
     },
     "movie:210577": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.6263,
+      "observed_at": "2026-12-13",
+      "popularity": 24.1988,
       "source": "TMDB",
       "vote_average": 7.89,
-      "vote_count": 20832
+      "vote_count": 20836
     },
     "movie:22": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.3322,
+      "observed_at": "2026-12-13",
+      "popularity": 26.5875,
       "source": "TMDB",
-      "vote_average": 7.838,
-      "vote_count": 23243
+      "vote_average": 7.839,
+      "vote_count": 23250
     },
     "movie:23202": {
       "observed_at": "2026-11-26",
@@ -702,46 +702,46 @@
       "vote_count": 2219
     },
     "movie:238": {
-      "observed_at": "2026-12-12",
-      "popularity": 56.1321,
+      "observed_at": "2026-12-13",
+      "popularity": 57.3753,
       "source": "TMDB",
       "vote_average": 8.691,
-      "vote_count": 24162
+      "vote_count": 24173
     },
     "movie:24": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.7718,
+      "observed_at": "2026-12-13",
+      "popularity": 22.6508,
       "source": "TMDB",
-      "vote_average": 7.97,
-      "vote_count": 19868
+      "vote_average": 7.969,
+      "vote_count": 19875
     },
     "movie:240": {
-      "observed_at": "2026-12-12",
-      "popularity": 30.3258,
+      "observed_at": "2026-12-13",
+      "popularity": 29.127,
       "source": "TMDB",
-      "vote_average": 8.575,
-      "vote_count": 14737
+      "vote_average": 8.574,
+      "vote_count": 14744
     },
     "movie:24428": {
-      "observed_at": "2026-12-12",
-      "popularity": 53.581,
+      "observed_at": "2026-12-13",
+      "popularity": 56.0184,
       "source": "TMDB",
       "vote_average": 8.087,
-      "vote_count": 40648
+      "vote_count": 40661
     },
     "movie:244786": {
-      "observed_at": "2026-12-12",
-      "popularity": 36.9941,
+      "observed_at": "2026-12-13",
+      "popularity": 37.1952,
       "source": "TMDB",
       "vote_average": 8.376,
-      "vote_count": 17574
+      "vote_count": 17577
     },
     "movie:245891": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.8096,
+      "observed_at": "2026-12-13",
+      "popularity": 14.7887,
       "source": "TMDB",
       "vote_average": 7.469,
-      "vote_count": 21775
+      "vote_count": 21783
     },
     "movie:257445": {
       "observed_at": "2026-11-26",
@@ -751,74 +751,74 @@
       "vote_count": 4146
     },
     "movie:259316": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.6383,
+      "observed_at": "2026-12-13",
+      "popularity": 15.8409,
       "source": "TMDB",
       "vote_average": 7.304,
-      "vote_count": 20268
+      "vote_count": 20273
     },
     "movie:263115": {
-      "observed_at": "2026-12-12",
-      "popularity": 20.1779,
+      "observed_at": "2026-12-13",
+      "popularity": 22.9741,
       "source": "TMDB",
       "vote_average": 7.823,
-      "vote_count": 21214
+      "vote_count": 21220
     },
     "movie:269149": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.2392,
+      "observed_at": "2026-12-13",
+      "popularity": 29.7964,
       "source": "TMDB",
       "vote_average": 7.766,
-      "vote_count": 18870
+      "vote_count": 18875
     },
     "movie:271110": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.9817,
+      "observed_at": "2026-12-13",
+      "popularity": 30.8138,
       "source": "TMDB",
       "vote_average": 7.455,
-      "vote_count": 25016
+      "vote_count": 25023
     },
     "movie:272": {
-      "observed_at": "2026-12-12",
-      "popularity": 22.4225,
+      "observed_at": "2026-12-13",
+      "popularity": 23.1856,
       "source": "TMDB",
       "vote_average": 7.734,
-      "vote_count": 23687
+      "vote_count": 23698
     },
     "movie:27205": {
-      "observed_at": "2026-12-12",
-      "popularity": 59.0462,
+      "observed_at": "2026-12-13",
+      "popularity": 62.746,
       "source": "TMDB",
       "vote_average": 8.373,
-      "vote_count": 40989
+      "vote_count": 40999
     },
     "movie:274": {
-      "observed_at": "2026-12-12",
-      "popularity": 6.6455,
+      "observed_at": "2026-12-13",
+      "popularity": 6.3675,
       "source": "TMDB",
       "vote_average": 8.346,
-      "vote_count": 19024
+      "vote_count": 19029
     },
     "movie:278": {
-      "observed_at": "2026-12-12",
-      "popularity": 61.4373,
+      "observed_at": "2026-12-13",
+      "popularity": 61.2281,
       "source": "TMDB",
       "vote_average": 8.736,
-      "vote_count": 32086
+      "vote_count": 32091
     },
     "movie:281957": {
-      "observed_at": "2026-12-12",
-      "popularity": 20.1517,
+      "observed_at": "2026-12-13",
+      "popularity": 18.9928,
       "source": "TMDB",
-      "vote_average": 7.543,
-      "vote_count": 20065
+      "vote_average": 7.542,
+      "vote_count": 20069
     },
     "movie:283995": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.1838,
+      "observed_at": "2026-12-13",
+      "popularity": 24.6206,
       "source": "TMDB",
       "vote_average": 7.606,
-      "vote_count": 23903
+      "vote_count": 23909
     },
     "movie:284": {
       "observed_at": "2026-11-27",
@@ -828,25 +828,25 @@
       "vote_count": 2856
     },
     "movie:284052": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.9366,
+      "observed_at": "2026-12-13",
+      "popularity": 23.3156,
       "source": "TMDB",
       "vote_average": 7.425,
-      "vote_count": 24362
+      "vote_count": 24369
     },
     "movie:284053": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.728,
+      "observed_at": "2026-12-13",
+      "popularity": 24.9289,
       "source": "TMDB",
       "vote_average": 7.577,
-      "vote_count": 22913
+      "vote_count": 22920
     },
     "movie:284054": {
-      "observed_at": "2026-12-12",
-      "popularity": 26.4974,
+      "observed_at": "2026-12-13",
+      "popularity": 27.1435,
       "source": "TMDB",
       "vote_average": 7.357,
-      "vote_count": 24390
+      "vote_count": 24397
     },
     "movie:28550": {
       "observed_at": "2026-11-26",
@@ -856,32 +856,32 @@
       "vote_count": 94
     },
     "movie:286217": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.5181,
+      "observed_at": "2026-12-13",
+      "popularity": 25.3393,
       "source": "TMDB",
       "vote_average": 7.714,
-      "vote_count": 22283
+      "vote_count": 22295
     },
     "movie:293660": {
-      "observed_at": "2026-12-12",
-      "popularity": 22.9958,
+      "observed_at": "2026-12-13",
+      "popularity": 22.7261,
       "source": "TMDB",
-      "vote_average": 7.626,
-      "vote_count": 33790
+      "vote_average": 7.625,
+      "vote_count": 33797
     },
     "movie:297762": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.0266,
+      "observed_at": "2026-12-13",
+      "popularity": 16.088,
       "source": "TMDB",
-      "vote_average": 7.195,
-      "vote_count": 21469
+      "vote_average": 7.2,
+      "vote_count": 21477
     },
     "movie:299536": {
-      "observed_at": "2026-12-12",
-      "popularity": 56.8217,
+      "observed_at": "2026-12-13",
+      "popularity": 57.5705,
       "source": "TMDB",
       "vote_average": 8.245,
-      "vote_count": 33621
+      "vote_count": 33628
     },
     "movie:3034": {
       "observed_at": "2026-11-29",
@@ -891,53 +891,53 @@
       "vote_count": 3549
     },
     "movie:311": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.5886,
+      "observed_at": "2026-12-13",
+      "popularity": 16.3882,
       "source": "TMDB",
       "vote_average": 8.366,
-      "vote_count": 6370
+      "vote_count": 6373
     },
     "movie:313369": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.4242,
+      "observed_at": "2026-12-13",
+      "popularity": 25.7349,
       "source": "TMDB",
-      "vote_average": 7.89,
-      "vote_count": 18865
+      "vote_average": 7.9,
+      "vote_count": 18872
     },
     "movie:315162": {
-      "observed_at": "2026-12-12",
-      "popularity": 19.5218,
+      "observed_at": "2026-12-13",
+      "popularity": 20.3946,
       "source": "TMDB",
       "vote_average": 8.217,
-      "vote_count": 9468
+      "vote_count": 9470
     },
     "movie:315635": {
-      "observed_at": "2026-12-12",
-      "popularity": 27.3266,
+      "observed_at": "2026-12-13",
+      "popularity": 30.4911,
       "source": "TMDB",
       "vote_average": 7.332,
-      "vote_count": 24397
+      "vote_count": 24406
     },
     "movie:324857": {
-      "observed_at": "2026-12-12",
-      "popularity": 35.8493,
+      "observed_at": "2026-12-13",
+      "popularity": 37.1262,
       "source": "TMDB",
       "vote_average": 8.4,
-      "vote_count": 18422
+      "vote_count": 18427
     },
     "movie:329": {
-      "observed_at": "2026-12-12",
-      "popularity": 12.2537,
+      "observed_at": "2026-12-13",
+      "popularity": 12.2652,
       "source": "TMDB",
       "vote_average": 7.978,
-      "vote_count": 18754
+      "vote_count": 18759
     },
     "movie:329865": {
-      "observed_at": "2026-12-12",
-      "popularity": 27.6009,
+      "observed_at": "2026-12-13",
+      "popularity": 29.5373,
       "source": "TMDB",
-      "vote_average": 7.64,
-      "vote_count": 20356
+      "vote_average": 7.639,
+      "vote_count": 20366
     },
     "movie:331482": {
       "observed_at": "2026-11-30",
@@ -947,11 +947,11 @@
       "vote_count": 7173
     },
     "movie:335787": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.1811,
+      "observed_at": "2026-12-13",
+      "popularity": 15.0528,
       "source": "TMDB",
       "vote_average": 6.847,
-      "vote_count": 7377
+      "vote_count": 7382
     },
     "movie:335795": {
       "observed_at": "2026-11-26",
@@ -961,36 +961,36 @@
       "vote_count": 312
     },
     "movie:346": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.0812,
+      "observed_at": "2026-12-13",
+      "popularity": 21.3012,
       "source": "TMDB",
-      "vote_average": 8.453,
-      "vote_count": 4516
+      "vote_average": 8.452,
+      "vote_count": 4522
     },
     "movie:346364": {
-      "observed_at": "2026-12-12",
-      "popularity": 13.5312,
+      "observed_at": "2026-12-13",
+      "popularity": 14.2458,
       "source": "TMDB",
       "vote_average": 7.241,
-      "vote_count": 21003
+      "vote_count": 21005
     },
     "movie:346698": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.1577,
+      "observed_at": "2026-12-13",
+      "popularity": 29.6203,
       "source": "TMDB",
       "vote_average": 6.901,
-      "vote_count": 11962
+      "vote_count": 11971
     },
     "movie:354912": {
-      "observed_at": "2026-12-12",
-      "popularity": 26.6696,
+      "observed_at": "2026-12-13",
+      "popularity": 27.813,
       "source": "TMDB",
       "vote_average": 8.206,
-      "vote_count": 22013
+      "vote_count": 22015
     },
     "movie:359364": {
-      "observed_at": "2026-12-12",
-      "popularity": 4.3486,
+      "observed_at": "2026-12-13",
+      "popularity": 4.3242,
       "source": "TMDB",
       "vote_average": 8.4,
       "vote_count": 320
@@ -1003,25 +1003,25 @@
       "vote_count": 4596
     },
     "movie:361743": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.2196,
+      "observed_at": "2026-12-13",
+      "popularity": 29.4825,
       "source": "TMDB",
       "vote_average": 8.153,
-      "vote_count": 12049
+      "vote_count": 12055
     },
     "movie:37165": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.5004,
+      "observed_at": "2026-12-13",
+      "popularity": 24.7712,
       "source": "TMDB",
       "vote_average": 8.163,
-      "vote_count": 21402
+      "vote_count": 21410
     },
     "movie:372058": {
-      "observed_at": "2026-12-12",
-      "popularity": 32.1987,
+      "observed_at": "2026-12-13",
+      "popularity": 34.5649,
       "source": "TMDB",
       "vote_average": 8.491,
-      "vote_count": 13292
+      "vote_count": 13296
     },
     "movie:37501": {
       "observed_at": "2026-11-26",
@@ -1038,81 +1038,81 @@
       "vote_count": 764
     },
     "movie:378064": {
-      "observed_at": "2026-12-12",
-      "popularity": 18.6842,
+      "observed_at": "2026-12-13",
+      "popularity": 17.9894,
       "source": "TMDB",
       "vote_average": 8.397,
-      "vote_count": 4827
+      "vote_count": 4828
     },
     "movie:3782": {
-      "observed_at": "2026-12-12",
-      "popularity": 10.0674,
+      "observed_at": "2026-12-13",
+      "popularity": 9.9477,
       "source": "TMDB",
-      "vote_average": 8.307,
-      "vote_count": 1453
+      "vote_average": 8.308,
+      "vote_count": 1455
     },
     "movie:381288": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.653,
+      "observed_at": "2026-12-13",
+      "popularity": 15.3455,
       "source": "TMDB",
       "vote_average": 7.338,
-      "vote_count": 18924
+      "vote_count": 18928
     },
     "movie:383498": {
-      "observed_at": "2026-12-12",
-      "popularity": 20.6073,
+      "observed_at": "2026-12-13",
+      "popularity": 21.0579,
       "source": "TMDB",
-      "vote_average": 7.487,
-      "vote_count": 20062
+      "vote_average": 7.5,
+      "vote_count": 20066
     },
     "movie:385687": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.8047,
+      "observed_at": "2026-12-13",
+      "popularity": 25.9782,
       "source": "TMDB",
       "vote_average": 6.952,
-      "vote_count": 6680
+      "vote_count": 6682
     },
     "movie:389": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.0778,
+      "observed_at": "2026-12-13",
+      "popularity": 27.5438,
       "source": "TMDB",
-      "vote_average": 8.581,
-      "vote_count": 10711
+      "vote_average": 8.58,
+      "vote_count": 10720
     },
     "movie:396194": {
-      "observed_at": "2026-12-12",
-      "popularity": 6.4391,
+      "observed_at": "2026-12-13",
+      "popularity": 6.1382,
       "source": "TMDB",
       "vote_average": 8.304,
       "vote_count": 397
     },
     "movie:414906": {
-      "observed_at": "2026-12-12",
-      "popularity": 37.0931,
+      "observed_at": "2026-12-13",
+      "popularity": 37.6551,
       "source": "TMDB",
-      "vote_average": 7.675,
-      "vote_count": 13064
+      "vote_average": 7.676,
+      "vote_count": 13069
     },
     "movie:419430": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.4615,
+      "observed_at": "2026-12-13",
+      "popularity": 21.5272,
       "source": "TMDB",
       "vote_average": 7.626,
-      "vote_count": 19793
+      "vote_count": 19799
     },
     "movie:423": {
-      "observed_at": "2026-12-12",
-      "popularity": 19.1399,
+      "observed_at": "2026-12-13",
+      "popularity": 18.9753,
       "source": "TMDB",
-      "vote_average": 8.4,
-      "vote_count": 10733
+      "vote_average": 8.367,
+      "vote_count": 10736
     },
     "movie:424": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.492,
+      "observed_at": "2026-12-13",
+      "popularity": 28.4587,
       "source": "TMDB",
-      "vote_average": 8.57,
-      "vote_count": 18318
+      "vote_average": 8.571,
+      "vote_count": 18322
     },
     "movie:424139": {
       "observed_at": "2026-11-26",
@@ -1122,102 +1122,102 @@
       "vote_count": 5262
     },
     "movie:429": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.8889,
+      "observed_at": "2026-12-13",
+      "popularity": 23.6453,
       "source": "TMDB",
-      "vote_average": 8.47,
-      "vote_count": 10237
+      "vote_average": 8.469,
+      "vote_count": 10241
     },
     "movie:436270": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.5213,
+      "observed_at": "2026-12-13",
+      "popularity": 16.1933,
       "source": "TMDB",
       "vote_average": 6.732,
-      "vote_count": 7467
+      "vote_count": 7468
     },
     "movie:447365": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.4783,
+      "observed_at": "2026-12-13",
+      "popularity": 27.1074,
       "source": "TMDB",
       "vote_average": 7.929,
-      "vote_count": 9258
+      "vote_count": 9267
     },
     "movie:453395": {
-      "observed_at": "2026-12-12",
-      "popularity": 30.8937,
+      "observed_at": "2026-12-13",
+      "popularity": 33.2781,
       "source": "TMDB",
       "vote_average": 7.212,
-      "vote_count": 11291
+      "vote_count": 11297
     },
     "movie:466420": {
-      "observed_at": "2026-12-12",
-      "popularity": 18.7455,
+      "observed_at": "2026-12-13",
+      "popularity": 18.4143,
       "source": "TMDB",
-      "vote_average": 7.4,
-      "vote_count": 4549
+      "vote_average": 7.395,
+      "vote_count": 4550
     },
     "movie:475557": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.5436,
+      "observed_at": "2026-12-13",
+      "popularity": 30.9249,
       "source": "TMDB",
-      "vote_average": 8.11,
-      "vote_count": 28875
+      "vote_average": 8.1,
+      "vote_count": 28888
     },
     "movie:49026": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.9162,
+      "observed_at": "2026-12-13",
+      "popularity": 24.8336,
       "source": "TMDB",
       "vote_average": 7.802,
-      "vote_count": 25479
+      "vote_count": 25489
     },
     "movie:49046": {
-      "observed_at": "2026-12-12",
-      "popularity": 12.3339,
+      "observed_at": "2026-12-13",
+      "popularity": 12.565,
       "source": "TMDB",
-      "vote_average": 7.74,
-      "vote_count": 5152
+      "vote_average": 7.741,
+      "vote_count": 5157
     },
     "movie:49051": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.516,
+      "observed_at": "2026-12-13",
+      "popularity": 24.36,
       "source": "TMDB",
-      "vote_average": 7.391,
-      "vote_count": 20467
+      "vote_average": 7.392,
+      "vote_count": 20474
     },
     "movie:4935": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.5904,
+      "observed_at": "2026-12-13",
+      "popularity": 31.3378,
       "source": "TMDB",
       "vote_average": 8.389,
-      "vote_count": 11774
+      "vote_count": 11779
     },
     "movie:493529": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.517,
+      "observed_at": "2026-12-13",
+      "popularity": 14.5874,
       "source": "TMDB",
       "vote_average": 7.348,
-      "vote_count": 5148
+      "vote_count": 5152
     },
     "movie:496243": {
-      "observed_at": "2026-12-12",
-      "popularity": 42.8138,
+      "observed_at": "2026-12-13",
+      "popularity": 46.3895,
       "source": "TMDB",
-      "vote_average": 8.49,
-      "vote_count": 21920
+      "vote_average": 8.489,
+      "vote_count": 21931
     },
     "movie:497": {
-      "observed_at": "2026-12-12",
-      "popularity": 32.0852,
+      "observed_at": "2026-12-13",
+      "popularity": 31.833,
       "source": "TMDB",
       "vote_average": 8.504,
-      "vote_count": 20288
+      "vote_count": 20293
     },
     "movie:502356": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.0946,
+      "observed_at": "2026-12-13",
+      "popularity": 26.5281,
       "source": "TMDB",
       "vote_average": 7.578,
-      "vote_count": 11417
+      "vote_count": 11421
     },
     "movie:50359": {
       "observed_at": "2026-11-26",
@@ -1227,25 +1227,25 @@
       "vote_count": 1445
     },
     "movie:505642": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.7654,
+      "observed_at": "2026-12-13",
+      "popularity": 26.6041,
       "source": "TMDB",
-      "vote_average": 6.972,
-      "vote_count": 8060
+      "vote_average": 6.971,
+      "vote_count": 8066
     },
     "movie:507089": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.2933,
+      "observed_at": "2026-12-13",
+      "popularity": 16.0901,
       "source": "TMDB",
       "vote_average": 7.234,
       "vote_count": 5330
     },
     "movie:508947": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.8885,
+      "observed_at": "2026-12-13",
+      "popularity": 15.2904,
       "source": "TMDB",
       "vote_average": 7.31,
-      "vote_count": 6180
+      "vote_count": 6182
     },
     "movie:508965": {
       "observed_at": "2026-11-27",
@@ -1255,11 +1255,11 @@
       "vote_count": 4949
     },
     "movie:510": {
-      "observed_at": "2026-12-12",
-      "popularity": 18.4201,
+      "observed_at": "2026-12-13",
+      "popularity": 17.8085,
       "source": "TMDB",
       "vote_average": 8.402,
-      "vote_count": 12060
+      "vote_count": 12066
     },
     "movie:5255": {
       "observed_at": "2026-11-26",
@@ -1269,46 +1269,46 @@
       "vote_count": 7168
     },
     "movie:533535": {
-      "observed_at": "2026-12-12",
-      "popularity": 36.969,
+      "observed_at": "2026-12-13",
+      "popularity": 37.8581,
       "source": "TMDB",
-      "vote_average": 7.582,
-      "vote_count": 10002
+      "vote_average": 7.581,
+      "vote_count": 10007
     },
     "movie:536554": {
-      "observed_at": "2026-12-12",
-      "popularity": 9.966,
+      "observed_at": "2026-12-13",
+      "popularity": 10.6057,
       "source": "TMDB",
       "vote_average": 6.99,
-      "vote_count": 5158
+      "vote_count": 5159
     },
     "movie:539": {
-      "observed_at": "2026-12-12",
-      "popularity": 19.3933,
+      "observed_at": "2026-12-13",
+      "popularity": 20.3649,
       "source": "TMDB",
-      "vote_average": 8.4,
-      "vote_count": 11542
+      "vote_average": 8.403,
+      "vote_count": 11546
     },
     "movie:545611": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.1421,
+      "observed_at": "2026-12-13",
+      "popularity": 27.3052,
       "source": "TMDB",
-      "vote_average": 7.712,
-      "vote_count": 8804
+      "vote_average": 7.711,
+      "vote_count": 8810
     },
     "movie:550": {
-      "observed_at": "2026-12-12",
-      "popularity": 42.6908,
+      "observed_at": "2026-12-13",
+      "popularity": 44.9038,
       "source": "TMDB",
-      "vote_average": 8.438,
-      "vote_count": 33573
+      "vote_average": 8.4,
+      "vote_count": 33580
     },
     "movie:557": {
-      "observed_at": "2026-12-12",
-      "popularity": 31.4235,
+      "observed_at": "2026-12-13",
+      "popularity": 32.3211,
       "source": "TMDB",
       "vote_average": 7.365,
-      "vote_count": 21939
+      "vote_count": 21949
     },
     "movie:562": {
       "observed_at": "2026-12-01",
@@ -1318,74 +1318,74 @@
       "vote_count": 12928
     },
     "movie:567": {
-      "observed_at": "2026-12-12",
-      "popularity": 13.7314,
+      "observed_at": "2026-12-13",
+      "popularity": 14.0087,
       "source": "TMDB",
       "vote_average": 8.333,
-      "vote_count": 7565
+      "vote_count": 7566
     },
     "movie:569094": {
-      "observed_at": "2026-12-12",
-      "popularity": 44.9316,
+      "observed_at": "2026-12-13",
+      "popularity": 45.1203,
       "source": "TMDB",
-      "vote_average": 8.344,
-      "vote_count": 9686
+      "vote_average": 8.3,
+      "vote_count": 9690
     },
     "movie:575264": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.9608,
+      "observed_at": "2026-12-13",
+      "popularity": 17.3699,
       "source": "TMDB",
       "vote_average": 7.497,
-      "vote_count": 5592
+      "vote_count": 5599
     },
     "movie:576712": {
-      "observed_at": "2026-12-12",
-      "popularity": 4.3077,
+      "observed_at": "2026-12-13",
+      "popularity": 3.9588,
       "source": "TMDB",
       "vote_average": 8.409,
       "vote_count": 312
     },
     "movie:585": {
-      "observed_at": "2026-12-12",
-      "popularity": 27.3548,
+      "observed_at": "2026-12-13",
+      "popularity": 27.3859,
       "source": "TMDB",
       "vote_average": 7.861,
-      "vote_count": 20654
+      "vote_count": 20660
     },
     "movie:593643": {
-      "observed_at": "2026-12-12",
-      "popularity": 13.6967,
+      "observed_at": "2026-12-13",
+      "popularity": 13.8452,
       "source": "TMDB",
       "vote_average": 7.175,
-      "vote_count": 6992
+      "vote_count": 6995
     },
     "movie:597": {
-      "observed_at": "2026-12-12",
-      "popularity": 36.5068,
+      "observed_at": "2026-12-13",
+      "popularity": 37.9622,
       "source": "TMDB",
       "vote_average": 7.9,
-      "vote_count": 28241
+      "vote_count": 28246
     },
     "movie:598": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.5579,
+      "observed_at": "2026-12-13",
+      "popularity": 16.5376,
       "source": "TMDB",
       "vote_average": 8.423,
-      "vote_count": 8722
+      "vote_count": 8725
     },
     "movie:603": {
-      "observed_at": "2026-12-12",
-      "popularity": 44.9967,
+      "observed_at": "2026-12-13",
+      "popularity": 48.4774,
       "source": "TMDB",
       "vote_average": 8.267,
-      "vote_count": 29493
+      "vote_count": 29505
     },
     "movie:603692": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.8297,
+      "observed_at": "2026-12-13",
+      "popularity": 21.9253,
       "source": "TMDB",
-      "vote_average": 7.704,
-      "vote_count": 8637
+      "vote_average": 7.7,
+      "vote_count": 8642
     },
     "movie:614479": {
       "observed_at": "2026-11-26",
@@ -1394,26 +1394,33 @@
       "vote_average": 6.6,
       "vote_count": 2207
     },
+    "movie:615666": {
+      "observed_at": "2026-12-13",
+      "popularity": 6.1707,
+      "source": "TMDB",
+      "vote_average": 7.27,
+      "vote_count": 854
+    },
     "movie:634649": {
-      "observed_at": "2026-12-12",
-      "popularity": 41.4954,
+      "observed_at": "2026-12-13",
+      "popularity": 44.1527,
       "source": "TMDB",
       "vote_average": 7.943,
-      "vote_count": 23756
+      "vote_count": 23765
     },
     "movie:637": {
-      "observed_at": "2026-12-12",
-      "popularity": 19.7827,
+      "observed_at": "2026-12-13",
+      "popularity": 20.8616,
       "source": "TMDB",
-      "vote_average": 8.4,
-      "vote_count": 14490
+      "vote_average": 8.433,
+      "vote_count": 14493
     },
     "movie:639933": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.7507,
+      "observed_at": "2026-12-13",
+      "popularity": 13.8379,
       "source": "TMDB",
       "vote_average": 7.022,
-      "vote_count": 5478
+      "vote_count": 5480
     },
     "movie:653": {
       "observed_at": "2026-12-03",
@@ -1423,137 +1430,137 @@
       "vote_count": 2604
     },
     "movie:653346": {
-      "observed_at": "2026-12-12",
-      "popularity": 13.9645,
+      "observed_at": "2026-12-13",
+      "popularity": 13.8314,
       "source": "TMDB",
       "vote_average": 7.035,
-      "vote_count": 4640
+      "vote_count": 4641
     },
     "movie:661374": {
-      "observed_at": "2026-12-12",
-      "popularity": 13.1669,
+      "observed_at": "2026-12-13",
+      "popularity": 13.6112,
       "source": "TMDB",
       "vote_average": 7.016,
-      "vote_count": 7502
+      "vote_count": 7505
     },
     "movie:664280": {
-      "observed_at": "2026-12-12",
-      "popularity": 5.9146,
+      "observed_at": "2026-12-13",
+      "popularity": 5.8407,
       "source": "TMDB",
-      "vote_average": 8.415,
-      "vote_count": 487
+      "vote_average": 8.421,
+      "vote_count": 489
     },
     "movie:667538": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.8646,
+      "observed_at": "2026-12-13",
+      "popularity": 15.9,
       "source": "TMDB",
       "vote_average": 7.141,
-      "vote_count": 5570
+      "vote_count": 5571
     },
     "movie:671": {
-      "observed_at": "2026-12-12",
-      "popularity": 49.2849,
+      "observed_at": "2026-12-13",
+      "popularity": 52.9814,
       "source": "TMDB",
       "vote_average": 7.904,
-      "vote_count": 30808
+      "vote_count": 30815
     },
     "movie:672": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.0656,
+      "observed_at": "2026-12-13",
+      "popularity": 29.9503,
       "source": "TMDB",
       "vote_average": 7.709,
-      "vote_count": 24543
+      "vote_count": 24549
     },
     "movie:673": {
-      "observed_at": "2026-12-12",
-      "popularity": 27.3684,
+      "observed_at": "2026-12-13",
+      "popularity": 27.3416,
       "source": "TMDB",
       "vote_average": 8.014,
-      "vote_count": 24135
+      "vote_count": 24142
     },
     "movie:674": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.214,
+      "observed_at": "2026-12-13",
+      "popularity": 30.2524,
       "source": "TMDB",
       "vote_average": 7.803,
-      "vote_count": 23086
+      "vote_count": 23094
     },
     "movie:675": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.6469,
+      "observed_at": "2026-12-13",
+      "popularity": 26.8687,
       "source": "TMDB",
-      "vote_average": 7.672,
-      "vote_count": 21619
+      "vote_average": 7.671,
+      "vote_count": 21625
     },
     "movie:675353": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.5642,
+      "observed_at": "2026-12-13",
+      "popularity": 17.49,
       "source": "TMDB",
-      "vote_average": 7.402,
-      "vote_count": 6129
+      "vote_average": 7.401,
+      "vote_count": 6131
     },
     "movie:680": {
-      "observed_at": "2026-12-12",
-      "popularity": 36.3414,
+      "observed_at": "2026-12-13",
+      "popularity": 37.35,
       "source": "TMDB",
       "vote_average": 8.48,
-      "vote_count": 31537
+      "vote_count": 31547
     },
     "movie:687163": {
-      "observed_at": "2026-12-12",
-      "popularity": 70.5468,
+      "observed_at": "2026-12-13",
+      "popularity": 71.2051,
       "source": "TMDB",
-      "vote_average": 8.604,
-      "vote_count": 9243
+      "vote_average": 8.602,
+      "vote_count": 9259
     },
     "movie:68718": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.6224,
+      "observed_at": "2026-12-13",
+      "popularity": 24.9546,
       "source": "TMDB",
       "vote_average": 8.194,
-      "vote_count": 29151
+      "vote_count": 29161
     },
     "movie:68721": {
-      "observed_at": "2026-12-12",
-      "popularity": 22.5535,
+      "observed_at": "2026-12-13",
+      "popularity": 24.1736,
       "source": "TMDB",
       "vote_average": 6.933,
-      "vote_count": 24314
+      "vote_count": 24320
     },
     "movie:693134": {
-      "observed_at": "2026-12-12",
-      "popularity": 86.6938,
+      "observed_at": "2026-12-13",
+      "popularity": 90.4976,
       "source": "TMDB",
       "vote_average": 8.145,
-      "vote_count": 9228
+      "vote_count": 9240
     },
     "movie:694": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.1308,
+      "observed_at": "2026-12-13",
+      "popularity": 24.1589,
       "source": "TMDB",
       "vote_average": 8.199,
-      "vote_count": 19843
+      "vote_count": 19848
     },
     "movie:696806": {
-      "observed_at": "2026-12-12",
-      "popularity": 9.9264,
+      "observed_at": "2026-12-13",
+      "popularity": 10.3892,
       "source": "TMDB",
       "vote_average": 6.973,
-      "vote_count": 5335
+      "vote_count": 5336
     },
     "movie:70160": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.5654,
+      "observed_at": "2026-12-13",
+      "popularity": 24.7285,
       "source": "TMDB",
       "vote_average": 7.228,
-      "vote_count": 24283
+      "vote_count": 24290
     },
     "movie:718930": {
-      "observed_at": "2026-12-12",
-      "popularity": 19.3044,
+      "observed_at": "2026-12-13",
+      "popularity": 20.7836,
       "source": "TMDB",
-      "vote_average": 7.402,
-      "vote_count": 8266
+      "vote_average": 7.401,
+      "vote_count": 8273
     },
     "movie:721656": {
       "observed_at": "2026-11-26",
@@ -1563,18 +1570,18 @@
       "vote_count": 268
     },
     "movie:725201": {
-      "observed_at": "2026-12-12",
-      "popularity": 8.9822,
+      "observed_at": "2026-12-13",
+      "popularity": 10.3023,
       "source": "TMDB",
-      "vote_average": 6.885,
-      "vote_count": 4646
+      "vote_average": 6.884,
+      "vote_count": 4649
     },
     "movie:73": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.2076,
+      "observed_at": "2026-12-13",
+      "popularity": 14.5026,
       "source": "TMDB",
       "vote_average": 8.324,
-      "vote_count": 13241
+      "vote_count": 13245
     },
     "movie:750794": {
       "observed_at": "2026-11-26",
@@ -1591,25 +1598,25 @@
       "vote_count": 52
     },
     "movie:756999": {
-      "observed_at": "2026-12-12",
-      "popularity": 9.4247,
+      "observed_at": "2026-12-13",
+      "popularity": 9.6401,
       "source": "TMDB",
       "vote_average": 7.494,
-      "vote_count": 6270
+      "vote_count": 6272
     },
     "movie:762504": {
-      "observed_at": "2026-12-12",
-      "popularity": 13.0966,
+      "observed_at": "2026-12-13",
+      "popularity": 13.3915,
       "source": "TMDB",
       "vote_average": 6.829,
-      "vote_count": 5414
+      "vote_count": 5415
     },
     "movie:76341": {
-      "observed_at": "2026-12-12",
-      "popularity": 31.4302,
+      "observed_at": "2026-12-13",
+      "popularity": 32.3971,
       "source": "TMDB",
-      "vote_average": 7.644,
-      "vote_count": 25101
+      "vote_average": 7.643,
+      "vote_count": 25107
     },
     "movie:763873": {
       "observed_at": "2026-11-26",
@@ -1619,60 +1626,60 @@
       "vote_count": 109
     },
     "movie:76600": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.9397,
+      "observed_at": "2026-12-13",
+      "popularity": 31.5647,
       "source": "TMDB",
-      "vote_average": 7.575,
-      "vote_count": 15017
+      "vote_average": 7.574,
+      "vote_count": 15024
     },
     "movie:766507": {
-      "observed_at": "2026-12-12",
-      "popularity": 12.5312,
+      "observed_at": "2026-12-13",
+      "popularity": 12.6925,
       "source": "TMDB",
       "vote_average": 7.636,
       "vote_count": 8190
     },
     "movie:767": {
-      "observed_at": "2026-12-12",
-      "popularity": 22.9103,
+      "observed_at": "2026-12-13",
+      "popularity": 24.4101,
       "source": "TMDB",
       "vote_average": 7.681,
-      "vote_count": 21582
+      "vote_count": 21588
     },
     "movie:769": {
-      "observed_at": "2026-12-12",
-      "popularity": 26.3955,
+      "observed_at": "2026-12-13",
+      "popularity": 27.1181,
       "source": "TMDB",
       "vote_average": 8.451,
-      "vote_count": 15161
+      "vote_count": 15166
     },
     "movie:77338": {
-      "observed_at": "2026-12-12",
-      "popularity": 19.5514,
+      "observed_at": "2026-12-13",
+      "popularity": 18.9845,
       "source": "TMDB",
-      "vote_average": 8.3,
-      "vote_count": 19190
+      "vote_average": 8.275,
+      "vote_count": 19194
     },
     "movie:785084": {
-      "observed_at": "2026-12-12",
-      "popularity": 10.2528,
+      "observed_at": "2026-12-13",
+      "popularity": 11.1107,
       "source": "TMDB",
       "vote_average": 7.748,
-      "vote_count": 5086
+      "vote_count": 5089
     },
     "movie:786892": {
-      "observed_at": "2026-12-12",
-      "popularity": 18.8873,
+      "observed_at": "2026-12-13",
+      "popularity": 19.5827,
       "source": "TMDB",
       "vote_average": 7.436,
-      "vote_count": 5481
+      "vote_count": 5484
     },
     "movie:787699": {
-      "observed_at": "2026-12-12",
-      "popularity": 17.3408,
+      "observed_at": "2026-12-13",
+      "popularity": 16.5418,
       "source": "TMDB",
       "vote_average": 7.03,
-      "vote_count": 4694
+      "vote_count": 4696
     },
     "movie:791523": {
       "observed_at": "2026-12-12",
@@ -1682,11 +1689,11 @@
       "vote_count": 403
     },
     "movie:792307": {
-      "observed_at": "2026-12-12",
-      "popularity": 19.4358,
+      "observed_at": "2026-12-13",
+      "popularity": 19.0538,
       "source": "TMDB",
       "vote_average": 7.622,
-      "vote_count": 6021
+      "vote_count": 6024
     },
     "movie:794": {
       "observed_at": "2026-11-28",
@@ -1696,18 +1703,18 @@
       "vote_count": 2573
     },
     "movie:807": {
-      "observed_at": "2026-12-12",
-      "popularity": 30.29,
+      "observed_at": "2026-12-13",
+      "popularity": 32.7901,
       "source": "TMDB",
       "vote_average": 8.383,
-      "vote_count": 24420
+      "vote_count": 24427
     },
     "movie:808": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.9446,
+      "observed_at": "2026-12-13",
+      "popularity": 30.2436,
       "source": "TMDB",
       "vote_average": 7.781,
-      "vote_count": 19737
+      "vote_count": 19749
     },
     "movie:81188": {
       "observed_at": "2026-11-26",
@@ -1717,11 +1724,11 @@
       "vote_count": 7388
     },
     "movie:823464": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.7317,
+      "observed_at": "2026-12-13",
+      "popularity": 23.7845,
       "source": "TMDB",
       "vote_average": 7.016,
-      "vote_count": 5035
+      "vote_count": 5037
     },
     "movie:824281": {
       "observed_at": "2026-11-26",
@@ -1731,11 +1738,11 @@
       "vote_count": 52
     },
     "movie:83533": {
-      "observed_at": "2026-12-12",
-      "popularity": 33.9275,
+      "observed_at": "2026-12-13",
+      "popularity": 33.4283,
       "source": "TMDB",
-      "vote_average": 7.629,
-      "vote_count": 4811
+      "vote_average": 7.63,
+      "vote_count": 4819
     },
     "movie:838240": {
       "observed_at": "2026-11-29",
@@ -1745,32 +1752,32 @@
       "vote_count": 887
     },
     "movie:8587": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.8875,
+      "observed_at": "2026-12-13",
+      "popularity": 25.8106,
       "source": "TMDB",
       "vote_average": 8.25,
-      "vote_count": 20546
+      "vote_count": 20553
     },
     "movie:862": {
-      "observed_at": "2026-12-12",
-      "popularity": 26.8965,
+      "observed_at": "2026-12-13",
+      "popularity": 27.6359,
       "source": "TMDB",
       "vote_average": 7.991,
-      "vote_count": 20969
+      "vote_count": 20974
     },
     "movie:866398": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.5035,
+      "observed_at": "2026-12-13",
+      "popularity": 15.4662,
       "source": "TMDB",
       "vote_average": 7.273,
-      "vote_count": 4777
+      "vote_count": 4779
     },
     "movie:872585": {
-      "observed_at": "2026-12-12",
-      "popularity": 67.0032,
+      "observed_at": "2026-12-13",
+      "popularity": 70.46,
       "source": "TMDB",
       "vote_average": 8.023,
-      "vote_count": 13117
+      "vote_count": 13127
     },
     "movie:882098": {
       "observed_at": "2026-12-05",
@@ -1801,25 +1808,25 @@
       "vote_count": 330
     },
     "movie:911430": {
-      "observed_at": "2026-12-12",
-      "popularity": 26.7887,
+      "observed_at": "2026-12-13",
+      "popularity": 29.4321,
       "source": "TMDB",
-      "vote_average": 7.834,
-      "vote_count": 5146
+      "vote_average": 7.833,
+      "vote_count": 5152
     },
     "movie:929590": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.7366,
+      "observed_at": "2026-12-13",
+      "popularity": 14.3199,
       "source": "TMDB",
-      "vote_average": 6.843,
-      "vote_count": 4807
+      "vote_average": 6.842,
+      "vote_count": 4810
     },
     "movie:933260": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.9901,
+      "observed_at": "2026-12-13",
+      "popularity": 23.1359,
       "source": "TMDB",
-      "vote_average": 7.13,
-      "vote_count": 6918
+      "vote_average": 7.131,
+      "vote_count": 6926
     },
     "movie:934433": {
       "observed_at": "2026-11-26",
@@ -1829,11 +1836,11 @@
       "vote_count": 3426
     },
     "movie:936075": {
-      "observed_at": "2026-12-12",
-      "popularity": 31.549,
+      "observed_at": "2026-12-13",
+      "popularity": 30.4371,
       "source": "TMDB",
-      "vote_average": 8.54,
-      "vote_count": 4880
+      "vote_average": 8.538,
+      "vote_count": 4884
     },
     "movie:941109": {
       "observed_at": "2026-11-26",
@@ -1843,11 +1850,11 @@
       "vote_count": 756
     },
     "movie:945961": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.9185,
+      "observed_at": "2026-12-13",
+      "popularity": 20.7876,
       "source": "TMDB",
-      "vote_average": 7.152,
-      "vote_count": 5143
+      "vote_average": 7.151,
+      "vote_count": 5146
     },
     "movie:9479": {
       "observed_at": "2026-11-30",
@@ -1878,102 +1885,102 @@
       "vote_count": 90
     },
     "movie:969681": {
-      "observed_at": "2026-12-12",
-      "popularity": 198.8124,
+      "observed_at": "2026-12-13",
+      "popularity": 197.5398,
       "source": "TMDB",
-      "vote_average": 8.428,
-      "vote_count": 7519
+      "vote_average": 8.425,
+      "vote_count": 7540
     },
     "movie:976573": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.6366,
+      "observed_at": "2026-12-13",
+      "popularity": 16.2384,
       "source": "TMDB",
       "vote_average": 7.577,
-      "vote_count": 5699
+      "vote_count": 5703
     },
     "movie:98": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.5863,
+      "observed_at": "2026-12-13",
+      "popularity": 26.6523,
       "source": "TMDB",
       "vote_average": 8.235,
-      "vote_count": 22049
+      "vote_count": 22060
     },
     "movie:980431": {
-      "observed_at": "2026-12-12",
-      "popularity": 34.7045,
+      "observed_at": "2026-12-13",
+      "popularity": 33.5595,
       "source": "TMDB",
-      "vote_average": 8.91,
-      "vote_count": 1516
+      "vote_average": 8.9,
+      "vote_count": 1517
     },
     "movie:9806": {
-      "observed_at": "2026-12-12",
-      "popularity": 20.9047,
+      "observed_at": "2026-12-13",
+      "popularity": 22.0445,
       "source": "TMDB",
       "vote_average": 7.73,
-      "vote_count": 19656
+      "vote_count": 19665
     },
     "movie:985939": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.8352,
+      "observed_at": "2026-12-13",
+      "popularity": 17.6272,
       "source": "TMDB",
-      "vote_average": 7.147,
-      "vote_count": 5154
+      "vote_average": 7.146,
+      "vote_count": 5157
     },
     "movie:99861": {
-      "observed_at": "2026-12-12",
-      "popularity": 35.8138,
+      "observed_at": "2026-12-13",
+      "popularity": 37.1555,
       "source": "TMDB",
-      "vote_average": 7.276,
-      "vote_count": 25514
+      "vote_average": 7.277,
+      "vote_count": 25521
     },
     "tv:100088": {
-      "observed_at": "2026-12-12",
-      "popularity": 82.8283,
+      "observed_at": "2026-12-13",
+      "popularity": 78.4499,
       "source": "TMDB",
-      "vote_average": 8.389,
-      "vote_count": 7582
+      "vote_average": 8.388,
+      "vote_count": 7585
     },
     "tv:1044": {
-      "observed_at": "2026-12-12",
-      "popularity": 19.7397,
+      "observed_at": "2026-12-13",
+      "popularity": 19.6578,
       "source": "TMDB",
-      "vote_average": 8.653,
-      "vote_count": 1346
+      "vote_average": 8.652,
+      "vote_count": 1347
     },
     "tv:105214": {
-      "observed_at": "2026-12-12",
-      "popularity": 12.461,
+      "observed_at": "2026-12-13",
+      "popularity": 12.2657,
       "source": "TMDB",
       "vote_average": 7.314,
       "vote_count": 4290
     },
     "tv:105248": {
-      "observed_at": "2026-12-12",
-      "popularity": 45.7108,
+      "observed_at": "2026-12-13",
+      "popularity": 43.1111,
       "source": "TMDB",
-      "vote_average": 8.498,
-      "vote_count": 2194
+      "vote_average": 8.499,
+      "vote_count": 2195
     },
     "tv:106379": {
-      "observed_at": "2026-12-12",
-      "popularity": 48.6713,
+      "observed_at": "2026-12-13",
+      "popularity": 48.6947,
       "source": "TMDB",
-      "vote_average": 8.099,
-      "vote_count": 3323
+      "vote_average": 8.098,
+      "vote_count": 3327
     },
     "tv:108545": {
-      "observed_at": "2026-12-12",
-      "popularity": 27.7713,
+      "observed_at": "2026-12-13",
+      "popularity": 28.8228,
       "source": "TMDB",
-      "vote_average": 7.499,
-      "vote_count": 1795
+      "vote_average": 7.5,
+      "vote_count": 1798
     },
     "tv:108978": {
-      "observed_at": "2026-12-12",
-      "popularity": 126.8816,
+      "observed_at": "2026-12-13",
+      "popularity": 126.603,
       "source": "TMDB",
-      "vote_average": 8.124,
-      "vote_count": 3663
+      "vote_average": 8.123,
+      "vote_count": 3666
     },
     "tv:109958": {
       "observed_at": "2026-12-07",
@@ -1983,25 +1990,25 @@
       "vote_count": 1531
     },
     "tv:1100": {
-      "observed_at": "2026-12-12",
-      "popularity": 118.3397,
+      "observed_at": "2026-12-13",
+      "popularity": 113.9204,
       "source": "TMDB",
       "vote_average": 8.107,
-      "vote_count": 6156
+      "vote_count": 6161
     },
     "tv:110492": {
-      "observed_at": "2026-12-12",
-      "popularity": 47.2895,
+      "observed_at": "2026-12-13",
+      "popularity": 45.456,
       "source": "TMDB",
-      "vote_average": 8.173,
-      "vote_count": 3662
+      "vote_average": 8.174,
+      "vote_count": 3664
     },
     "tv:111110": {
-      "observed_at": "2026-12-12",
-      "popularity": 30.6626,
+      "observed_at": "2026-12-13",
+      "popularity": 31.3521,
       "source": "TMDB",
-      "vote_average": 8.106,
-      "vote_count": 2017
+      "vote_average": 8.105,
+      "vote_count": 2018
     },
     "tv:111625": {
       "observed_at": "2026-12-01",
@@ -2025,32 +2032,32 @@
       "vote_count": 1018
     },
     "tv:113962": {
-      "observed_at": "2026-12-12",
-      "popularity": 89.3906,
+      "observed_at": "2026-12-13",
+      "popularity": 94.6203,
       "source": "TMDB",
-      "vote_average": 8.268,
-      "vote_count": 1785
+      "vote_average": 8.269,
+      "vote_count": 1786
     },
     "tv:113988": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.3025,
+      "observed_at": "2026-12-13",
+      "popularity": 27.4843,
       "source": "TMDB",
       "vote_average": 7.957,
       "vote_count": 2996
     },
     "tv:114410": {
-      "observed_at": "2026-12-12",
-      "popularity": 39.0806,
+      "observed_at": "2026-12-13",
+      "popularity": 40.8429,
       "source": "TMDB",
       "vote_average": 8.507,
-      "vote_count": 2413
+      "vote_count": 2415
     },
     "tv:114461": {
-      "observed_at": "2026-12-12",
-      "popularity": 22.2697,
+      "observed_at": "2026-12-13",
+      "popularity": 22.1129,
       "source": "TMDB",
-      "vote_average": 7.4,
-      "vote_count": 1385
+      "vote_average": 7.377,
+      "vote_count": 1386
     },
     "tv:114649": {
       "observed_at": "2026-11-26",
@@ -2060,99 +2067,99 @@
       "vote_count": 18
     },
     "tv:116135": {
-      "observed_at": "2026-12-12",
-      "popularity": 26.2299,
+      "observed_at": "2026-12-13",
+      "popularity": 27.3942,
       "source": "TMDB",
-      "vote_average": 7.613,
-      "vote_count": 1126
+      "vote_average": 7.614,
+      "vote_count": 1127
     },
     "tv:119051": {
-      "observed_at": "2026-12-12",
-      "popularity": 49.1572,
+      "observed_at": "2026-12-13",
+      "popularity": 52.1871,
       "source": "TMDB",
-      "vote_average": 8.32,
-      "vote_count": 11031
+      "vote_average": 8.319,
+      "vote_count": 11037
     },
     "tv:119464": {
-      "observed_at": "2026-12-12",
-      "popularity": 8.9834,
+      "observed_at": "2026-12-13",
+      "popularity": 7.6288,
       "source": "TMDB",
       "vote_average": 8.589,
       "vote_count": 209
     },
     "tv:120089": {
-      "observed_at": "2026-12-12",
-      "popularity": 90.1301,
+      "observed_at": "2026-12-13",
+      "popularity": 93.6171,
       "source": "TMDB",
-      "vote_average": 8.492,
+      "vote_average": 8.5,
       "vote_count": 2402
     },
     "tv:120911": {
-      "observed_at": "2026-12-12",
-      "popularity": 51.0777,
+      "observed_at": "2026-12-13",
+      "popularity": 52.4506,
       "source": "TMDB",
       "vote_average": 7.987,
       "vote_count": 1372
     },
     "tv:124364": {
-      "observed_at": "2026-12-12",
-      "popularity": 166.5321,
+      "observed_at": "2026-12-13",
+      "popularity": 171.9371,
       "source": "TMDB",
-      "vote_average": 8.485,
-      "vote_count": 4523
+      "vote_average": 8.5,
+      "vote_count": 4526
     },
     "tv:124834": {
-      "observed_at": "2026-12-12",
-      "popularity": 22.9829,
+      "observed_at": "2026-12-13",
+      "popularity": 22.5169,
       "source": "TMDB",
       "vote_average": 8.551,
       "vote_count": 1810
     },
     "tv:125988": {
-      "observed_at": "2026-12-12",
-      "popularity": 86.7908,
+      "observed_at": "2026-12-13",
+      "popularity": 102.6879,
       "source": "TMDB",
       "vote_average": 8.231,
       "vote_count": 2984
     },
     "tv:126308": {
-      "observed_at": "2026-12-12",
-      "popularity": 32.0727,
+      "observed_at": "2026-12-13",
+      "popularity": 33.5296,
       "source": "TMDB",
       "vote_average": 8.423,
-      "vote_count": 2028
+      "vote_count": 2032
     },
     "tv:126506": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.1668,
+      "observed_at": "2026-12-13",
+      "popularity": 22.5183,
       "source": "TMDB",
       "vote_average": 8.55,
       "vote_count": 503
     },
     "tv:127532": {
-      "observed_at": "2026-12-12",
-      "popularity": 46.1423,
+      "observed_at": "2026-12-13",
+      "popularity": 47.5201,
       "source": "TMDB",
       "vote_average": 8.694,
       "vote_count": 2124
     },
     "tv:129552": {
-      "observed_at": "2026-12-12",
-      "popularity": 47.5241,
+      "observed_at": "2026-12-13",
+      "popularity": 57.2893,
       "source": "TMDB",
-      "vote_average": 7.674,
-      "vote_count": 1342
+      "vote_average": 7.7,
+      "vote_count": 1343
     },
     "tv:12971": {
-      "observed_at": "2026-12-12",
-      "popularity": 102.5174,
+      "observed_at": "2026-12-13",
+      "popularity": 106.376,
       "source": "TMDB",
       "vote_average": 8.387,
-      "vote_count": 5100
+      "vote_count": 5099
     },
     "tv:135157": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.4395,
+      "observed_at": "2026-12-13",
+      "popularity": 23.2774,
       "source": "TMDB",
       "vote_average": 8.6,
       "vote_count": 834
@@ -2172,165 +2179,165 @@
       "vote_count": 8
     },
     "tv:136315": {
-      "observed_at": "2026-12-12",
-      "popularity": 54.3404,
+      "observed_at": "2026-12-13",
+      "popularity": 56.2831,
       "source": "TMDB",
-      "vote_average": 8.146,
-      "vote_count": 2095
+      "vote_average": 8.145,
+      "vote_count": 2097
     },
     "tv:138501": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.8314,
+      "observed_at": "2026-12-13",
+      "popularity": 24.2434,
       "source": "TMDB",
       "vote_average": 7.4,
-      "vote_count": 1133
+      "vote_count": 1134
     },
     "tv:138502": {
-      "observed_at": "2026-12-12",
-      "popularity": 34.4599,
+      "observed_at": "2026-12-13",
+      "popularity": 33.4691,
       "source": "TMDB",
       "vote_average": 8.704,
       "vote_count": 942
     },
     "tv:13916": {
-      "observed_at": "2026-12-12",
-      "popularity": 52.4089,
+      "observed_at": "2026-12-13",
+      "popularity": 54.9745,
       "source": "TMDB",
-      "vote_average": 8.6,
-      "vote_count": 5317
+      "vote_average": 8.615,
+      "vote_count": 5321
     },
     "tv:1396": {
-      "observed_at": "2026-12-12",
-      "popularity": 250.0103,
+      "observed_at": "2026-12-13",
+      "popularity": 243.5505,
       "source": "TMDB",
-      "vote_average": 8.961,
-      "vote_count": 19308
+      "vote_average": 8.96,
+      "vote_count": 19316
     },
     "tv:1398": {
-      "observed_at": "2026-12-12",
-      "popularity": 134.2516,
+      "observed_at": "2026-12-13",
+      "popularity": 139.8116,
       "source": "TMDB",
-      "vote_average": 8.681,
-      "vote_count": 3855
+      "vote_average": 8.68,
+      "vote_count": 3856
     },
     "tv:1399": {
-      "observed_at": "2026-12-12",
-      "popularity": 201.9742,
+      "observed_at": "2026-12-13",
+      "popularity": 199.205,
       "source": "TMDB",
-      "vote_average": 8.5,
-      "vote_count": 28330
+      "vote_average": 8.476,
+      "vote_count": 28339
     },
     "tv:1402": {
-      "observed_at": "2026-12-12",
-      "popularity": 463.0373,
+      "observed_at": "2026-12-13",
+      "popularity": 388.6655,
       "source": "TMDB",
-      "vote_average": 8.076,
-      "vote_count": 18453
+      "vote_average": 8.1,
+      "vote_count": 18454
     },
     "tv:1403": {
-      "observed_at": "2026-12-12",
-      "popularity": 88.7774,
+      "observed_at": "2026-12-13",
+      "popularity": 84.4693,
       "source": "TMDB",
-      "vote_average": 7.482,
-      "vote_count": 3980
+      "vote_average": 7.481,
+      "vote_count": 3982
     },
     "tv:1405": {
-      "observed_at": "2026-12-12",
-      "popularity": 149.2503,
+      "observed_at": "2026-12-13",
+      "popularity": 152.3426,
       "source": "TMDB",
       "vote_average": 8.245,
-      "vote_count": 6117
+      "vote_count": 6121
     },
     "tv:1408": {
-      "observed_at": "2026-12-12",
-      "popularity": 179.9587,
+      "observed_at": "2026-12-13",
+      "popularity": 174.1746,
       "source": "TMDB",
       "vote_average": 8.556,
       "vote_count": 8108
     },
     "tv:1412": {
-      "observed_at": "2026-12-12",
-      "popularity": 130.112,
+      "observed_at": "2026-12-13",
+      "popularity": 125.0458,
       "source": "TMDB",
       "vote_average": 6.838,
-      "vote_count": 6601
+      "vote_count": 6602
     },
     "tv:1413": {
-      "observed_at": "2026-12-12",
-      "popularity": 137.3045,
+      "observed_at": "2026-12-13",
+      "popularity": 134.6342,
       "source": "TMDB",
       "vote_average": 8.072,
-      "vote_count": 6345
+      "vote_count": 6346
     },
     "tv:1416": {
-      "observed_at": "2026-12-12",
-      "popularity": 310.2718,
+      "observed_at": "2026-12-13",
+      "popularity": 285.1974,
       "source": "TMDB",
-      "vote_average": 8.2,
+      "vote_average": 8.197,
       "vote_count": 11167
     },
     "tv:1418": {
-      "observed_at": "2026-12-12",
-      "popularity": 78.1572,
+      "observed_at": "2026-12-13",
+      "popularity": 80.2801,
       "source": "TMDB",
-      "vote_average": 7.927,
-      "vote_count": 13051
+      "vote_average": 7.926,
+      "vote_count": 13054
     },
     "tv:1429": {
-      "observed_at": "2026-12-12",
-      "popularity": 50.855,
+      "observed_at": "2026-12-13",
+      "popularity": 53.2776,
       "source": "TMDB",
-      "vote_average": 8.69,
-      "vote_count": 7875
+      "vote_average": 8.689,
+      "vote_count": 7878
     },
     "tv:1430": {
-      "observed_at": "2026-12-12",
-      "popularity": 6.9419,
+      "observed_at": "2026-12-13",
+      "popularity": 7.0758,
       "source": "TMDB",
       "vote_average": 8.667,
       "vote_count": 471
     },
     "tv:1434": {
-      "observed_at": "2026-12-12",
-      "popularity": 362.7742,
+      "observed_at": "2026-12-13",
+      "popularity": 361.1499,
       "source": "TMDB",
-      "vote_average": 7.4,
-      "vote_count": 5259
+      "vote_average": 7.419,
+      "vote_count": 5262
     },
     "tv:1438": {
-      "observed_at": "2026-12-12",
-      "popularity": 77.2947,
+      "observed_at": "2026-12-13",
+      "popularity": 81.2757,
       "source": "TMDB",
-      "vote_average": 8.642,
-      "vote_count": 2953
+      "vote_average": 8.641,
+      "vote_count": 2955
     },
     "tv:153312": {
-      "observed_at": "2026-12-12",
-      "popularity": 214.3167,
+      "observed_at": "2026-12-13",
+      "popularity": 224.7916,
       "source": "TMDB",
-      "vote_average": 8.3,
-      "vote_count": 3007
+      "vote_average": 8.32,
+      "vote_count": 3008
     },
     "tv:154385": {
-      "observed_at": "2026-12-12",
-      "popularity": 30.5753,
+      "observed_at": "2026-12-13",
+      "popularity": 31.1956,
       "source": "TMDB",
-      "vote_average": 7.755,
-      "vote_count": 1102
+      "vote_average": 7.754,
+      "vote_count": 1103
     },
     "tv:154521": {
-      "observed_at": "2026-12-12",
-      "popularity": 39.7634,
+      "observed_at": "2026-12-13",
+      "popularity": 39.4248,
       "source": "TMDB",
-      "vote_average": 8.459,
-      "vote_count": 2145
+      "vote_average": 8.46,
+      "vote_count": 2146
     },
     "tv:155537": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.9623,
+      "observed_at": "2026-12-13",
+      "popularity": 17.1126,
       "source": "TMDB",
-      "vote_average": 8.061,
-      "vote_count": 1150
+      "vote_average": 8.063,
+      "vote_count": 1151
     },
     "tv:155631": {
       "observed_at": "2026-11-26",
@@ -2340,113 +2347,113 @@
       "vote_count": 180
     },
     "tv:157239": {
-      "observed_at": "2026-12-12",
-      "popularity": 22.0277,
+      "observed_at": "2026-12-13",
+      "popularity": 21.9766,
       "source": "TMDB",
       "vote_average": 7.288,
       "vote_count": 1230
     },
     "tv:1622": {
-      "observed_at": "2026-12-12",
-      "popularity": 263.6278,
+      "observed_at": "2026-12-13",
+      "popularity": 267.2265,
       "source": "TMDB",
       "vote_average": 8.315,
-      "vote_count": 8891
+      "vote_count": 8893
     },
     "tv:1668": {
-      "observed_at": "2026-12-12",
-      "popularity": 157.1171,
+      "observed_at": "2026-12-13",
+      "popularity": 152.9758,
       "source": "TMDB",
       "vote_average": 8.402,
-      "vote_count": 9693
+      "vote_count": 9698
     },
     "tv:18165": {
-      "observed_at": "2026-12-12",
-      "popularity": 125.3709,
+      "observed_at": "2026-12-13",
+      "popularity": 121.7753,
       "source": "TMDB",
       "vote_average": 8.294,
       "vote_count": 9885
     },
     "tv:194764": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.3483,
+      "observed_at": "2026-12-13",
+      "popularity": 24.5029,
       "source": "TMDB",
-      "vote_average": 8.356,
-      "vote_count": 1632
+      "vote_average": 8.355,
+      "vote_count": 1634
     },
     "tv:194766": {
-      "observed_at": "2026-12-12",
-      "popularity": 48.0587,
+      "observed_at": "2026-12-13",
+      "popularity": 46.4961,
       "source": "TMDB",
       "vote_average": 8.0,
-      "vote_count": 1170
+      "vote_count": 1171
     },
     "tv:197067": {
-      "observed_at": "2026-12-12",
-      "popularity": 21.0074,
+      "observed_at": "2026-12-13",
+      "popularity": 22.7288,
       "source": "TMDB",
-      "vote_average": 8.5,
-      "vote_count": 1013
+      "vote_average": 8.49,
+      "vote_count": 1014
     },
     "tv:19885": {
-      "observed_at": "2026-12-12",
-      "popularity": 40.0992,
+      "observed_at": "2026-12-13",
+      "popularity": 43.2229,
       "source": "TMDB",
       "vote_average": 8.506,
-      "vote_count": 6948
+      "vote_count": 6954
     },
     "tv:2004": {
-      "observed_at": "2026-12-12",
-      "popularity": 77.555,
+      "observed_at": "2026-12-13",
+      "popularity": 75.1771,
       "source": "TMDB",
       "vote_average": 8.459,
       "vote_count": 5077
     },
     "tv:200709": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.3226,
+      "observed_at": "2026-12-13",
+      "popularity": 30.2639,
       "source": "TMDB",
       "vote_average": 8.679,
       "vote_count": 575
     },
     "tv:200875": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.1423,
+      "observed_at": "2026-12-13",
+      "popularity": 27.6594,
       "source": "TMDB",
-      "vote_average": 8.3,
-      "vote_count": 1836
+      "vote_average": 8.26,
+      "vote_count": 1837
     },
     "tv:202411": {
-      "observed_at": "2026-12-12",
-      "popularity": 34.1306,
+      "observed_at": "2026-12-13",
+      "popularity": 33.5763,
       "source": "TMDB",
-      "vote_average": 7.703,
-      "vote_count": 1453
+      "vote_average": 7.702,
+      "vote_count": 1454
     },
     "tv:202555": {
-      "observed_at": "2026-12-12",
-      "popularity": 44.7459,
+      "observed_at": "2026-12-13",
+      "popularity": 42.3245,
       "source": "TMDB",
       "vote_average": 8.135,
-      "vote_count": 1205
+      "vote_count": 1206
     },
     "tv:205715": {
-      "observed_at": "2026-12-12",
-      "popularity": 52.837,
+      "observed_at": "2026-12-13",
+      "popularity": 49.195,
       "source": "TMDB",
       "vote_average": 7.605,
-      "vote_count": 1697
+      "vote_count": 1699
     },
     "tv:2098": {
-      "observed_at": "2026-12-12",
-      "popularity": 68.6782,
+      "observed_at": "2026-12-13",
+      "popularity": 65.5381,
       "source": "TMDB",
       "vote_average": 8.592,
       "vote_count": 1956
     },
     "tv:209867": {
-      "observed_at": "2026-12-12",
-      "popularity": 130.5844,
+      "observed_at": "2026-12-13",
+      "popularity": 125.7995,
       "source": "TMDB",
       "vote_average": 8.8,
       "vote_count": 1053
@@ -2473,95 +2480,95 @@
       "vote_count": 172
     },
     "tv:214999": {
-      "observed_at": "2026-12-12",
-      "popularity": 10.7659,
+      "observed_at": "2026-12-13",
+      "popularity": 10.9806,
       "source": "TMDB",
       "vote_average": 8.857,
       "vote_count": 206
     },
     "tv:2190": {
-      "observed_at": "2026-12-12",
-      "popularity": 160.724,
+      "observed_at": "2026-12-13",
+      "popularity": 158.1826,
       "source": "TMDB",
-      "vote_average": 8.332,
-      "vote_count": 5324
+      "vote_average": 8.331,
+      "vote_count": 5328
     },
     "tv:219246": {
-      "observed_at": "2026-12-12",
-      "popularity": 31.8783,
+      "observed_at": "2026-12-13",
+      "popularity": 32.9895,
       "source": "TMDB",
       "vote_average": 8.809,
       "vote_count": 638
     },
     "tv:220542": {
-      "observed_at": "2026-12-12",
-      "popularity": 109.7903,
+      "observed_at": "2026-12-13",
+      "popularity": 114.293,
       "source": "TMDB",
       "vote_average": 8.7,
-      "vote_count": 729
+      "vote_count": 730
     },
     "tv:222766": {
-      "observed_at": "2026-12-12",
-      "popularity": 32.0229,
+      "observed_at": "2026-12-13",
+      "popularity": 31.8484,
       "source": "TMDB",
-      "vote_average": 8.234,
-      "vote_count": 1460
+      "vote_average": 8.235,
+      "vote_count": 1461
     },
     "tv:224372": {
-      "observed_at": "2026-12-12",
-      "popularity": 33.7727,
+      "observed_at": "2026-12-13",
+      "popularity": 33.9412,
       "source": "TMDB",
-      "vote_average": 8.4,
-      "vote_count": 1332
+      "vote_average": 8.403,
+      "vote_count": 1336
     },
     "tv:225171": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.2024,
+      "observed_at": "2026-12-13",
+      "popularity": 23.5582,
       "source": "TMDB",
-      "vote_average": 7.926,
-      "vote_count": 1266
+      "vote_average": 7.924,
+      "vote_count": 1271
     },
     "tv:2288": {
-      "observed_at": "2026-12-12",
-      "popularity": 123.074,
+      "observed_at": "2026-12-13",
+      "popularity": 126.8352,
       "source": "TMDB",
       "vote_average": 8.059,
-      "vote_count": 6322
+      "vote_count": 6324
     },
     "tv:229544": {
-      "observed_at": "2026-12-12",
-      "popularity": 9.9641,
+      "observed_at": "2026-12-13",
+      "popularity": 9.8845,
       "source": "TMDB",
       "vote_average": 8.9,
       "vote_count": 222
     },
     "tv:230923": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.2124,
+      "observed_at": "2026-12-13",
+      "popularity": 13.958,
       "source": "TMDB",
       "vote_average": 8.605,
-      "vote_count": 313
+      "vote_count": 314
     },
     "tv:231280": {
-      "observed_at": "2026-12-12",
-      "popularity": 13.3534,
+      "observed_at": "2026-12-13",
+      "popularity": 13.8277,
       "source": "TMDB",
       "vote_average": 8.642,
       "vote_count": 204
     },
     "tv:2316": {
-      "observed_at": "2026-12-12",
-      "popularity": 201.2064,
+      "observed_at": "2026-12-13",
+      "popularity": 186.4296,
       "source": "TMDB",
-      "vote_average": 8.583,
-      "vote_count": 5817
+      "vote_average": 8.584,
+      "vote_count": 5821
     },
     "tv:236235": {
-      "observed_at": "2026-12-12",
-      "popularity": 41.5671,
+      "observed_at": "2026-12-13",
+      "popularity": 42.1991,
       "source": "TMDB",
-      "vote_average": 7.9,
-      "vote_count": 1113
+      "vote_average": 7.884,
+      "vote_count": 1117
     },
     "tv:238755": {
       "observed_at": "2026-11-26",
@@ -2571,106 +2578,106 @@
       "vote_count": 8
     },
     "tv:241259": {
-      "observed_at": "2026-12-12",
-      "popularity": 12.2352,
+      "observed_at": "2026-12-13",
+      "popularity": 12.3325,
       "source": "TMDB",
       "vote_average": 7.542,
-      "vote_count": 1332
+      "vote_count": 1334
     },
     "tv:245026": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.7631,
+      "observed_at": "2026-12-13",
+      "popularity": 24.2438,
       "source": "TMDB",
       "vote_average": 8.788,
       "vote_count": 215
     },
     "tv:246": {
-      "observed_at": "2026-12-12",
-      "popularity": 37.6358,
+      "observed_at": "2026-12-13",
+      "popularity": 36.8103,
       "source": "TMDB",
-      "vote_average": 8.8,
-      "vote_count": 5287
+      "vote_average": 8.789,
+      "vote_count": 5288
     },
     "tv:247718": {
-      "observed_at": "2026-12-12",
-      "popularity": 157.4063,
+      "observed_at": "2026-12-13",
+      "popularity": 154.7949,
       "source": "TMDB",
       "vote_average": 8.678,
-      "vote_count": 1375
+      "vote_count": 1377
     },
     "tv:249042": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.7814,
+      "observed_at": "2026-12-13",
+      "popularity": 15.6876,
       "source": "TMDB",
-      "vote_average": 7.822,
-      "vote_count": 1936
+      "vote_average": 7.823,
+      "vote_count": 1939
     },
     "tv:250307": {
-      "observed_at": "2026-12-12",
-      "popularity": 68.4621,
+      "observed_at": "2026-12-13",
+      "popularity": 68.0013,
       "source": "TMDB",
-      "vote_average": 8.708,
-      "vote_count": 1121
+      "vote_average": 8.706,
+      "vote_count": 1123
     },
     "tv:259837": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.3878,
+      "observed_at": "2026-12-13",
+      "popularity": 15.1948,
       "source": "TMDB",
       "vote_average": 8.7,
       "vote_count": 304
     },
     "tv:2691": {
-      "observed_at": "2026-12-12",
-      "popularity": 128.2837,
+      "observed_at": "2026-12-13",
+      "popularity": 126.1366,
       "source": "TMDB",
       "vote_average": 7.433,
-      "vote_count": 3890
+      "vote_count": 3893
     },
     "tv:273240": {
-      "observed_at": "2026-12-12",
-      "popularity": 37.6364,
+      "observed_at": "2026-12-13",
+      "popularity": 36.4657,
       "source": "TMDB",
-      "vote_average": 8.8,
-      "vote_count": 936
+      "vote_average": 8.822,
+      "vote_count": 939
     },
     "tv:2734": {
-      "observed_at": "2026-12-12",
-      "popularity": 1894.542,
+      "observed_at": "2026-12-13",
+      "popularity": 1593.1501,
       "source": "TMDB",
-      "vote_average": 7.959,
-      "vote_count": 4445
+      "vote_average": 7.96,
+      "vote_count": 4447
     },
     "tv:276161": {
-      "observed_at": "2026-12-12",
-      "popularity": 32.017,
+      "observed_at": "2026-12-13",
+      "popularity": 33.1432,
       "source": "TMDB",
-      "vote_average": 9.346,
-      "vote_count": 1042
+      "vote_average": 9.347,
+      "vote_count": 1043
     },
     "tv:278573": {
-      "observed_at": "2026-12-12",
-      "popularity": 18.0661,
+      "observed_at": "2026-12-13",
+      "popularity": 18.9961,
       "source": "TMDB",
       "vote_average": 8.9,
       "vote_count": 249
     },
     "tv:279246": {
-      "observed_at": "2026-12-12",
-      "popularity": 39.601,
+      "observed_at": "2026-12-13",
+      "popularity": 41.1392,
       "source": "TMDB",
-      "vote_average": 8.786,
-      "vote_count": 210
+      "vote_average": 8.797,
+      "vote_count": 212
     },
     "tv:280945": {
-      "observed_at": "2026-12-12",
-      "popularity": 10.9115,
+      "observed_at": "2026-12-13",
+      "popularity": 12.5058,
       "source": "TMDB",
       "vote_average": 8.616,
       "vote_count": 277
     },
     "tv:284833": {
-      "observed_at": "2026-12-12",
-      "popularity": 20.5443,
+      "observed_at": "2026-12-13",
+      "popularity": 20.111,
       "source": "TMDB",
       "vote_average": 8.8,
       "vote_count": 220
@@ -2683,18 +2690,18 @@
       "vote_count": 146
     },
     "tv:299167": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.8072,
+      "observed_at": "2026-12-13",
+      "popularity": 27.0309,
       "source": "TMDB",
       "vote_average": 9.1,
       "vote_count": 680
     },
     "tv:301507": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.9476,
+      "observed_at": "2026-12-13",
+      "popularity": 24.0302,
       "source": "TMDB",
-      "vote_average": 8.688,
-      "vote_count": 665
+      "vote_average": 8.687,
+      "vote_count": 666
     },
     "tv:305245": {
       "observed_at": "2026-11-26",
@@ -2704,39 +2711,39 @@
       "vote_count": 9
     },
     "tv:31132": {
-      "observed_at": "2026-12-12",
-      "popularity": 153.9384,
+      "observed_at": "2026-12-13",
+      "popularity": 140.8331,
       "source": "TMDB",
       "vote_average": 8.634,
       "vote_count": 2358
     },
     "tv:312359": {
-      "observed_at": "2026-12-12",
-      "popularity": 24.9748,
+      "observed_at": "2026-12-13",
+      "popularity": 23.2266,
       "source": "TMDB",
       "vote_average": 9.6,
       "vote_count": 445
     },
     "tv:31356": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.3023,
+      "observed_at": "2026-12-13",
+      "popularity": 24.3692,
       "source": "TMDB",
       "vote_average": 8.566,
       "vote_count": 1697
     },
     "tv:31910": {
-      "observed_at": "2026-12-12",
-      "popularity": 115.2763,
+      "observed_at": "2026-12-13",
+      "popularity": 110.644,
       "source": "TMDB",
-      "vote_average": 8.5,
-      "vote_count": 8887
+      "vote_average": 8.527,
+      "vote_count": 8888
     },
     "tv:31911": {
-      "observed_at": "2026-12-12",
-      "popularity": 70.6307,
+      "observed_at": "2026-12-13",
+      "popularity": 75.403,
       "source": "TMDB",
       "vote_average": 8.718,
-      "vote_count": 2665
+      "vote_count": 2667
     },
     "tv:321777": {
       "observed_at": "2026-11-26",
@@ -2746,8 +2753,8 @@
       "vote_count": 10
     },
     "tv:322430": {
-      "observed_at": "2026-12-12",
-      "popularity": 14.5904,
+      "observed_at": "2026-12-13",
+      "popularity": 13.9489,
       "source": "TMDB",
       "vote_average": 8.781,
       "vote_count": 221
@@ -2760,109 +2767,109 @@
       "vote_count": 9
     },
     "tv:34524": {
-      "observed_at": "2026-12-12",
-      "popularity": 64.9074,
+      "observed_at": "2026-12-13",
+      "popularity": 65.4819,
       "source": "TMDB",
       "vote_average": 8.438,
       "vote_count": 4852
     },
     "tv:3498": {
-      "observed_at": "2026-12-12",
-      "popularity": 47.3699,
+      "observed_at": "2026-12-13",
+      "popularity": 45.9088,
       "source": "TMDB",
-      "vote_average": 8.612,
-      "vote_count": 1228
+      "vote_average": 8.613,
+      "vote_count": 1231
     },
     "tv:35610": {
-      "observed_at": "2026-12-12",
-      "popularity": 56.0135,
+      "observed_at": "2026-12-13",
+      "popularity": 52.4395,
       "source": "TMDB",
       "vote_average": 8.6,
       "vote_count": 2127
     },
     "tv:35790": {
-      "observed_at": "2026-12-12",
-      "popularity": 43.8147,
+      "observed_at": "2026-12-13",
+      "popularity": 41.5125,
       "source": "TMDB",
       "vote_average": 8.613,
       "vote_count": 826
     },
     "tv:36189": {
-      "observed_at": "2026-12-12",
-      "popularity": 15.3591,
+      "observed_at": "2026-12-13",
+      "popularity": 15.2277,
       "source": "TMDB",
       "vote_average": 8.583,
       "vote_count": 259
     },
     "tv:37680": {
-      "observed_at": "2026-12-12",
-      "popularity": 121.4276,
+      "observed_at": "2026-12-13",
+      "popularity": 118.706,
       "source": "TMDB",
       "vote_average": 8.221,
-      "vote_count": 6086
+      "vote_count": 6090
     },
     "tv:37854": {
-      "observed_at": "2026-12-12",
-      "popularity": 88.4146,
+      "observed_at": "2026-12-13",
+      "popularity": 83.5268,
       "source": "TMDB",
       "vote_average": 8.8,
-      "vote_count": 5688
+      "vote_count": 5689
     },
     "tv:3854": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.4283,
+      "observed_at": "2026-12-13",
+      "popularity": 23.6527,
       "source": "TMDB",
       "vote_average": 8.622,
       "vote_count": 962
     },
     "tv:40075": {
-      "observed_at": "2026-12-12",
-      "popularity": 67.2062,
+      "observed_at": "2026-12-13",
+      "popularity": 69.6443,
       "source": "TMDB",
-      "vote_average": 8.624,
-      "vote_count": 3687
+      "vote_average": 8.625,
+      "vote_count": 3689
     },
     "tv:4057": {
-      "observed_at": "2026-12-12",
-      "popularity": 234.3273,
+      "observed_at": "2026-12-13",
+      "popularity": 230.2427,
       "source": "TMDB",
-      "vote_average": 8.3,
-      "vote_count": 4248
+      "vote_average": 8.295,
+      "vote_count": 4249
     },
     "tv:42009": {
-      "observed_at": "2026-12-12",
-      "popularity": 71.5626,
+      "observed_at": "2026-12-13",
+      "popularity": 72.2931,
       "source": "TMDB",
       "vote_average": 8.294,
-      "vote_count": 6786
+      "vote_count": 6791
     },
     "tv:42573": {
-      "observed_at": "2026-12-12",
-      "popularity": 43.4194,
+      "observed_at": "2026-12-13",
+      "popularity": 39.6275,
       "source": "TMDB",
       "vote_average": 8.7,
       "vote_count": 999
     },
     "tv:42705": {
-      "observed_at": "2026-12-12",
-      "popularity": 65.7908,
+      "observed_at": "2026-12-13",
+      "popularity": 62.3939,
       "source": "TMDB",
       "vote_average": 8.678,
       "vote_count": 1253
     },
     "tv:44217": {
-      "observed_at": "2026-12-12",
-      "popularity": 104.8297,
+      "observed_at": "2026-12-13",
+      "popularity": 105.099,
       "source": "TMDB",
-      "vote_average": 8.104,
-      "vote_count": 8078
+      "vote_average": 8.1,
+      "vote_count": 8082
     },
     "tv:456": {
-      "observed_at": "2026-12-12",
-      "popularity": 589.2782,
+      "observed_at": "2026-12-13",
+      "popularity": 532.5973,
       "source": "TMDB",
       "vote_average": 8.031,
-      "vote_count": 11242
+      "vote_count": 11244
     },
     "tv:45790": {
       "observed_at": "2026-12-06",
@@ -2872,78 +2879,78 @@
       "vote_count": 1725
     },
     "tv:4604": {
-      "observed_at": "2026-12-12",
-      "popularity": 155.4519,
+      "observed_at": "2026-12-13",
+      "popularity": 159.6974,
       "source": "TMDB",
       "vote_average": 8.183,
-      "vote_count": 4708
+      "vote_count": 4709
     },
     "tv:4607": {
-      "observed_at": "2026-12-12",
-      "popularity": 145.6101,
+      "observed_at": "2026-12-13",
+      "popularity": 143.0676,
       "source": "TMDB",
-      "vote_average": 7.959,
-      "vote_count": 5532
+      "vote_average": 7.958,
+      "vote_count": 5535
     },
     "tv:4613": {
-      "observed_at": "2026-12-12",
-      "popularity": 37.8526,
+      "observed_at": "2026-12-13",
+      "popularity": 38.7078,
       "source": "TMDB",
       "vote_average": 8.619,
-      "vote_count": 4540
+      "vote_count": 4542
     },
     "tv:46260": {
-      "observed_at": "2026-12-12",
-      "popularity": 108.6714,
+      "observed_at": "2026-12-13",
+      "popularity": 112.0082,
       "source": "TMDB",
       "vote_average": 8.359,
-      "vote_count": 6218
+      "vote_count": 6219
     },
     "tv:46298": {
-      "observed_at": "2026-12-12",
-      "popularity": 190.2114,
+      "observed_at": "2026-12-13",
+      "popularity": 165.072,
       "source": "TMDB",
       "vote_average": 8.664,
-      "vote_count": 2289
+      "vote_count": 2290
     },
     "tv:46331": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.6582,
+      "observed_at": "2026-12-13",
+      "popularity": 29.1347,
       "source": "TMDB",
       "vote_average": 7.118,
-      "vote_count": 4009
+      "vote_count": 4010
     },
     "tv:46648": {
-      "observed_at": "2026-12-12",
-      "popularity": 64.4073,
+      "observed_at": "2026-12-13",
+      "popularity": 65.2346,
       "source": "TMDB",
       "vote_average": 8.3,
-      "vote_count": 4550
+      "vote_count": 4553
     },
     "tv:46896": {
-      "observed_at": "2026-12-12",
-      "popularity": 52.0007,
+      "observed_at": "2026-12-13",
+      "popularity": 52.9708,
       "source": "TMDB",
       "vote_average": 8.581,
       "vote_count": 3711
     },
     "tv:48866": {
-      "observed_at": "2026-12-12",
-      "popularity": 81.2098,
+      "observed_at": "2026-12-13",
+      "popularity": 81.8609,
       "source": "TMDB",
-      "vote_average": 7.874,
-      "vote_count": 8919
+      "vote_average": 7.875,
+      "vote_count": 8921
     },
     "tv:48891": {
-      "observed_at": "2026-12-12",
-      "popularity": 103.6101,
+      "observed_at": "2026-12-13",
+      "popularity": 100.3935,
       "source": "TMDB",
-      "vote_average": 8.2,
-      "vote_count": 4301
+      "vote_average": 8.205,
+      "vote_count": 4305
     },
     "tv:52814": {
-      "observed_at": "2026-12-12",
-      "popularity": 35.9919,
+      "observed_at": "2026-12-13",
+      "popularity": 36.6875,
       "source": "TMDB",
       "vote_average": 8.2,
       "vote_count": 3347
@@ -2956,81 +2963,81 @@
       "vote_count": 1602
     },
     "tv:57706": {
-      "observed_at": "2026-12-12",
-      "popularity": 104.3029,
+      "observed_at": "2026-12-13",
+      "popularity": 109.6796,
       "source": "TMDB",
-      "vote_average": 8.621,
+      "vote_average": 8.6,
       "vote_count": 1563
     },
     "tv:5920": {
-      "observed_at": "2026-12-12",
-      "popularity": 274.5524,
+      "observed_at": "2026-12-13",
+      "popularity": 273.8727,
       "source": "TMDB",
       "vote_average": 8.423,
-      "vote_count": 5096
+      "vote_count": 5098
     },
     "tv:60059": {
-      "observed_at": "2026-12-12",
-      "popularity": 87.8554,
+      "observed_at": "2026-12-13",
+      "popularity": 88.753,
       "source": "TMDB",
-      "vote_average": 8.715,
-      "vote_count": 7182
+      "vote_average": 8.716,
+      "vote_count": 7187
     },
     "tv:60574": {
-      "observed_at": "2026-12-12",
-      "popularity": 69.5669,
+      "observed_at": "2026-12-13",
+      "popularity": 71.335,
       "source": "TMDB",
       "vote_average": 8.521,
-      "vote_count": 11625
+      "vote_count": 11630
     },
     "tv:60625": {
-      "observed_at": "2026-12-12",
-      "popularity": 154.9613,
+      "observed_at": "2026-12-13",
+      "popularity": 157.8664,
       "source": "TMDB",
       "vote_average": 8.677,
-      "vote_count": 11671
+      "vote_count": 11673
     },
     "tv:60708": {
-      "observed_at": "2026-12-12",
-      "popularity": 85.5744,
+      "observed_at": "2026-12-13",
+      "popularity": 85.6882,
       "source": "TMDB",
-      "vote_average": 7.6,
-      "vote_count": 3875
+      "vote_average": 7.596,
+      "vote_count": 3877
     },
     "tv:60735": {
-      "observed_at": "2026-12-12",
-      "popularity": 146.4148,
+      "observed_at": "2026-12-13",
+      "popularity": 145.7586,
       "source": "TMDB",
       "vote_average": 7.735,
-      "vote_count": 11906
+      "vote_count": 11908
     },
     "tv:60797": {
-      "observed_at": "2026-12-12",
-      "popularity": 65.9257,
+      "observed_at": "2026-12-13",
+      "popularity": 63.1408,
       "source": "TMDB",
       "vote_average": 8.19,
       "vote_count": 4223
     },
     "tv:60863": {
-      "observed_at": "2026-12-12",
-      "popularity": 80.6556,
+      "observed_at": "2026-12-13",
+      "popularity": 77.8224,
       "source": "TMDB",
-      "vote_average": 8.6,
-      "vote_count": 1578
+      "vote_average": 8.609,
+      "vote_count": 1579
     },
     "tv:615": {
-      "observed_at": "2026-12-12",
-      "popularity": 102.47,
+      "observed_at": "2026-12-13",
+      "popularity": 98.3184,
       "source": "TMDB",
-      "vote_average": 8.4,
-      "vote_count": 4025
+      "vote_average": 8.359,
+      "vote_count": 4026
     },
     "tv:61617": {
-      "observed_at": "2026-12-12",
-      "popularity": 18.0004,
+      "observed_at": "2026-12-13",
+      "popularity": 18.1005,
       "source": "TMDB",
-      "vote_average": 8.567,
-      "vote_count": 1877
+      "vote_average": 8.568,
+      "vote_count": 1879
     },
     "tv:61864": {
       "observed_at": "2026-12-04",
@@ -3040,11 +3047,11 @@
       "vote_count": 282
     },
     "tv:61889": {
-      "observed_at": "2026-12-12",
-      "popularity": 48.5691,
+      "observed_at": "2026-12-13",
+      "popularity": 47.5807,
       "source": "TMDB",
-      "vote_average": 8.171,
-      "vote_count": 5562
+      "vote_average": 8.172,
+      "vote_count": 5564
     },
     "tv:62046": {
       "observed_at": "2026-12-02",
@@ -3061,80 +3068,80 @@
       "vote_count": 1834
     },
     "tv:62286": {
-      "observed_at": "2026-12-12",
-      "popularity": 66.7706,
+      "observed_at": "2026-12-13",
+      "popularity": 63.3645,
       "source": "TMDB",
       "vote_average": 7.598,
       "vote_count": 5285
     },
     "tv:62560": {
-      "observed_at": "2026-12-12",
-      "popularity": 60.2653,
+      "observed_at": "2026-12-13",
+      "popularity": 61.5253,
       "source": "TMDB",
       "vote_average": 8.264,
-      "vote_count": 5765
+      "vote_count": 5769
     },
     "tv:62688": {
-      "observed_at": "2026-12-12",
-      "popularity": 62.3585,
+      "observed_at": "2026-12-13",
+      "popularity": 61.6787,
       "source": "TMDB",
       "vote_average": 7.251,
       "vote_count": 4514
     },
     "tv:63174": {
-      "observed_at": "2026-12-12",
-      "popularity": 95.9632,
+      "observed_at": "2026-12-13",
+      "popularity": 95.3972,
       "source": "TMDB",
       "vote_average": 8.425,
-      "vote_count": 15840
+      "vote_count": 15842
     },
     "tv:63247": {
-      "observed_at": "2026-12-12",
-      "popularity": 84.6902,
+      "observed_at": "2026-12-13",
+      "popularity": 84.241,
       "source": "TMDB",
       "vote_average": 8.009,
-      "vote_count": 6548
+      "vote_count": 6553
     },
     "tv:65334": {
-      "observed_at": "2026-12-12",
-      "popularity": 142.4513,
+      "observed_at": "2026-12-13",
+      "popularity": 145.9378,
       "source": "TMDB",
       "vote_average": 8.1,
       "vote_count": 4733
     },
     "tv:65930": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.4412,
+      "observed_at": "2026-12-13",
+      "popularity": 30.2955,
       "source": "TMDB",
       "vote_average": 8.595,
       "vote_count": 5451
     },
     "tv:66732": {
-      "observed_at": "2026-12-12",
-      "popularity": 502.0022,
+      "observed_at": "2026-12-13",
+      "popularity": 435.8546,
       "source": "TMDB",
       "vote_average": 8.536,
-      "vote_count": 22284
+      "vote_count": 22291
     },
     "tv:66788": {
-      "observed_at": "2026-12-12",
-      "popularity": 46.7792,
+      "observed_at": "2026-12-13",
+      "popularity": 45.6859,
       "source": "TMDB",
       "vote_average": 7.518,
-      "vote_count": 4737
+      "vote_count": 4740
     },
     "tv:67915": {
-      "observed_at": "2026-12-12",
-      "popularity": 25.7112,
+      "observed_at": "2026-12-13",
+      "popularity": 24.9142,
       "source": "TMDB",
       "vote_average": 8.619,
       "vote_count": 3157
     },
     "tv:69050": {
-      "observed_at": "2026-12-12",
-      "popularity": 78.2891,
+      "observed_at": "2026-12-13",
+      "popularity": 78.6787,
       "source": "TMDB",
-      "vote_average": 8.389,
+      "vote_average": 8.4,
       "vote_count": 13843
     },
     "tv:69581": {
@@ -3145,39 +3152,39 @@
       "vote_count": 214
     },
     "tv:70523": {
-      "observed_at": "2026-12-12",
-      "popularity": 50.2158,
+      "observed_at": "2026-12-13",
+      "popularity": 52.2264,
       "source": "TMDB",
-      "vote_average": 8.428,
-      "vote_count": 8059
+      "vote_average": 8.4,
+      "vote_count": 8063
     },
     "tv:70785": {
-      "observed_at": "2026-12-12",
-      "popularity": 29.5462,
+      "observed_at": "2026-12-13",
+      "popularity": 29.1093,
       "source": "TMDB",
-      "vote_average": 8.649,
-      "vote_count": 5044
+      "vote_average": 8.65,
+      "vote_count": 5046
     },
     "tv:71446": {
-      "observed_at": "2026-12-12",
-      "popularity": 33.6514,
+      "observed_at": "2026-12-13",
+      "popularity": 33.525,
       "source": "TMDB",
       "vote_average": 8.228,
-      "vote_count": 19859
+      "vote_count": 19861
     },
     "tv:71712": {
-      "observed_at": "2026-12-12",
-      "popularity": 111.9797,
+      "observed_at": "2026-12-13",
+      "popularity": 112.1914,
       "source": "TMDB",
       "vote_average": 8.449,
-      "vote_count": 13011
+      "vote_count": 13012
     },
     "tv:71912": {
-      "observed_at": "2026-12-12",
-      "popularity": 77.0017,
+      "observed_at": "2026-12-13",
+      "popularity": 72.6865,
       "source": "TMDB",
       "vote_average": 7.872,
-      "vote_count": 7081
+      "vote_count": 7085
     },
     "tv:72844": {
       "observed_at": "2026-11-28",
@@ -3187,39 +3194,39 @@
       "vote_count": 2936
     },
     "tv:75006": {
-      "observed_at": "2026-12-12",
-      "popularity": 43.7806,
+      "observed_at": "2026-12-13",
+      "popularity": 42.2096,
       "source": "TMDB",
       "vote_average": 8.441,
-      "vote_count": 10252
+      "vote_count": 10254
     },
     "tv:76479": {
-      "observed_at": "2026-12-12",
-      "popularity": 109.0554,
+      "observed_at": "2026-12-13",
+      "popularity": 107.3966,
       "source": "TMDB",
       "vote_average": 8.419,
-      "vote_count": 13772
+      "vote_count": 13778
     },
     "tv:76669": {
-      "observed_at": "2026-12-12",
-      "popularity": 42.8752,
+      "observed_at": "2026-12-13",
+      "popularity": 44.2799,
       "source": "TMDB",
       "vote_average": 7.999,
       "vote_count": 9455
     },
     "tv:77169": {
-      "observed_at": "2026-12-12",
-      "popularity": 50.0551,
+      "observed_at": "2026-12-13",
+      "popularity": 52.5552,
       "source": "TMDB",
-      "vote_average": 8.191,
-      "vote_count": 7085
+      "vote_average": 8.19,
+      "vote_count": 7086
     },
     "tv:78191": {
-      "observed_at": "2026-12-12",
-      "popularity": 55.872,
+      "observed_at": "2026-12-13",
+      "popularity": 56.2636,
       "source": "TMDB",
-      "vote_average": 8.0,
-      "vote_count": 4213
+      "vote_average": 7.986,
+      "vote_count": 4215
     },
     "tv:79240": {
       "observed_at": "2026-12-11",
@@ -3243,151 +3250,151 @@
       "vote_count": 5
     },
     "tv:81356": {
-      "observed_at": "2026-12-12",
-      "popularity": 45.505,
+      "observed_at": "2026-12-13",
+      "popularity": 47.5758,
       "source": "TMDB",
-      "vote_average": 8.185,
-      "vote_count": 8118
+      "vote_average": 8.184,
+      "vote_count": 8122
     },
     "tv:82452": {
-      "observed_at": "2026-12-12",
-      "popularity": 34.5077,
+      "observed_at": "2026-12-13",
+      "popularity": 34.8748,
       "source": "TMDB",
-      "vote_average": 7.8,
-      "vote_count": 1425
+      "vote_average": 7.76,
+      "vote_count": 1426
     },
     "tv:82728": {
-      "observed_at": "2026-12-12",
-      "popularity": 70.1908,
+      "observed_at": "2026-12-13",
+      "popularity": 72.3726,
       "source": "TMDB",
-      "vote_average": 8.6,
+      "vote_average": 8.582,
       "vote_count": 771
     },
     "tv:82856": {
-      "observed_at": "2026-12-12",
-      "popularity": 57.201,
+      "observed_at": "2026-12-13",
+      "popularity": 59.4972,
       "source": "TMDB",
       "vote_average": 8.395,
-      "vote_count": 11456
+      "vote_count": 11460
     },
     "tv:82883": {
-      "observed_at": "2026-12-12",
-      "popularity": 10.7234,
+      "observed_at": "2026-12-13",
+      "popularity": 10.7633,
       "source": "TMDB",
       "vote_average": 7.562,
       "vote_count": 5226
     },
     "tv:83659": {
-      "observed_at": "2026-12-12",
-      "popularity": 17.9454,
+      "observed_at": "2026-12-13",
+      "popularity": 16.8476,
       "source": "TMDB",
       "vote_average": 7.418,
       "vote_count": 1116
     },
     "tv:83867": {
-      "observed_at": "2026-12-12",
-      "popularity": 44.9288,
+      "observed_at": "2026-12-13",
+      "popularity": 45.5991,
       "source": "TMDB",
-      "vote_average": 8.3,
-      "vote_count": 2373
+      "vote_average": 8.317,
+      "vote_count": 2376
     },
     "tv:84773": {
-      "observed_at": "2026-12-12",
-      "popularity": 144.5067,
+      "observed_at": "2026-12-13",
+      "popularity": 140.084,
       "source": "TMDB",
-      "vote_average": 7.223,
-      "vote_count": 4225
+      "vote_average": 7.222,
+      "vote_count": 4229
     },
     "tv:84958": {
-      "observed_at": "2026-12-12",
-      "popularity": 88.9356,
+      "observed_at": "2026-12-13",
+      "popularity": 96.0187,
       "source": "TMDB",
       "vote_average": 8.183,
-      "vote_count": 12988
+      "vote_count": 12994
     },
     "tv:85077": {
-      "observed_at": "2026-12-12",
-      "popularity": 112.6372,
+      "observed_at": "2026-12-13",
+      "popularity": 108.997,
       "source": "TMDB",
       "vote_average": 8.9,
       "vote_count": 1111
     },
     "tv:85271": {
-      "observed_at": "2026-12-12",
-      "popularity": 33.633,
+      "observed_at": "2026-12-13",
+      "popularity": 34.4724,
       "source": "TMDB",
-      "vote_average": 8.177,
-      "vote_count": 13112
+      "vote_average": 8.2,
+      "vote_count": 13115
     },
     "tv:85349": {
-      "observed_at": "2026-12-12",
-      "popularity": 40.5218,
+      "observed_at": "2026-12-13",
+      "popularity": 39.3897,
       "source": "TMDB",
       "vote_average": 8.59,
       "vote_count": 378
     },
     "tv:85552": {
-      "observed_at": "2026-12-12",
-      "popularity": 60.2977,
+      "observed_at": "2026-12-13",
+      "popularity": 60.5588,
       "source": "TMDB",
-      "vote_average": 8.266,
-      "vote_count": 11200
+      "vote_average": 8.3,
+      "vote_count": 11202
     },
     "tv:86831": {
-      "observed_at": "2026-12-12",
-      "popularity": 48.304,
+      "observed_at": "2026-12-13",
+      "popularity": 46.5042,
       "source": "TMDB",
       "vote_average": 8.197,
-      "vote_count": 4299
+      "vote_count": 4302
     },
     "tv:87108": {
-      "observed_at": "2026-12-12",
-      "popularity": 39.4593,
+      "observed_at": "2026-12-13",
+      "popularity": 40.7501,
       "source": "TMDB",
       "vote_average": 8.734,
-      "vote_count": 8657
+      "vote_count": 8662
     },
     "tv:87739": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.704,
+      "observed_at": "2026-12-13",
+      "popularity": 24.0776,
       "source": "TMDB",
       "vote_average": 8.423,
-      "vote_count": 5987
+      "vote_count": 5990
     },
     "tv:88329": {
-      "observed_at": "2026-12-12",
-      "popularity": 33.1763,
+      "observed_at": "2026-12-13",
+      "popularity": 33.4809,
       "source": "TMDB",
-      "vote_average": 7.762,
-      "vote_count": 3956
+      "vote_average": 7.8,
+      "vote_count": 3958
     },
     "tv:88396": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.3614,
+      "observed_at": "2026-12-13",
+      "popularity": 28.9605,
       "source": "TMDB",
       "vote_average": 7.577,
-      "vote_count": 9123
+      "vote_count": 9127
     },
     "tv:890": {
-      "observed_at": "2026-12-12",
-      "popularity": 43.4423,
+      "observed_at": "2026-12-13",
+      "popularity": 43.1924,
       "source": "TMDB",
-      "vote_average": 8.558,
-      "vote_count": 2229
+      "vote_average": 8.6,
+      "vote_count": 2230
     },
     "tv:90462": {
-      "observed_at": "2026-12-12",
-      "popularity": 28.0123,
+      "observed_at": "2026-12-13",
+      "popularity": 28.7901,
       "source": "TMDB",
       "vote_average": 7.809,
-      "vote_count": 4247
+      "vote_count": 4248
     },
     "tv:90669": {
-      "observed_at": "2026-12-12",
-      "popularity": 10.6414,
+      "observed_at": "2026-12-13",
+      "popularity": 10.8505,
       "source": "TMDB",
-      "vote_average": 7.446,
-      "vote_count": 1652
+      "vote_average": 7.444,
+      "vote_count": 1654
     },
     "tv:90702": {
       "observed_at": "2026-12-02",
@@ -3397,39 +3404,39 @@
       "vote_count": 100
     },
     "tv:90802": {
-      "observed_at": "2026-12-12",
-      "popularity": 31.9405,
+      "observed_at": "2026-12-13",
+      "popularity": 32.6401,
       "source": "TMDB",
-      "vote_average": 7.827,
-      "vote_count": 2832
+      "vote_average": 7.826,
+      "vote_count": 2834
     },
     "tv:91363": {
-      "observed_at": "2026-12-12",
-      "popularity": 56.7265,
+      "observed_at": "2026-12-13",
+      "popularity": 55.289,
       "source": "TMDB",
       "vote_average": 8.017,
-      "vote_count": 4797
+      "vote_count": 4799
     },
     "tv:92685": {
-      "observed_at": "2026-12-12",
-      "popularity": 37.9038,
+      "observed_at": "2026-12-13",
+      "popularity": 37.1979,
       "source": "TMDB",
       "vote_average": 8.677,
       "vote_count": 1869
     },
     "tv:92749": {
-      "observed_at": "2026-12-12",
-      "popularity": 30.6062,
+      "observed_at": "2026-12-13",
+      "popularity": 29.9804,
       "source": "TMDB",
-      "vote_average": 7.631,
-      "vote_count": 3843
+      "vote_average": 7.6,
+      "vote_count": 3845
     },
     "tv:92830": {
-      "observed_at": "2026-12-12",
-      "popularity": 18.8449,
+      "observed_at": "2026-12-13",
+      "popularity": 18.5936,
       "source": "TMDB",
-      "vote_average": 6.996,
-      "vote_count": 2453
+      "vote_average": 6.995,
+      "vote_count": 2454
     },
     "tv:92916": {
       "observed_at": "2026-12-06",
@@ -3439,67 +3446,67 @@
       "vote_count": 616
     },
     "tv:93405": {
-      "observed_at": "2026-12-12",
-      "popularity": 66.7902,
+      "observed_at": "2026-12-13",
+      "popularity": 69.9918,
       "source": "TMDB",
       "vote_average": 7.849,
-      "vote_count": 18022
+      "vote_count": 18027
     },
     "tv:94605": {
-      "observed_at": "2026-12-12",
-      "popularity": 50.3299,
+      "observed_at": "2026-12-13",
+      "popularity": 49.4464,
       "source": "TMDB",
-      "vote_average": 8.7,
-      "vote_count": 6382
+      "vote_average": 8.746,
+      "vote_count": 6387
     },
     "tv:94954": {
-      "observed_at": "2026-12-12",
-      "popularity": 112.6796,
+      "observed_at": "2026-12-13",
+      "popularity": 84.5857,
       "source": "TMDB",
       "vote_average": 8.5,
       "vote_count": 1686
     },
     "tv:94997": {
-      "observed_at": "2026-12-12",
-      "popularity": 80.5243,
+      "observed_at": "2026-12-13",
+      "popularity": 82.4225,
       "source": "TMDB",
-      "vote_average": 8.371,
-      "vote_count": 7383
+      "vote_average": 8.37,
+      "vote_count": 7387
     },
     "tv:95396": {
-      "observed_at": "2026-12-12",
-      "popularity": 54.8735,
+      "observed_at": "2026-12-13",
+      "popularity": 56.5615,
       "source": "TMDB",
-      "vote_average": 8.387,
-      "vote_count": 3204
+      "vote_average": 8.385,
+      "vote_count": 3209
     },
     "tv:95403": {
-      "observed_at": "2026-12-12",
-      "popularity": 16.9856,
+      "observed_at": "2026-12-13",
+      "popularity": 17.395,
       "source": "TMDB",
       "vote_average": 7.637,
       "vote_count": 1436
     },
     "tv:95479": {
-      "observed_at": "2026-12-12",
-      "popularity": 119.7089,
+      "observed_at": "2026-12-13",
+      "popularity": 126.2374,
       "source": "TMDB",
-      "vote_average": 8.573,
+      "vote_average": 8.6,
       "vote_count": 4771
     },
     "tv:95480": {
-      "observed_at": "2026-12-12",
-      "popularity": 119.0489,
+      "observed_at": "2026-12-13",
+      "popularity": 91.2485,
       "source": "TMDB",
-      "vote_average": 8.093,
-      "vote_count": 1190
+      "vote_average": 8.094,
+      "vote_count": 1191
     },
     "tv:95557": {
-      "observed_at": "2026-12-12",
-      "popularity": 70.8343,
+      "observed_at": "2026-12-13",
+      "popularity": 68.5857,
       "source": "TMDB",
-      "vote_average": 8.6,
-      "vote_count": 6206
+      "vote_average": 8.62,
+      "vote_count": 6207
     },
     "tv:95612": {
       "observed_at": "2026-11-26",
@@ -3516,8 +3523,8 @@
       "vote_count": 12
     },
     "tv:99966": {
-      "observed_at": "2026-12-12",
-      "popularity": 23.9946,
+      "observed_at": "2026-12-13",
+      "popularity": 23.4203,
       "source": "TMDB",
       "vote_average": 8.3,
       "vote_count": 4539
