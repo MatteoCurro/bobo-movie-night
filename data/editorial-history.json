@@ -251,6 +251,90 @@
         "tv:84773"
       ],
       "week": "2026-W50"
+    },
+    {
+      "ids": [
+        "movie:687163",
+        "movie:969681",
+        "tv:125988",
+        "tv:126308",
+        "tv:124834",
+        "movie:414906",
+        "tv:94954",
+        "tv:83867",
+        "movie:1419406",
+        "tv:200875",
+        "movie:378064",
+        "movie:508965",
+        "movie:10494",
+        "movie:13398",
+        "movie:466420",
+        "movie:866398",
+        "movie:1022256",
+        "movie:838240",
+        "movie:664280",
+        "movie:13151",
+        "movie:396194",
+        "movie:11661",
+        "tv:76669",
+        "tv:61889",
+        "tv:93405",
+        "tv:60625",
+        "tv:1413",
+        "tv:31132",
+        "tv:48891",
+        "tv:66732",
+        "tv:86831",
+        "tv:87108",
+        "tv:60797",
+        "tv:63247",
+        "movie:129",
+        "tv:1429",
+        "movie:372058",
+        "tv:37854",
+        "tv:31910",
+        "movie:4935",
+        "tv:65930",
+        "tv:13916",
+        "movie:128",
+        "tv:95479",
+        "movie:1311031",
+        "tv:46260",
+        "tv:312359",
+        "tv:12971",
+        "tv:1396",
+        "tv:2004",
+        "tv:5920",
+        "movie:278",
+        "movie:346",
+        "tv:2190",
+        "tv:1405",
+        "movie:238",
+        "movie:634649",
+        "tv:456",
+        "tv:1438",
+        "movie:671",
+        "movie:1091",
+        "movie:597",
+        "movie:2062",
+        "movie:210577",
+        "movie:585",
+        "movie:155",
+        "movie:22",
+        "movie:12",
+        "movie:424",
+        "movie:49026",
+        "movie:674",
+        "movie:157336",
+        "movie:1339713",
+        "tv:124364",
+        "movie:1368337",
+        "tv:153312",
+        "movie:1765072",
+        "tv:84773",
+        "movie:791523"
+      ],
+      "week": "2026-W51"
     }
   ],
   "schema": 1,
@@ -292,7 +376,7 @@
         "hidden"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -303,7 +387,7 @@
         "hidden"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -347,6 +431,17 @@
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-06",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:1091": {
+      "categories": [
+        "classics"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -430,7 +525,7 @@
         "hidden"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -453,6 +548,17 @@
       ],
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-29",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:12": {
+      "categories": [
+        "classics"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -540,7 +646,7 @@
         "anime"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -551,7 +657,7 @@
         "anime"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -585,7 +691,7 @@
         "anime"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -596,7 +702,7 @@
         "hidden"
       ],
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -608,7 +714,7 @@
         "new"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count",
@@ -620,7 +726,7 @@
         "hidden"
       ],
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -632,7 +738,7 @@
         "week"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -666,6 +772,17 @@
       ],
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-13",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:1419406": {
+      "categories": [
+        "week"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -708,7 +825,7 @@
         "cinephiles"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -730,7 +847,7 @@
         "cinephiles"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -773,7 +890,7 @@
         "new"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -802,6 +919,17 @@
         "tmdb-vote-count"
       ]
     },
+    "movie:2062": {
+      "categories": [
+        "classics"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "movie:207": {
       "categories": [
         "classics"
@@ -823,13 +951,35 @@
         "bobo-editorial"
       ]
     },
+    "movie:210577": {
+      "categories": [
+        "classics"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:22": {
+      "categories": [
+        "classics"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "movie:238": {
       "categories": [
         "classics",
         "cinephiles"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -908,7 +1058,7 @@
         "cinephiles"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "streaming-observation",
         "bobo-editorial",
@@ -981,6 +1131,17 @@
         "bobo-editorial"
       ]
     },
+    "movie:346": {
+      "categories": [
+        "cinephiles"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "movie:346698": {
       "categories": [
         "new"
@@ -1043,7 +1204,7 @@
         "anime"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1054,7 +1215,7 @@
         "hidden"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1076,7 +1237,18 @@
         "hidden"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:414906": {
+      "categories": [
+        "week"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1100,7 +1272,7 @@
         "cinephiles"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1133,7 +1305,7 @@
         "hidden"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1150,12 +1322,23 @@
         "tmdb-vote-count"
       ]
     },
+    "movie:49026": {
+      "categories": [
+        "classics"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "movie:4935": {
       "categories": [
         "anime"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1190,7 +1373,7 @@
         "hidden"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1262,6 +1445,28 @@
         "tmdb-vote-count"
       ]
     },
+    "movie:585": {
+      "categories": [
+        "classics"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:597": {
+      "categories": [
+        "classics"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "movie:598": {
       "categories": [
         "classics"
@@ -1307,6 +1512,17 @@
         "tmdb-vote-count"
       ]
     },
+    "movie:634649": {
+      "categories": [
+        "cinephiles"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "movie:637": {
       "categories": [
         "classics"
@@ -1323,7 +1539,7 @@
         "hidden"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1331,10 +1547,11 @@
     },
     "movie:671": {
       "categories": [
-        "classics"
+        "classics",
+        "cinephiles"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1346,6 +1563,17 @@
       ],
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-13",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:674": {
+      "categories": [
+        "classics"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1367,7 +1595,7 @@
         "week"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count",
@@ -1490,7 +1718,7 @@
         "new"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -1513,7 +1741,7 @@
         "hidden"
       ],
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1546,7 +1774,7 @@
         "hidden"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1647,7 +1875,7 @@
         "week"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -1770,7 +1998,7 @@
         "new"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "streaming-observation",
         "bobo-editorial",
@@ -1778,12 +2006,34 @@
         "tmdb-trending"
       ]
     },
+    "tv:124834": {
+      "categories": [
+        "week"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "tv:125988": {
+      "categories": [
+        "week"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "tv:126308": {
       "categories": [
         "week"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1805,7 +2055,7 @@
         "anime"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1848,7 +2098,7 @@
         "anime"
       ],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1859,7 +2109,7 @@
         "cinephiles"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1899,12 +2149,34 @@
         "tmdb-vote-count"
       ]
     },
+    "tv:1405": {
+      "categories": [
+        "cinephiles"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "tv:1408": {
       "categories": [
         "cinephiles"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-06",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "tv:1413": {
+      "categories": [
+        "mini"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1927,7 +2199,18 @@
         "anime"
       ],
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "tv:1438": {
+      "categories": [
+        "cinephiles"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -1938,7 +2221,7 @@
         "new"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -2036,6 +2319,28 @@
         "tmdb-vote-count"
       ]
     },
+    "tv:2004": {
+      "categories": [
+        "cinephiles"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "tv:200875": {
+      "categories": [
+        "week"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "tv:209867": {
       "categories": [
         "anime"
@@ -2073,7 +2378,7 @@
         "cinephiles"
       ],
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-14",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -2341,14 +2646,27 @@
         "bobo-editorial"
       ]
     },
-    "tv:312359": {
+    "tv:31132": {
       "categories": [
         "mini"
       ],
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
-        "bobo-editorial"
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "tv:312359": {
+      "categories": [
+        "mini",
+        "anime"
+      ],
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
       ]
     },
     "tv:31910": {
@@ -2356,7 +2674,7 @@
         "anime"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -2432,7 +2750,7 @@
         "anime"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -2500,7 +2818,7 @@
         "cinephiles"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-14",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -2534,7 +2852,7 @@
         "anime"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -2573,6 +2891,17 @@
         "tmdb-vote-count"
       ]
     },
+    "tv:48891": {
+      "categories": [
+        "mini"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "tv:52814": {
       "categories": [
         "week"
@@ -2590,6 +2919,17 @@
       ],
       "first_seen": "2026-11-26",
       "last_seen": "2026-12-06",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "tv:5920": {
+      "categories": [
+        "cinephiles"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -2623,11 +2963,22 @@
         "mini"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count",
         "streaming-observation"
+      ]
+    },
+    "tv:60797": {
+      "categories": [
+        "mini"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
       ]
     },
     "tv:60863": {
@@ -2636,6 +2987,17 @@
       ],
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-06",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "tv:61889": {
+      "categories": [
+        "mini"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -2663,12 +3025,24 @@
         "tmdb-vote-count"
       ]
     },
-    "tv:65930": {
+    "tv:63247": {
       "categories": [
         "mini"
       ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "tv:65930": {
+      "categories": [
+        "mini",
+        "anime"
+      ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -2679,7 +3053,7 @@
         "mini"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -2778,7 +3152,7 @@
         "mini"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -2817,12 +3191,23 @@
         "tmdb-vote-count"
       ]
     },
+    "tv:83867": {
+      "categories": [
+        "week"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "tv:84773": {
       "categories": [
         "new"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -2863,12 +3248,23 @@
         "tmdb-vote-count"
       ]
     },
+    "tv:86831": {
+      "categories": [
+        "mini"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "tv:87108": {
       "categories": [
         "mini"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -2896,12 +3292,34 @@
         "tmdb-vote-count"
       ]
     },
+    "tv:93405": {
+      "categories": [
+        "mini"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
     "tv:94605": {
       "categories": [
         "mini"
       ],
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-29",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "tv:94954": {
+      "categories": [
+        "week"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
@@ -2934,7 +3352,7 @@
         "anime"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
