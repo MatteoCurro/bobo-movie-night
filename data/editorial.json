@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:13:36+00:00",
+  "generated_at": "2026-12-19T18:28:21+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -46,7 +46,7 @@
         "tmdb_id": 1765072,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 585,
+        "vote_count": 587,
         "year": 2026
       },
       {
@@ -89,7 +89,7 @@
         "tmdb_id": 936075,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 4915,
+        "vote_count": 4918,
         "year": 2026
       },
       {
@@ -104,7 +104,7 @@
         "tmdb_id": 803,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 603,
+        "vote_count": 604,
         "year": 1956
       },
       {
@@ -287,7 +287,7 @@
         "tmdb_id": 945961,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 5164,
+        "vote_count": 5166,
         "year": 2024
       },
       {
@@ -365,7 +365,7 @@
         "tmdb_id": 329865,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 20410,
+        "vote_count": 20411,
         "year": 2016
       },
       {
@@ -416,7 +416,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13185,
+        "vote_count": 13187,
         "year": 2023
       },
       {
@@ -565,7 +565,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19775,
+        "vote_count": 19776,
         "year": 2001
       },
       {
@@ -653,7 +653,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9486,
+        "vote_count": 9488,
         "year": 2022
       }
     ],
@@ -671,7 +671,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11805,
+        "vote_count": 11806,
         "year": 2004
       },
       {
@@ -757,7 +757,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19775,
+        "vote_count": 19776,
         "year": 2001
       },
       {
@@ -793,7 +793,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9486,
+        "vote_count": 9488,
         "year": 2022
       }
     ],
@@ -813,7 +813,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19775,
+        "vote_count": 19776,
         "year": 2001
       },
       {
@@ -867,7 +867,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9486,
+        "vote_count": 9488,
         "year": 2022
       },
       {
@@ -917,7 +917,7 @@
         "tmdb_id": 12,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 21386,
+        "vote_count": 21387,
         "year": 2003
       },
       {
@@ -933,7 +933,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11805,
+        "vote_count": 11806,
         "year": 2004
       }
     ],
@@ -992,6 +992,40 @@
       },
       {
         "genres": [
+          "Azione",
+          "Crime",
+          "Dramma",
+          "Thriller"
+        ],
+        "overview": "La polizia di Macao richiama in servizio un agente esperto nel tracciamento, attualmente in pensione, per aiutarli a catturare una pericolosa banda di ladri professionisti.",
+        "poster": "https://image.tmdb.org/t/p/w342/aTq2VZLuQzwfCPiBlWeJG8z6XKD.jpg",
+        "runtime": 142,
+        "title": "The Shadow's Edge - Colpo su colpo",
+        "tmdb_id": 1419406,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 1659,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Dramma",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "In questa serie animata musicale per adulti Charlie, la principessa dell’Inferno, persegue l’arduo scopo di riabilitare i demoni per ridurre in maniera pacifica la questione del sovrappopolamento nel suo regno. Per mettere fine allo sterminio annuale imposto dal Paradiso, apre un",
+        "poster": "https://image.tmdb.org/t/p/w342/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
+        "runtime": 0,
+        "title": "Hazbin Hotel",
+        "tmdb_id": 94954,
+        "type": "tv",
+        "vote": 8.5,
+        "vote_count": 1689,
+        "year": 2024
+      },
+      {
+        "genres": [
           "Avventura",
           "Azione",
           "Fantasy"
@@ -1024,53 +1058,19 @@
       },
       {
         "genres": [
-          "Avventura",
           "Animazione",
-          "Famiglia",
-          "Fantasy"
+          "Mistero",
+          "Dramma"
         ],
-        "overview": "Una piccola creatura del bosco e un maestoso uccello si scambiano improvvisamente di corpo e devono fare squadra per sopravvivere all'avventura più folle della loro vita.",
-        "poster": "https://image.tmdb.org/t/p/w342/uCRXsCpMZJDrxAAXJC2xHOz6r9T.jpg",
-        "runtime": 102,
-        "title": "Swapped - Al tuo posto",
-        "tmdb_id": 1007757,
-        "type": "movie",
-        "vote": 8.8,
-        "vote_count": 2353,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Famiglia",
-          "Fantasy"
-        ],
-        "overview": "L'adorabile Sulley e il suo sprazzante spalla Mike Wazowski sono la squadra di paura più importante di Monsters, Inc., la fabbrica di elaborazione delle urla a Monstropolis. Quando una bambina di nome Boo entra nel loro mondo, sono i mostri a spaventarsi da morire, e spetta a Sul",
-        "poster": "https://image.tmdb.org/t/p/w342/su4evXIbNM4aLRpG7961KsukPc7.jpg",
-        "runtime": 92,
-        "title": "Monsters & Co.",
-        "tmdb_id": 585,
-        "type": "movie",
-        "vote": 7.9,
-        "vote_count": 20685,
-        "year": 2001
-      },
-      {
-        "genres": [
-          "Fantasy",
-          "Animazione",
-          "Avventura"
-        ],
-        "overview": "Sophie ha diciotto anni e ogni giorno lavora instancabilmente nel negozio di cappelli del suo defunto padre. Un giorno, durante una rara escursione in città, per caso incontra il Mago Howl. Howl è ardito e bello, ma come tutti i maghi un po' smidollato. La Strega della Spazzatura",
-        "poster": "https://image.tmdb.org/t/p/w342/5Sr9s8ZesaDKQhZl2fMuvOxIaxQ.jpg",
+        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
+        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
         "runtime": 0,
-        "title": "Il castello errante di Howl",
-        "tmdb_id": 4935,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 11805,
-        "year": 2004
+        "title": "Il monologo della Speziale",
+        "tmdb_id": 220542,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 735,
+        "year": 2023
       }
     ],
     "movie:13151": [
@@ -1089,7 +1089,7 @@
         "tmdb_id": 61617,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1886,
+        "vote_count": 1887,
         "year": 2014
       },
       {
@@ -1207,7 +1207,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19382,
+        "vote_count": 19383,
         "year": 2007
       }
     ],
@@ -1316,7 +1316,7 @@
         "tmdb_id": 694,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 19881,
+        "vote_count": 19883,
         "year": 1980
       },
       {
@@ -1553,7 +1553,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20503,
+        "vote_count": 20505,
         "year": 2012
       },
       {
@@ -1569,7 +1569,7 @@
         "tmdb_id": 453395,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 11335,
+        "vote_count": 11337,
         "year": 2022
       },
       {
@@ -1636,7 +1636,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4793,
+        "vote_count": 4794,
         "year": 2024
       },
       {
@@ -1783,7 +1783,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4793,
+        "vote_count": 4794,
         "year": 2024
       },
       {
@@ -1864,7 +1864,7 @@
         "tmdb_id": 414906,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 13106,
+        "vote_count": 13108,
         "year": 2022
       }
     ],
@@ -1914,7 +1914,7 @@
         "tmdb_id": 100402,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 20905,
+        "vote_count": 20908,
         "year": 2014
       },
       {
@@ -1978,7 +1978,7 @@
         "tmdb_id": 281957,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 20092,
+        "vote_count": 20093,
         "year": 2015
       },
       {
@@ -2087,7 +2087,7 @@
         "tmdb_id": 803,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 603,
+        "vote_count": 604,
         "year": 1956
       }
     ],
@@ -2124,7 +2124,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19775,
+        "vote_count": 19776,
         "year": 2001
       },
       {
@@ -2177,7 +2177,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9486,
+        "vote_count": 9488,
         "year": 2022
       },
       {
@@ -2310,7 +2310,7 @@
         "tmdb_id": 46648,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 4561,
+        "vote_count": 4562,
         "year": 2014
       },
       {
@@ -2326,7 +2326,7 @@
         "tmdb_id": 244786,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 17615,
+        "vote_count": 17616,
         "year": 2014
       },
       {
@@ -2493,7 +2493,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20503,
+        "vote_count": 20505,
         "year": 2012
       }
     ],
@@ -2559,7 +2559,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5110,
+        "vote_count": 5111,
         "year": 2008
       },
       {
@@ -2703,7 +2703,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5110,
+        "vote_count": 5111,
         "year": 2008
       },
       {
@@ -2770,6 +2770,24 @@
         "type": "movie",
         "vote": 8.4,
         "vote_count": 1659,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Azione",
+          "Fantasy",
+          "Dramma",
+          "Horror"
+        ],
+        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
+        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
+        "runtime": 0,
+        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
+        "tmdb_id": 1311031,
+        "type": "movie",
+        "vote": 8.8,
+        "vote_count": 2439,
         "year": 2025
       },
       {
@@ -2847,7 +2865,7 @@
         "tmdb_id": 263115,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 21254,
+        "vote_count": 21255,
         "year": 2017
       },
       {
@@ -2865,22 +2883,6 @@
         "vote": 8.5,
         "vote_count": 1369,
         "year": 1962
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Azione"
-        ],
-        "overview": "Léon è un killer che vive solo, avendo unicamente una pianta da vaso come compagnia. Mathilda è una ragazzina che abita nell'appartamento a fianco alla stanza di Léon. Quando la famiglia di Mathilda viene sterminata per una storia di droga, lei chiede aiuto a Léon. Tra i due nasc",
-        "poster": "https://image.tmdb.org/t/p/w342/wcIFHPgRNPY5h72psFPkf9CHOf9.jpg",
-        "runtime": 110,
-        "title": "Léon",
-        "tmdb_id": 101,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 16956,
-        "year": 1994
       }
     ],
     "movie:372058": [
@@ -2913,7 +2915,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18907,
+        "vote_count": 18908,
         "year": 2016
       },
       {
@@ -2985,6 +2987,24 @@
       {
         "genres": [
           "Animazione",
+          "Azione",
+          "Fantasy",
+          "Dramma",
+          "Horror"
+        ],
+        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
+        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
+        "runtime": 0,
+        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
+        "tmdb_id": 1311031,
+        "type": "movie",
+        "vote": 8.8,
+        "vote_count": 2439,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Animazione",
           "Commedia",
           "Dramma"
         ],
@@ -2997,22 +3017,6 @@
         "vote": 8.6,
         "vote_count": 1582,
         "year": 2014
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
-        "poster": "https://image.tmdb.org/t/p/w342/dSJ7jHhmfnrcNrEJVmH6uW9TdLz.jpg",
-        "runtime": 0,
-        "title": "Tokyo Godfathers",
-        "tmdb_id": 13398,
-        "type": "movie",
-        "vote": 7.9,
-        "vote_count": 1605,
-        "year": 2003
       }
     ],
     "movie:378064": [
@@ -3045,7 +3049,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18907,
+        "vote_count": 18908,
         "year": 2016
       },
       {
@@ -3117,6 +3121,24 @@
       {
         "genres": [
           "Animazione",
+          "Azione",
+          "Fantasy",
+          "Dramma",
+          "Horror"
+        ],
+        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
+        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
+        "runtime": 0,
+        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
+        "tmdb_id": 1311031,
+        "type": "movie",
+        "vote": 8.8,
+        "vote_count": 2439,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Animazione",
           "Commedia",
           "Dramma"
         ],
@@ -3129,22 +3151,6 @@
         "vote": 8.6,
         "vote_count": 1582,
         "year": 2014
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
-        "poster": "https://image.tmdb.org/t/p/w342/dSJ7jHhmfnrcNrEJVmH6uW9TdLz.jpg",
-        "runtime": 0,
-        "title": "Tokyo Godfathers",
-        "tmdb_id": 13398,
-        "type": "movie",
-        "vote": 7.9,
-        "vote_count": 1605,
-        "year": 2003
       }
     ],
     "movie:396194": [
@@ -3175,7 +3181,7 @@
         "tmdb_id": 803,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 603,
+        "vote_count": 604,
         "year": 1956
       },
       {
@@ -3207,7 +3213,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13185,
+        "vote_count": 13187,
         "year": 2023
       },
       {
@@ -3252,7 +3258,7 @@
         "tmdb_id": 1765072,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 585,
+        "vote_count": 587,
         "year": 2026
       },
       {
@@ -3287,7 +3293,7 @@
         "tmdb_id": 807,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 24476,
+        "vote_count": 24478,
         "year": 1995
       },
       {
@@ -3320,7 +3326,7 @@
         "tmdb_id": 661374,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 7527,
+        "vote_count": 7529,
         "year": 2022
       },
       {
@@ -3336,7 +3342,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4793,
+        "vote_count": 4794,
         "year": 2024
       },
       {
@@ -3436,7 +3442,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13185,
+        "vote_count": 13187,
         "year": 2023
       },
       {
@@ -3582,7 +3588,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13185,
+        "vote_count": 13187,
         "year": 2023
       },
       {
@@ -3710,7 +3716,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4793,
+        "vote_count": 4794,
         "year": 2024
       },
       {
@@ -3861,7 +3867,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19775,
+        "vote_count": 19776,
         "year": 2001
       },
       {
@@ -3932,7 +3938,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9486,
+        "vote_count": 9488,
         "year": 2022
       }
     ],
@@ -4038,7 +4044,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19382,
+        "vote_count": 19383,
         "year": 2007
       },
       {
@@ -4073,7 +4079,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9486,
+        "vote_count": 9488,
         "year": 2022
       }
     ],
@@ -4093,7 +4099,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19775,
+        "vote_count": 19776,
         "year": 2001
       },
       {
@@ -4110,7 +4116,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19382,
+        "vote_count": 19383,
         "year": 2007
       },
       {
@@ -4163,7 +4169,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9486,
+        "vote_count": 9488,
         "year": 2022
       },
       {
@@ -4327,7 +4333,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18907,
+        "vote_count": 18908,
         "year": 2016
       },
       {
@@ -4361,7 +4367,7 @@
         "tmdb_id": 76600,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 15055,
+        "vote_count": 15056,
         "year": 2022
       },
       {
@@ -4377,7 +4383,7 @@
         "tmdb_id": 545611,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 8843,
+        "vote_count": 8845,
         "year": 2022
       },
       {
@@ -4393,7 +4399,7 @@
         "tmdb_id": 505642,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 8095,
+        "vote_count": 8097,
         "year": 2022
       },
       {
@@ -4409,7 +4415,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7692,
+        "vote_count": 7701,
         "year": 2026
       },
       {
@@ -4442,7 +4448,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9720,
+        "vote_count": 9721,
         "year": 2023
       },
       {
@@ -4458,7 +4464,7 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9296,
+        "vote_count": 9298,
         "year": 2023
       },
       {
@@ -4573,22 +4579,6 @@
       },
       {
         "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4544,
-        "year": 2022
-      },
-      {
-        "genres": [
           "Dramma"
         ],
         "overview": "In un orfanotrofio del Kentucky negli anni '50 una ragazza scopre di avere un talento incredibile per gli scacchi. Nel frattempo lotta con un problema di dipendenza.",
@@ -4599,6 +4589,21 @@
         "type": "tv",
         "vote": 8.4,
         "vote_count": 6008,
+        "year": 2020
+      },
+      {
+        "genres": [
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Morto non significa andato via. Un'istitutrice sprofonda in un abisso di segreti terrificanti in questa storia gotica dal creatore di \"The Haunting of Hill House\".",
+        "poster": "https://image.tmdb.org/t/p/w342/7rdZANBJRREiBbeSPnPgj3cVXVw.jpg",
+        "runtime": 0,
+        "title": "The Haunting of Bly Manor",
+        "tmdb_id": 109958,
+        "type": "tv",
+        "vote": 7.5,
+        "vote_count": 1531,
         "year": 2020
       }
     ],
@@ -4651,7 +4656,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19775,
+        "vote_count": 19776,
         "year": 2001
       },
       {
@@ -4683,7 +4688,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11805,
+        "vote_count": 11806,
         "year": 2004
       },
       {
@@ -4747,7 +4752,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11805,
+        "vote_count": 11806,
         "year": 2004
       },
       {
@@ -4908,7 +4913,7 @@
         "tmdb_id": 105,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 22998,
+        "vote_count": 22999,
         "year": 1985
       },
       {
@@ -4924,7 +4929,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7692,
+        "vote_count": 7701,
         "year": 2026
       },
       {
@@ -5040,7 +5045,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11805,
+        "vote_count": 11806,
         "year": 2004
       },
       {
@@ -5127,7 +5132,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19775,
+        "vote_count": 19776,
         "year": 2001
       }
     ],
@@ -5250,18 +5255,21 @@
       },
       {
         "genres": [
-          "Commedia",
-          "Dramma"
+          "Animazione",
+          "Azione",
+          "Fantasy",
+          "Dramma",
+          "Horror"
         ],
-        "overview": "Un muratore in crisi e un'imprenditrice insoddisfatta rimangono coinvolti in un incidente causato dalla rabbia al volante. La faida che segue fa emergere i loro istinti più cupi.",
-        "poster": "https://image.tmdb.org/t/p/w342/jVJvxBSk7nXTzyFZVAswPZuTQza.jpg",
+        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
+        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
         "runtime": 0,
-        "title": "BEEF - LO SCONTRO",
-        "tmdb_id": 154385,
-        "type": "tv",
-        "vote": 7.8,
-        "vote_count": 1104,
-        "year": 2023
+        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
+        "tmdb_id": 1311031,
+        "type": "movie",
+        "vote": 8.8,
+        "vote_count": 2439,
+        "year": 2025
       }
     ],
     "movie:866398": [
@@ -5392,7 +5400,7 @@
         "tmdb_id": 414906,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 13106,
+        "vote_count": 13108,
         "year": 2022
       }
     ],
@@ -5507,7 +5515,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9720,
+        "vote_count": 9721,
         "year": 2023
       },
       {
@@ -5523,139 +5531,8 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9296,
+        "vote_count": 9298,
         "year": 2023
-      }
-    ],
-    "tv:124364": [
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Mark guida un team di impiegati la cui memoria è stata chirurgicamente scissa per dividere i ricordi della vita lavorativa da quelli della vita privata. Quando un misterioso collega compare fuori dalla Lumon Corporation, inizia un viaggio alla scoperta della verità riguardo al lo",
-        "poster": "https://image.tmdb.org/t/p/w342/jnwqpZpmwvEo0CFLjDwfnnAf4ow.jpg",
-        "runtime": 0,
-        "title": "Scissione",
-        "tmdb_id": 95396,
-        "type": "tv",
-        "vote": 8.4,
-        "vote_count": 3219,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Alcuni eventi misteriosi modificano la rotta di una nave di migranti diretta a New York nel 1899, portando i passeggeri perplessi di fronte a un enigma spiazzante.",
-        "poster": "https://image.tmdb.org/t/p/w342/ryTInWwfswcSvD3COT8qYGp4KNa.jpg",
-        "runtime": 0,
-        "title": "1899",
-        "tmdb_id": 90669,
-        "type": "tv",
-        "vote": 7.4,
-        "vote_count": 1660,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Sci-Fi & Fantasy",
-          "Action & Adventure",
-          "Mistero"
-        ],
-        "overview": "Una potente maga nel corpo di una donna cieca incontra un uomo di una famiglia prestigiosa, che vuole il suo aiuto per cambiare il suo destino.",
-        "poster": "https://image.tmdb.org/t/p/w342/pGs6UA4rPUZEokDyTwAGdRvwrAD.jpg",
-        "runtime": 0,
-        "title": "Alchemy of Souls",
-        "tmdb_id": 135157,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 834,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Strani incubi si susseguono negli otto spaventosi racconti di questa collezione horror dalle immagini mozzafiato curata da Guillermo del Toro.",
-        "poster": "https://image.tmdb.org/t/p/w342/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
-        "runtime": 0,
-        "title": "Guillermo del Toro's Cabinet of Curiosities",
-        "tmdb_id": 83659,
-        "type": "tv",
-        "vote": 7.4,
-        "vote_count": 1121,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Wanda Maximoff e Visione, due esseri dotati di superpoteri che conducono una tranquilla vita di periferia, iniziano a sospettare che niente sia come sembra.",
-        "poster": "https://image.tmdb.org/t/p/w342/ijWWwINc8h71NQ8j1LTJMFSj5wr.jpg",
-        "runtime": 0,
-        "title": "WandaVision",
-        "tmdb_id": 85271,
-        "type": "tv",
-        "vote": 8.2,
-        "vote_count": 13123,
-        "year": 2021
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "La serie presenta diverse storie horror auto conclusive ambientate nell'universo di American Horror Story.",
-        "poster": "https://image.tmdb.org/t/p/w342/8b9FGJ9WhpkeGFOHYgKjPT5AXS6.jpg",
-        "runtime": 0,
-        "title": "American Horror Stories",
-        "tmdb_id": 113036,
-        "type": "tv",
-        "vote": 7.7,
-        "vote_count": 1018,
-        "year": 2021
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "American Horror Story è una serie antologica prodotta da FX. Ogni stagione racconta una storia autoconclusiva legata al genere horror, esplorando argomenti e sottogeneri come lo slasher, la casa infestata dagli spettri, la stregoneria, il satanismo, il manicomio e persino l’elezi",
-        "poster": "https://image.tmdb.org/t/p/w342/bPF1VoWYj4LyTMhmUJXtQjtcSSr.jpg",
-        "runtime": 0,
-        "title": "American Horror Story",
-        "tmdb_id": 1413,
-        "type": "tv",
-        "vote": 8.1,
-        "vote_count": 6351,
-        "year": 2011
-      },
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Attraverso continenti e decadi, cinque amici geniali fanno scoperte sconvolgenti mentre le leggi della scienza si sgretolano ed emerge una minaccia esistenziale.",
-        "poster": "https://image.tmdb.org/t/p/w342/4j7TQD4pKVooSASeD9B0GMl3ysM.jpg",
-        "runtime": 0,
-        "title": "Il problema dei 3 corpi",
-        "tmdb_id": 108545,
-        "type": "tv",
-        "vote": 7.5,
-        "vote_count": 1803,
-        "year": 2024
       }
     ],
     "tv:124834": [
@@ -5689,22 +5566,6 @@
         "type": "tv",
         "vote": 8.3,
         "vote_count": 3026,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4544,
         "year": 2022
       },
       {
@@ -5751,7 +5612,7 @@
         "tmdb_id": 125988,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 3004,
+        "vote_count": 3005,
         "year": 2023
       },
       {
@@ -5785,6 +5646,21 @@
         "type": "tv",
         "vote": 8.5,
         "vote_count": 1689,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Dramma",
+          "War & Politics"
+        ],
+        "overview": "Giappone, anno 1600: Lord Yoshii Toranaga sta lottando per salvarsi la vita quando una misteriosa nave viene trovata arenata in un villaggio vicino.",
+        "poster": "https://image.tmdb.org/t/p/w342/beNlavRswn5FS9PeDs9dFTYtjxp.jpg",
+        "runtime": 0,
+        "title": "Shōgun",
+        "tmdb_id": 126308,
+        "type": "tv",
+        "vote": 8.4,
+        "vote_count": 2038,
         "year": 2024
       }
     ],
@@ -5820,22 +5696,6 @@
         "type": "tv",
         "vote": 8.3,
         "vote_count": 2390,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4544,
         "year": 2022
       },
       {
@@ -5917,6 +5777,22 @@
         "vote": 7.6,
         "vote_count": 1439,
         "year": 2022
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Mistero",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Mark guida un team di impiegati la cui memoria è stata chirurgicamente scissa per dividere i ricordi della vita lavorativa da quelli della vita privata. Quando un misterioso collega compare fuori dalla Lumon Corporation, inizia un viaggio alla scoperta della verità riguardo al lo",
+        "poster": "https://image.tmdb.org/t/p/w342/jnwqpZpmwvEo0CFLjDwfnnAf4ow.jpg",
+        "runtime": 0,
+        "title": "Scissione",
+        "tmdb_id": 95396,
+        "type": "tv",
+        "vote": 8.4,
+        "vote_count": 3219,
+        "year": 2022
       }
     ],
     "tv:126308": [
@@ -5979,7 +5855,7 @@
         "tmdb_id": 44217,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 8091,
+        "vote_count": 8092,
         "year": 2013
       },
       {
@@ -6042,7 +5918,7 @@
         "tmdb_id": 125988,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 3004,
+        "vote_count": 3005,
         "year": 2023
       }
     ],
@@ -6062,7 +5938,7 @@
         "tmdb_id": 61617,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1886,
+        "vote_count": 1887,
         "year": 2014
       },
       {
@@ -6129,7 +6005,7 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8901,
+        "vote_count": 8902,
         "year": 2005
       },
       {
@@ -6195,7 +6071,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5110,
+        "vote_count": 5111,
         "year": 2008
       },
       {
@@ -6323,7 +6199,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5110,
+        "vote_count": 5111,
         "year": 2008
       },
       {
@@ -6388,7 +6264,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8081,
+        "vote_count": 8082,
         "year": 2017
       },
       {
@@ -6456,22 +6332,6 @@
         "vote": 8.3,
         "vote_count": 6806,
         "year": 2011
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4544,
-        "year": 2022
       },
       {
         "genres": [
@@ -6551,7 +6411,7 @@
         "tmdb_id": 90669,
         "type": "tv",
         "vote": 7.4,
-        "vote_count": 1660,
+        "vote_count": 1661,
         "year": 2022
       },
       {
@@ -6569,6 +6429,22 @@
         "vote": 8.2,
         "vote_count": 13123,
         "year": 2021
+      },
+      {
+        "genres": [
+          "Mistero",
+          "Sci-Fi & Fantasy",
+          "Dramma"
+        ],
+        "overview": "Magia e malefatte segnano il percorso di Sabrina, metà umana e metà strega, che si barcamena tra la vita da adolescente e l'eredità della famiglia, la Chiesa della Notte.",
+        "poster": "https://image.tmdb.org/t/p/w342/9NfjDncZgWjfcNRl70eOkAGjL23.jpg",
+        "runtime": 0,
+        "title": "Le terrificanti avventure di Sabrina",
+        "tmdb_id": 79242,
+        "type": "tv",
+        "vote": 8.2,
+        "vote_count": 3853,
+        "year": 2018
       }
     ],
     "tv:1429": [
@@ -6783,7 +6659,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5110,
+        "vote_count": 5111,
         "year": 2008
       },
       {
@@ -6960,7 +6836,7 @@
         "tmdb_id": 661374,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 7527,
+        "vote_count": 7529,
         "year": 2022
       }
     ],
@@ -7076,7 +6952,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19775,
+        "vote_count": 19776,
         "year": 2001
       },
       {
@@ -7115,22 +6991,6 @@
       },
       {
         "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4544,
-        "year": 2022
-      },
-      {
-        "genres": [
           "Dramma",
           "Action & Adventure",
           "Mistero"
@@ -7142,7 +7002,7 @@
         "tmdb_id": 222766,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 1467,
+        "vote_count": 1468,
         "year": 2024
       },
       {
@@ -7158,7 +7018,7 @@
         "tmdb_id": 108545,
         "type": "tv",
         "vote": 7.5,
-        "vote_count": 1803,
+        "vote_count": 1804,
         "year": 2024
       },
       {
@@ -7221,8 +7081,24 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5110,
+        "vote_count": 5111,
         "year": 2008
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Mistero",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "American Horror Story è una serie antologica prodotta da FX. Ogni stagione racconta una storia autoconclusiva legata al genere horror, esplorando argomenti e sottogeneri come lo slasher, la casa infestata dagli spettri, la stregoneria, il satanismo, il manicomio e persino l’elezi",
+        "poster": "https://image.tmdb.org/t/p/w342/bPF1VoWYj4LyTMhmUJXtQjtcSSr.jpg",
+        "runtime": 0,
+        "title": "American Horror Story",
+        "tmdb_id": 1413,
+        "type": "tv",
+        "vote": 8.1,
+        "vote_count": 6351,
+        "year": 2011
       }
     ],
     "tv:2190": [
@@ -7355,7 +7231,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19382,
+        "vote_count": 19383,
         "year": 2007
       }
     ],
@@ -7393,22 +7269,6 @@
         "vote": 8.5,
         "vote_count": 1689,
         "year": 2024
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4544,
-        "year": 2022
       },
       {
         "genres": [
@@ -7456,6 +7316,24 @@
         "type": "tv",
         "vote": 8.3,
         "vote_count": 1842,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Azione",
+          "Fantasy",
+          "Dramma",
+          "Horror"
+        ],
+        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
+        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
+        "runtime": 0,
+        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
+        "tmdb_id": 1311031,
+        "type": "movie",
+        "vote": 8.8,
+        "vote_count": 2439,
         "year": 2025
       },
       {
@@ -8397,7 +8275,7 @@
         "tmdb_id": 661374,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 7527,
+        "vote_count": 7529,
         "year": 2022
       },
       {
@@ -8413,7 +8291,7 @@
         "tmdb_id": 1054867,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4711,
+        "vote_count": 4712,
         "year": 2025
       },
       {
@@ -8529,7 +8407,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8081,
+        "vote_count": 8082,
         "year": 2017
       },
       {
@@ -8702,7 +8580,7 @@
         "tmdb_id": 61617,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1886,
+        "vote_count": 1887,
         "year": 2014
       }
     ],
@@ -9093,7 +8971,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8081,
+        "vote_count": 8082,
         "year": 2017
       }
     ],
@@ -9262,7 +9140,7 @@
         "tmdb_id": 92749,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 3857,
+        "vote_count": 3858,
         "year": 2022
       },
       {
@@ -9364,7 +9242,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8081,
+        "vote_count": 8082,
         "year": 2017
       }
     ],
@@ -9399,7 +9277,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8081,
+        "vote_count": 8082,
         "year": 2017
       },
       {
@@ -9431,7 +9309,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5110,
+        "vote_count": 5111,
         "year": 2008
       },
       {
@@ -9858,7 +9736,7 @@
         "tmdb_id": 81356,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 8132,
+        "vote_count": 8133,
         "year": 2019
       },
       {
@@ -9941,7 +9819,7 @@
         "tmdb_id": 222766,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 1467,
+        "vote_count": 1468,
         "year": 2024
       },
       {
@@ -10012,19 +9890,19 @@
       },
       {
         "genres": [
+          "Animazione",
           "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
+          "Dramma"
         ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
+        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
+        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
         "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
+        "title": "Il monologo della Speziale",
+        "tmdb_id": 220542,
         "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4544,
-        "year": 2022
+        "vote": 8.7,
+        "vote_count": 735,
+        "year": 2023
       }
     ],
     "tv:94954": [
@@ -10229,7 +10107,7 @@
         "tmdb_id": 91363,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4803,
+        "vote_count": 4804,
         "year": 2021
       },
       {
@@ -10319,7 +10197,7 @@
           "tmdb_id": 687163,
           "type": "movie",
           "vote": 8.6,
-          "vote_count": 9332,
+          "vote_count": 9334,
           "year": 2026
         },
         {
@@ -10335,7 +10213,7 @@
           "tmdb_id": 969681,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 7692,
+          "vote_count": 7701,
           "year": 2026
         },
         {
@@ -10350,8 +10228,22 @@
           "tmdb_id": 125988,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 3004,
+          "vote_count": 3005,
           "year": 2023
+        },
+        {
+          "genres": [
+            "Dramma"
+          ],
+          "overview": "Charlie e Nick scoprono che la loro amicizia potrebbe essere qualcosa di più mentre si destreggiano tra la scuola e l'amore adolescenziale in questa serie di formazione.",
+          "poster": "https://image.tmdb.org/t/p/w342/dQc0QbDiHjGmWxTfKtBgYtS4bj5.jpg",
+          "runtime": 0,
+          "title": "Heartstopper",
+          "tmdb_id": 124834,
+          "type": "tv",
+          "vote": 8.6,
+          "vote_count": 1813,
+          "year": 2022
         },
         {
           "genres": [
@@ -10367,22 +10259,6 @@
           "vote": 8.4,
           "vote_count": 2038,
           "year": 2024
-        },
-        {
-          "genres": [
-            "Crime",
-            "Mistero",
-            "Thriller"
-          ],
-          "overview": "Quando un killer prende di mira l’élite di Gotham con una serie di malvagi stratagemmi, una scia di indizi criptici spinge il più grande detective del mondo a indagare nei bassifondi, incontrando personaggi come Selina Kyle alias Catwoman, Oswald Cobblepot alias il Pinguino, Carm",
-          "poster": "https://image.tmdb.org/t/p/w342/kfrNjwHRw0ORsPx8Scr3JJQuy1I.jpg",
-          "runtime": 176,
-          "title": "The Batman",
-          "tmdb_id": 414906,
-          "type": "movie",
-          "vote": 7.7,
-          "vote_count": 13106,
-          "year": 2022
         },
         {
           "genres": [
@@ -10403,16 +10279,18 @@
         },
         {
           "genres": [
-            "Dramma"
+            "Crime",
+            "Mistero",
+            "Thriller"
           ],
-          "overview": "Charlie e Nick scoprono che la loro amicizia potrebbe essere qualcosa di più mentre si destreggiano tra la scuola e l'amore adolescenziale in questa serie di formazione.",
-          "poster": "https://image.tmdb.org/t/p/w342/dQc0QbDiHjGmWxTfKtBgYtS4bj5.jpg",
-          "runtime": 0,
-          "title": "Heartstopper",
-          "tmdb_id": 124834,
-          "type": "tv",
-          "vote": 8.6,
-          "vote_count": 1813,
+          "overview": "Quando un killer prende di mira l’élite di Gotham con una serie di malvagi stratagemmi, una scia di indizi criptici spinge il più grande detective del mondo a indagare nei bassifondi, incontrando personaggi come Selina Kyle alias Catwoman, Oswald Cobblepot alias il Pinguino, Carm",
+          "poster": "https://image.tmdb.org/t/p/w342/kfrNjwHRw0ORsPx8Scr3JJQuy1I.jpg",
+          "runtime": 176,
+          "title": "The Batman",
+          "tmdb_id": 414906,
+          "type": "movie",
+          "vote": 7.7,
+          "vote_count": 13108,
           "year": 2022
         },
         {
@@ -10562,7 +10440,7 @@
           "tmdb_id": 866398,
           "type": "movie",
           "vote": 7.3,
-          "vote_count": 4793,
+          "vote_count": 4794,
           "year": 2024
         },
         {
@@ -10959,7 +10837,7 @@
           "tmdb_id": 4935,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 11805,
+          "vote_count": 11806,
           "year": 2004
         },
         {
@@ -11030,7 +10908,9 @@
           "genres": [
             "Animazione",
             "Azione",
-            "Fantasy"
+            "Fantasy",
+            "Dramma",
+            "Horror"
           ],
           "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
           "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
@@ -11154,7 +11034,7 @@
           "tmdb_id": 5920,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 5110,
+          "vote_count": 5111,
           "year": 2008
         },
         {
@@ -11319,6 +11199,22 @@
         },
         {
           "genres": [
+            "Mistero",
+            "Thriller",
+            "Dramma"
+          ],
+          "overview": "Da poco trasferirtisi in una piccola cittadina del Missouri da New York, Nick Dunne (Ben Affleck) e la moglie Amy (Rosamunde Pike) stanno attraversando un periodo difficile, con un matrimonio in crisi per via della difficoltà della donna ad abituarsi alla nuova esistenza. Il gior",
+          "poster": "https://image.tmdb.org/t/p/w342/6VHGi1nlslwztqGOCrlQlNvell2.jpg",
+          "runtime": 149,
+          "title": "L'amore bugiardo - Gone Girl",
+          "tmdb_id": 210577,
+          "type": "movie",
+          "vote": 7.9,
+          "vote_count": 20867,
+          "year": 2014
+        },
+        {
+          "genres": [
             "Animazione",
             "Commedia",
             "Famiglia",
@@ -11336,22 +11232,6 @@
         },
         {
           "genres": [
-            "Mistero",
-            "Thriller",
-            "Dramma"
-          ],
-          "overview": "Da poco trasferirtisi in una piccola cittadina del Missouri da New York, Nick Dunne (Ben Affleck) e la moglie Amy (Rosamunde Pike) stanno attraversando un periodo difficile, con un matrimonio in crisi per via della difficoltà della donna ad abituarsi alla nuova esistenza. Il gior",
-          "poster": "https://image.tmdb.org/t/p/w342/6VHGi1nlslwztqGOCrlQlNvell2.jpg",
-          "runtime": 149,
-          "title": "L'amore bugiardo - Gone Girl",
-          "tmdb_id": 210577,
-          "type": "movie",
-          "vote": 7.9,
-          "vote_count": 20864,
-          "year": 2014
-        },
-        {
-          "genres": [
             "Animazione",
             "Commedia",
             "Famiglia",
@@ -11364,7 +11244,7 @@
           "tmdb_id": 2062,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 19382,
+          "vote_count": 19383,
           "year": 2007
         },
         {
@@ -11412,7 +11292,7 @@
           "tmdb_id": 12,
           "type": "movie",
           "vote": 7.8,
-          "vote_count": 21386,
+          "vote_count": 21387,
           "year": 2003
         },
         {
@@ -11502,22 +11382,6 @@
         },
         {
           "genres": [
-            "Mistero",
-            "Dramma",
-            "Sci-Fi & Fantasy"
-          ],
-          "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-          "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-          "runtime": 0,
-          "title": "FROM",
-          "tmdb_id": 124364,
-          "type": "tv",
-          "vote": 8.5,
-          "vote_count": 4544,
-          "year": 2022
-        },
-        {
-          "genres": [
             "Avventura",
             "Azione",
             "Fantasy"
@@ -11559,7 +11423,7 @@
           "tmdb_id": 1765072,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 585,
+          "vote_count": 587,
           "year": 2026
         },
         {
