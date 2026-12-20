@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:28:21+00:00",
+  "generated_at": "2026-12-20T01:00:12+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -39,20 +39,6 @@
         "genres": [
           "Documentario"
         ],
-        "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
-        "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
-        "runtime": 0,
-        "title": "You Can See Everything",
-        "tmdb_id": 1765072,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 587,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Documentario"
-        ],
         "overview": "Carl Sagan copre una vasta gamma di argomenti scientifici, tra cui l'origine della vita e la prospettiva del nostro posto nell'universo.",
         "poster": "https://image.tmdb.org/t/p/w342/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
         "runtime": 0,
@@ -74,7 +60,7 @@
         "tmdb_id": 1044,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 1352,
+        "vote_count": 1353,
         "year": 2006
       },
       {
@@ -121,8 +107,24 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22044,
+        "vote_count": 22047,
         "year": 2017
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Musica",
+          "Thriller"
+        ],
+        "overview": "Andrew studia batteria jazz nella più prestigiosa ed importante scuola di musica di New York, è al suo primo anno e già viene notato da Terence Fletcher, temutissimo e inflessibile insegnante che a sorpresa lo vuole nella propria band. Il ragazzo è eccitato dalla possibilità ma n",
+        "poster": "https://image.tmdb.org/t/p/w342/jQwkXN38AGrK2s3LJqxZow1Ic7z.jpg",
+        "runtime": 107,
+        "title": "Whiplash",
+        "tmdb_id": 244786,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 17616,
+        "year": 2014
       }
     ],
     "movie:10494": [
@@ -237,7 +239,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19436,
+        "vote_count": 19437,
         "year": 2001
       },
       {
@@ -302,7 +304,7 @@
         "tmdb_id": 933260,
         "type": "movie",
         "vote": 7.1,
-        "vote_count": 6961,
+        "vote_count": 6964,
         "year": 2024
       },
       {
@@ -318,7 +320,7 @@
         "tmdb_id": 539,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11565,
+        "vote_count": 11566,
         "year": 1960
       },
       {
@@ -480,7 +482,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13314,
+        "vote_count": 13315,
         "year": 2016
       },
       {
@@ -530,7 +532,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19436,
+        "vote_count": 19437,
         "year": 2001
       },
       {
@@ -635,7 +637,7 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22044,
+        "vote_count": 22047,
         "year": 2017
       },
       {
@@ -688,24 +690,8 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19436,
+        "vote_count": 19437,
         "year": 2001
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Fantasy",
-          "Avventura"
-        ],
-        "overview": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo",
-        "poster": "https://image.tmdb.org/t/p/w342/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
-        "runtime": 0,
-        "title": "Wildwood - I segreti del bosco proibito",
-        "tmdb_id": 791523,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 511,
-        "year": 2026
       },
       {
         "genres": [
@@ -795,6 +781,23 @@
         "vote": 8.2,
         "vote_count": 9488,
         "year": 2022
+      },
+      {
+        "genres": [
+          "Avventura",
+          "Animazione",
+          "Famiglia",
+          "Fantasy"
+        ],
+        "overview": "Una piccola creatura del bosco e un maestoso uccello si scambiano improvvisamente di corpo e devono fare squadra per sopravvivere all'avventura più folle della loro vita.",
+        "poster": "https://image.tmdb.org/t/p/w342/uCRXsCpMZJDrxAAXJC2xHOz6r9T.jpg",
+        "runtime": 102,
+        "title": "Swapped - Al tuo posto",
+        "tmdb_id": 1007757,
+        "type": "movie",
+        "vote": 8.8,
+        "vote_count": 2355,
+        "year": 2026
       }
     ],
     "movie:129": [
@@ -884,7 +887,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2353,
+        "vote_count": 2355,
         "year": 2026
       },
       {
@@ -952,7 +955,7 @@
         "tmdb_id": 1218925,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 1383,
+        "vote_count": 1384,
         "year": 2025
       },
       {
@@ -1026,50 +1029,50 @@
       },
       {
         "genres": [
-          "Avventura",
           "Azione",
-          "Fantasy"
-        ],
-        "overview": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
-        "poster": "https://image.tmdb.org/t/p/w342/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
-        "runtime": 173,
-        "title": "Odissea",
-        "tmdb_id": 1368337,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 6139,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Fantasy",
-          "Avventura"
-        ],
-        "overview": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo",
-        "poster": "https://image.tmdb.org/t/p/w342/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
-        "runtime": 0,
-        "title": "Wildwood - I segreti del bosco proibito",
-        "tmdb_id": 791523,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 511,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Mistero",
           "Dramma"
         ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 735,
+        "overview": "La leggenda delle corse automobilistiche Sonny Hayes viene convinto a uscire dal ritiro per guidare un team di Formula 1 in difficoltà e fare da mentore a un giovane pilota promettente, mentre insegue un'altra possibilità di gloria.",
+        "poster": "https://image.tmdb.org/t/p/w342/tGMs4Ji6CH33GIx5aHAXc0uhu3F.jpg",
+        "runtime": 145,
+        "title": "F1: Il film",
+        "tmdb_id": 911430,
+        "type": "movie",
+        "vote": 7.8,
+        "vote_count": 5192,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Horror",
+          "Azione",
+          "Thriller"
+        ],
+        "overview": "Tornati nella regione natia con un discreto bottino e con abbondanti alcolici dalla malavita di Chicago, i gemelli Smoke e Stack trasformano una baracca in un locale di ballo e gioco clandestino per la popolazione nera. La festa notturna innesca una gioia contagiosa, ma presto si",
+        "poster": "https://image.tmdb.org/t/p/w342/gGhvLVcdWQanE1XuPkC3iE4PJN9.jpg",
+        "runtime": 137,
+        "title": "I peccatori",
+        "tmdb_id": 1233413,
+        "type": "movie",
+        "vote": 7.5,
+        "vote_count": 5773,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia",
+          "Fantascienza"
+        ],
+        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
+        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
+        "runtime": 102,
+        "title": "Il mio amico Robot",
+        "tmdb_id": 838240,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 887,
         "year": 2023
       }
     ],
@@ -1108,7 +1111,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3699,
+        "vote_count": 3700,
         "year": 2012
       },
       {
@@ -1142,24 +1145,8 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19436,
+        "vote_count": 19437,
         "year": 2001
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 735,
-        "year": 2023
       },
       {
         "genres": [
@@ -1174,7 +1161,7 @@
         "tmdb_id": 13916,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 5334,
+        "vote_count": 5335,
         "year": 2006
       },
       {
@@ -1209,131 +1196,24 @@
         "vote": 7.9,
         "vote_count": 19383,
         "year": 2007
-      }
-    ],
-    "movie:1339713": [
+      },
       {
         "genres": [
-          "Horror",
+          "Animazione",
           "Azione",
-          "Thriller"
+          "Fantasy",
+          "Dramma",
+          "Horror"
         ],
-        "overview": "Tornati nella regione natia con un discreto bottino e con abbondanti alcolici dalla malavita di Chicago, i gemelli Smoke e Stack trasformano una baracca in un locale di ballo e gioco clandestino per la popolazione nera. La festa notturna innesca una gioia contagiosa, ma presto si",
-        "poster": "https://image.tmdb.org/t/p/w342/gGhvLVcdWQanE1XuPkC3iE4PJN9.jpg",
-        "runtime": 137,
-        "title": "I peccatori",
-        "tmdb_id": 1233413,
+        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
+        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
+        "runtime": 0,
+        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
+        "tmdb_id": 1311031,
         "type": "movie",
-        "vote": 7.5,
-        "vote_count": 5768,
+        "vote": 8.8,
+        "vote_count": 2441,
         "year": 2025
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "Una guardia giurata problematica inizia a lavorare da Freddy Fazbear's Pizza. Mentre trascorre la sua prima notte di lavoro, si rende conto che il turno di notte da Freddy non sarà così facile da superare.",
-        "poster": "https://image.tmdb.org/t/p/w342/mmxEjGy1wHy4Frf8Uk1k7mdbW6A.jpg",
-        "runtime": 110,
-        "title": "Five Nights at Freddy's",
-        "tmdb_id": 507089,
-        "type": "movie",
-        "vote": 7.2,
-        "vote_count": 5339,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller",
-          "Crime"
-        ],
-        "overview": "I quattro sopravvissuti agli omicidi compiuti da Ghostface, le sorelle Sam e Tara Carpenter, insieme ai gemelli Chad e Mindy Meeks, si lasciano alle spalle quanto accaduto a Woodsboro per iniziare un nuovo capitolo della loro vita trasferendosi a New York. Ma anche nella grande m",
-        "poster": "https://image.tmdb.org/t/p/w342/iz0rgk4HReWQvSdRkYdchmrHmm5.jpg",
-        "runtime": 123,
-        "title": "Scream 6",
-        "tmdb_id": 934433,
-        "type": "movie",
-        "vote": 6.9,
-        "vote_count": 3426,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "Micheal, a soli 6 anni ammazza la sorella e viene internato ma dopo 15 anni fugge per recarsi al suo paese. E' il 31 Ottobre, e secondo l'antica tradizione americana è la notte in cui si esorcizzano le streghe, grazie a questa concomitanza Micheal può mietere altre vittime.",
-        "poster": "https://image.tmdb.org/t/p/w342/uxLqrN38fSQEUVpM4S1suhnW3X.jpg",
-        "runtime": 91,
-        "title": "Halloween - La notte delle streghe",
-        "tmdb_id": 948,
-        "type": "movie",
-        "vote": 7.6,
-        "vote_count": 6554,
-        "year": 1978
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "Il bambino tanto atteso da Katherine Torn (Lee Remick) muore alla nascita. Il marito, l’ambasciatore italiano a Roma Robert Thorn (Gregory Peck), non sa come dirglielo. Su consiglio di Padre Spiletto (Martin Benson), direttore dell’ospedale, e senza dir nulla alla moglie, Robert ",
-        "poster": "https://image.tmdb.org/t/p/w342/q3Iflttxm969nxQN1zffecCGU5s.jpg",
-        "runtime": 111,
-        "title": "Il presagio",
-        "tmdb_id": 794,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 2573,
-        "year": 1976
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "Finney Shaw, un timido ma intelligente ragazzo di 13 anni, viene rapito da un sadico assassino che lo rinchiude in un seminterrato insonorizzato dove le urla servono a poco. Quando un telefono disconnesso inizia a squillare sul muro, Finney scopre di poter sentire le voci delle p",
-        "poster": "https://image.tmdb.org/t/p/w342/jj7zRPozCiKgresivgdE2OtyIAh.jpg",
-        "runtime": 102,
-        "title": "Black Phone",
-        "tmdb_id": 756999,
-        "type": "movie",
-        "vote": 7.5,
-        "vote_count": 6290,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "L'aspirante scrittore Jack Torrance si trasferisce tra i monti per trovare il giusto isolamento che gli permetterà di completare il suo romanzo. L'uomo accetta quindi l'incarico di custode invernale di un enorme albergo tra le montagne, dove lo seguono la moglie e il figlioletto ",
-        "poster": "https://image.tmdb.org/t/p/w342/shTUOizWjurXOl5Bp2riMvSNIbZ.jpg",
-        "runtime": 142,
-        "title": "Shining",
-        "tmdb_id": 694,
-        "type": "movie",
-        "vote": 8.2,
-        "vote_count": 19883,
-        "year": 1980
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller",
-          "Mistero"
-        ],
-        "overview": "Marion Crane, impiegata in una società immobiliare, scappa con 40.000$ rubati dalle casse della ditta. Durante la fuga verso casa del fidanzato però, decide di fermarsi nel Motel gestito dal giovane Norman Bates e dalla madre, che però vive rintanata nella casa attigua al Motel s",
-        "poster": "https://image.tmdb.org/t/p/w342/tdqX0MWaFHuGwUygYn7j6eluOdP.jpg",
-        "runtime": 109,
-        "title": "Psyco",
-        "tmdb_id": 539,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 11565,
-        "year": 1960
       }
     ],
     "movie:13398": [
@@ -1419,7 +1299,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24346,
+        "vote_count": 24348,
         "year": 2015
       },
       {
@@ -1453,7 +1333,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -1468,141 +1348,8 @@
         "tmdb_id": 456,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 11262,
+        "vote_count": 11263,
         "year": 1989
-      }
-    ],
-    "movie:1368337": [
-      {
-        "genres": [
-          "Animazione",
-          "Avventura",
-          "Fantasy",
-          "Azione"
-        ],
-        "overview": "L'Avatar Aang, l'ultimo dominatore dell'aria, scopre un antico potere che potrebbe salvare la sua civiltà dall'estinzione. Insieme ai suoi amici, deve trovarlo prima che cada nelle mani sbagliate e distrugga la pace per cui hanno sacrificato tutto.",
-        "poster": "https://image.tmdb.org/t/p/w342/4Nil4DQfBGymHuL2Q9nQwg27orY.jpg",
-        "runtime": 100,
-        "title": "Avatar Aang: L’ultimo dominatore dell’aria",
-        "tmdb_id": 980431,
-        "type": "movie",
-        "vote": 8.9,
-        "vote_count": 1525,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Avventura",
-          "Fantasy",
-          "Azione"
-        ],
-        "overview": "Caraibi, 1700. La figlia del governatore viene rapita dal malvagio pirata Barbossa. Will Turner  amico d'infanzia della ragazza e segretamente innamorato di lei, si unisce a Jack Sparrow, un pirata vagabondo e per cui la parola strano suona eufemistica, per portare in salvo la fa",
-        "poster": "https://image.tmdb.org/t/p/w342/r6ISuJLJ5U9MACu8lyCGmdZcHq3.jpg",
-        "runtime": 135,
-        "title": "La maledizione della prima luna",
-        "tmdb_id": 22,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 23283,
-        "year": 2003
-      },
-      {
-        "genres": [
-          "Azione",
-          "Avventura",
-          "Animazione",
-          "Famiglia",
-          "Fantasy"
-        ],
-        "overview": "Babbo Natale, la Fatina dei denti, il Coniglio di Pasqua e Sandman proteggono i bambini di tutto il mondo, offrendo loro non solo i doni materiali ma anche la capacità di meravigliarsi, di fantasticare, di sperare, di sognare. Li ha scelti tanto tempo fa l'Uomo nella Luna, il sag",
-        "poster": "https://image.tmdb.org/t/p/w342/kxJCpgyKFV017a4L6lw7t0gcoiD.jpg",
-        "runtime": 90,
-        "title": "Le 5 leggende",
-        "tmdb_id": 81188,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 7388,
-        "year": 2012
-      },
-      {
-        "genres": [
-          "Azione",
-          "Avventura",
-          "Fantasy"
-        ],
-        "overview": "All'inizio del X secolo, il giovane Amleth, un principe norreno, vede suo padre, il re Aurvandil, venire assassinato dallo zio Fjölnir che usurpa il trono e costringe la vedova, Gudrun, a restargli accanto come regina. Allontanatosi dal regno, vent'anni dopo Amleth è diventato un",
-        "poster": "https://image.tmdb.org/t/p/w342/et7Rkt23u2K98Jlf7o5jmIxdjqN.jpg",
-        "runtime": 137,
-        "title": "The Northman",
-        "tmdb_id": 639933,
-        "type": "movie",
-        "vote": 7.0,
-        "vote_count": 5497,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Avventura",
-          "Fantasy",
-          "Azione"
-        ],
-        "overview": "Gandalf riunisce tredici nani e convince l'hobbit Bilbo Baggins ad aggregarsi al gruppo e lasciare la tranquillità del suo villaggio. La compagnia intraprende un viaggio nella Terra di Mezzo, riportando i nani nell'antico regno.",
-        "poster": "https://image.tmdb.org/t/p/w342/uoMnJrqlUmEc9etXvD2swUr1Tvu.jpg",
-        "runtime": 169,
-        "title": "Lo Hobbit: Un viaggio inaspettato",
-        "tmdb_id": 49051,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 20505,
-        "year": 2012
-      },
-      {
-        "genres": [
-          "Fantasy",
-          "Azione",
-          "Avventura"
-        ],
-        "overview": "Stephen Strange fa terribili incubi, in cui un suo alter ego fugge con una ragazzina in uno scenario surreale. Cerca di raggiungere un arcano libro bianco, ma un demone vuole invece prendere il controllo della ragazza e rubarle i poteri transdimensionali - uccidendola nel mentre.",
-        "poster": "https://image.tmdb.org/t/p/w342/fh62tD1EuavkTpEgVA7U4V7d2Yj.jpg",
-        "runtime": 126,
-        "title": "Doctor Strange nel Multiverso della Follia",
-        "tmdb_id": 453395,
-        "type": "movie",
-        "vote": 7.2,
-        "vote_count": 11337,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Azione",
-          "Avventura",
-          "Fantasy"
-        ],
-        "overview": "Prima di essere Wonder Woman, Diana era la principessa delle Amazzoni, addestrata per diventare una guerriera invincibile e cresciuta su un’isola paradisiaca protetta. Quando un pilota americano si schianta sulla costa e avverte di un enorme conflitto che infuria nel mondo estern",
-        "poster": "https://image.tmdb.org/t/p/w342/paKWqpEGiHilKfpFKuHXXkFpYNn.jpg",
-        "runtime": 141,
-        "title": "Wonder Woman",
-        "tmdb_id": 297762,
-        "type": "movie",
-        "vote": 7.2,
-        "vote_count": 21503,
-        "year": 2017
-      },
-      {
-        "genres": [
-          "Fantasy",
-          "Avventura",
-          "Azione"
-        ],
-        "overview": "Stephen Strange è un neurochirurgo dal talento straordinario e dall'ego smisurato. Incapace di accontentarsi di salvare delle singole vite, ambisce a qualcosa che vada oltre e che rivoluzioni la medicina conosciuta. Dopo un grave incidente d'auto perde l'uso delle terminazioni ne",
-        "poster": "https://image.tmdb.org/t/p/w342/uH0dFlOQI6V613yTiGTvg3PMJum.jpg",
-        "runtime": 115,
-        "title": "Doctor Strange",
-        "tmdb_id": 284052,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 24399,
-        "year": 2016
       }
     ],
     "movie:1419406": [
@@ -1652,7 +1399,7 @@
         "tmdb_id": 1621552,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 1016,
+        "vote_count": 1019,
         "year": 2026
       },
       {
@@ -1668,7 +1415,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25526,
+        "vote_count": 25528,
         "year": 2012
       },
       {
@@ -1684,7 +1431,7 @@
         "tmdb_id": 155,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 37715,
+        "vote_count": 37719,
         "year": 2008
       },
       {
@@ -1732,7 +1479,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28929,
+        "vote_count": 28934,
         "year": 2019
       }
     ],
@@ -1750,7 +1497,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25526,
+        "vote_count": 25528,
         "year": 2012
       },
       {
@@ -1831,7 +1578,7 @@
         "tmdb_id": 1621552,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 1016,
+        "vote_count": 1019,
         "year": 2026
       },
       {
@@ -1882,7 +1629,7 @@
         "tmdb_id": 286217,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 22327,
+        "vote_count": 22329,
         "year": 2015
       },
       {
@@ -1898,7 +1645,7 @@
         "tmdb_id": 118340,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 30864,
+        "vote_count": 30867,
         "year": 2014
       },
       {
@@ -1930,7 +1677,7 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25567,
+        "vote_count": 25570,
         "year": 2015
       },
       {
@@ -1946,7 +1693,7 @@
         "tmdb_id": 76341,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 25144,
+        "vote_count": 25149,
         "year": 2015
       },
       {
@@ -1962,7 +1709,7 @@
         "tmdb_id": 68721,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 24353,
+        "vote_count": 24354,
         "year": 2013
       },
       {
@@ -1996,99 +1743,8 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24346,
+        "vote_count": 24348,
         "year": 2015
-      }
-    ],
-    "movie:1765072": [
-      {
-        "genres": [
-          "Documentario",
-          "Musica"
-        ],
-        "overview": "Dopo anni sotto i riflettori, Selena Gomez conquista una fama inimmaginabile. Ma proprio quando raggiunge un nuovo apice, una svolta inaspettata la trascina nell’oscurità. Questo documentario schietto e intimo ripercorre il suo viaggio di sei anni verso una nuova luce.",
-        "poster": "https://image.tmdb.org/t/p/w342/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
-        "runtime": 95,
-        "title": "Selena Gomez: My Mind & Me",
-        "tmdb_id": 1022256,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 642,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Documentario",
-          "Dramma"
-        ],
-        "overview": "Il conduttore racconta la sua vita e la storia evoluzionistica della vita sulla Terra, soffrendo per la scomparsa di aree selvagge e proponendo prospettive per il futuro.",
-        "poster": "https://image.tmdb.org/t/p/w342/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
-        "runtime": 83,
-        "title": "David Attenborough: una vita sul nostro pianeta",
-        "tmdb_id": 664280,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 492,
-        "year": 2020
-      },
-      {
-        "genres": [
-          "Documentario",
-          "Musica",
-          "Storia"
-        ],
-        "overview": "Giuseppe Tornatore, regista premio Oscar, rende omaggio all'amico e collaboratore Ennio Morricone, ripercorrendo la vita e le opere del leggendario compositore. Lo aiutano le interviste a rinomati registi e musicisti, le registrazioni di alcuni acclamato tour mondiali del maestro",
-        "poster": "https://image.tmdb.org/t/p/w342/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
-        "runtime": 150,
-        "title": "Ennio",
-        "tmdb_id": 396194,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 399,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Documentario"
-        ],
-        "overview": "Carl Sagan copre una vasta gamma di argomenti scientifici, tra cui l'origine della vita e la prospettiva del nostro posto nell'universo.",
-        "poster": "https://image.tmdb.org/t/p/w342/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
-        "runtime": 0,
-        "title": "Cosmo",
-        "tmdb_id": 1430,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 471,
-        "year": 1980
-      },
-      {
-        "genres": [
-          "Documentario"
-        ],
-        "overview": "Pianeta Terra è la prima serie naturalistica girata interamente in HD (alta definizione); un viaggio tra i diversi habitat della Terra, alla scoperta delle forme di vita più affascinanti e dei fenomeni naturali più spettacolari. In oltre 4 anni di riprese sono state realizzate se",
-        "poster": "https://image.tmdb.org/t/p/w342/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
-        "runtime": 0,
-        "title": "Pianeta Terra",
-        "tmdb_id": 1044,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 1352,
-        "year": 2006
-      },
-      {
-        "genres": [
-          "Documentario",
-          "Storia"
-        ],
-        "overview": "Il film ricostruisce i crimini commessi dai nazisti nei campi di concentramento durante la Seconda Guerra Mondiale. Tutti i protagonisti si dichiarano innocenti: di chi è allora la colpa di questi crimini? Resnais compie un viaggio oltre i limiti dell'orrore per tenere desta la n",
-        "poster": "https://image.tmdb.org/t/p/w342/8MoSfr50lHOC39Tox5DtJBegc1q.jpg",
-        "runtime": 32,
-        "title": "Notte e nebbia",
-        "tmdb_id": 803,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 604,
-        "year": 1956
       }
     ],
     "movie:2062": [
@@ -2227,7 +1883,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19436,
+        "vote_count": 19437,
         "year": 2001
       }
     ],
@@ -2278,7 +1934,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 27056,
+        "vote_count": 27058,
         "year": 2010
       },
       {
@@ -2378,7 +2034,7 @@
         "tmdb_id": 122,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 28101,
+        "vote_count": 28104,
         "year": 2003
       },
       {
@@ -2394,24 +2050,8 @@
         "tmdb_id": 121,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 25234,
+        "vote_count": 25236,
         "year": 2002
-      },
-      {
-        "genres": [
-          "Avventura",
-          "Azione",
-          "Fantasy"
-        ],
-        "overview": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
-        "poster": "https://image.tmdb.org/t/p/w342/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
-        "runtime": 173,
-        "title": "Odissea",
-        "tmdb_id": 1368337,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 6139,
-        "year": 2026
       },
       {
         "genres": [
@@ -2426,7 +2066,7 @@
         "tmdb_id": 120,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 29154,
+        "vote_count": 29156,
         "year": 2001
       },
       {
@@ -2495,6 +2135,22 @@
         "vote": 7.4,
         "vote_count": 20505,
         "year": 2012
+      },
+      {
+        "genres": [
+          "Fantasy",
+          "Azione",
+          "Avventura"
+        ],
+        "overview": "Stephen Strange fa terribili incubi, in cui un suo alter ego fugge con una ragazzina in uno scenario surreale. Cerca di raggiungere un arcano libro bianco, ma un demone vuole invece prendere il controllo della ragazza e rubarle i poteri transdimensionali - uccidendola nel mentre.",
+        "poster": "https://image.tmdb.org/t/p/w342/fh62tD1EuavkTpEgVA7U4V7d2Yj.jpg",
+        "runtime": 126,
+        "title": "Doctor Strange nel Multiverso della Follia",
+        "tmdb_id": 453395,
+        "type": "movie",
+        "vote": 7.2,
+        "vote_count": 11337,
+        "year": 2022
       }
     ],
     "movie:238": [
@@ -2527,7 +2183,7 @@
         "tmdb_id": 61889,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 5569,
+        "vote_count": 5570,
         "year": 2015
       },
       {
@@ -2565,22 +2221,6 @@
       {
         "genres": [
           "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3026,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Crime",
           "Dramma"
         ],
         "overview": "La trama dell'opera è basata sulla lotta tra una speciale unità di polizia e una potente banda che controlla il traffico di stupefacenti. La particolarità e l'innovazione della serie sta, oltre che nell'accurato realismo dei personaggi, siano essi poliziotti o membri delle gang, ",
@@ -2590,7 +2230,7 @@
         "tmdb_id": 1438,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2961,
+        "vote_count": 2962,
         "year": 2002
       },
       {
@@ -2606,7 +2246,7 @@
         "tmdb_id": 1405,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 6130,
+        "vote_count": 6133,
         "year": 2006
       },
       {
@@ -2621,8 +2261,23 @@
         "tmdb_id": 1396,
         "type": "tv",
         "vote": 9.0,
-        "vote_count": 19351,
+        "vote_count": 19355,
         "year": 2008
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
+        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
+        "runtime": 142,
+        "title": "Le ali della libertà",
+        "tmdb_id": 278,
+        "type": "movie",
+        "vote": 8.7,
+        "vote_count": 32145,
+        "year": 1994
       }
     ],
     "movie:278": [
@@ -2671,7 +2326,7 @@
         "tmdb_id": 61889,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 5569,
+        "vote_count": 5570,
         "year": 2015
       },
       {
@@ -2709,22 +2364,6 @@
       {
         "genres": [
           "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3026,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Crime",
           "Dramma"
         ],
         "overview": "La trama dell'opera è basata sulla lotta tra una speciale unità di polizia e una potente banda che controlla il traffico di stupefacenti. La particolarità e l'innovazione della serie sta, oltre che nell'accurato realismo dei personaggi, siano essi poliziotti o membri delle gang, ",
@@ -2734,7 +2373,7 @@
         "tmdb_id": 1438,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2961,
+        "vote_count": 2962,
         "year": 2002
       },
       {
@@ -2750,8 +2389,23 @@
         "tmdb_id": 1405,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 6130,
+        "vote_count": 6133,
         "year": 2006
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Un insegnante di chimica con un cancro allo stadio terminale comincia a produrre e spacciare metanfetamina con un suo ex studente per assicurare un futuro alla famiglia.",
+        "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+        "runtime": 0,
+        "title": "Breaking Bad",
+        "tmdb_id": 1396,
+        "type": "tv",
+        "vote": 9.0,
+        "vote_count": 19355,
+        "year": 2008
       }
     ],
     "movie:346": [
@@ -2787,7 +2441,7 @@
         "tmdb_id": 1311031,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2439,
+        "vote_count": 2441,
         "year": 2025
       },
       {
@@ -2803,7 +2457,7 @@
         "tmdb_id": 98,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22104,
+        "vote_count": 22108,
         "year": 2000
       },
       {
@@ -2849,7 +2503,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23731,
+        "vote_count": 23732,
         "year": 2005
       },
       {
@@ -2933,7 +2587,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24346,
+        "vote_count": 24348,
         "year": 2015
       },
       {
@@ -2952,22 +2606,6 @@
         "vote": 8.5,
         "vote_count": 1689,
         "year": 2024
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 735,
-        "year": 2023
       },
       {
         "genres": [
@@ -2999,7 +2637,7 @@
         "tmdb_id": 1311031,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2439,
+        "vote_count": 2441,
         "year": 2025
       },
       {
@@ -3017,6 +2655,22 @@
         "vote": 8.6,
         "vote_count": 1582,
         "year": 2014
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
+        "poster": "https://image.tmdb.org/t/p/w342/dSJ7jHhmfnrcNrEJVmH6uW9TdLz.jpg",
+        "runtime": 0,
+        "title": "Tokyo Godfathers",
+        "tmdb_id": 13398,
+        "type": "movie",
+        "vote": 7.9,
+        "vote_count": 1605,
+        "year": 2003
       }
     ],
     "movie:378064": [
@@ -3033,7 +2687,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13314,
+        "vote_count": 13315,
         "year": 2016
       },
       {
@@ -3067,7 +2721,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24346,
+        "vote_count": 24348,
         "year": 2015
       },
       {
@@ -3086,22 +2740,6 @@
         "vote": 8.5,
         "vote_count": 1689,
         "year": 2024
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 735,
-        "year": 2023
       },
       {
         "genres": [
@@ -3133,7 +2771,7 @@
         "tmdb_id": 1311031,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2439,
+        "vote_count": 2441,
         "year": 2025
       },
       {
@@ -3151,6 +2789,22 @@
         "vote": 8.6,
         "vote_count": 1582,
         "year": 2014
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
+        "poster": "https://image.tmdb.org/t/p/w342/dSJ7jHhmfnrcNrEJVmH6uW9TdLz.jpg",
+        "runtime": 0,
+        "title": "Tokyo Godfathers",
+        "tmdb_id": 13398,
+        "type": "movie",
+        "vote": 7.9,
+        "vote_count": 1605,
+        "year": 2003
       }
     ],
     "movie:396194": [
@@ -3249,20 +2903,6 @@
       },
       {
         "genres": [
-          "Documentario"
-        ],
-        "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
-        "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
-        "runtime": 0,
-        "title": "You Can See Everything",
-        "tmdb_id": 1765072,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 587,
-        "year": 2026
-      },
-      {
-        "genres": [
           "Dramma",
           "Guerra",
           "Romance",
@@ -3277,6 +2917,20 @@
         "vote": 7.3,
         "vote_count": 979,
         "year": 2005
+      },
+      {
+        "genres": [
+          "Documentario"
+        ],
+        "overview": "Carl Sagan copre una vasta gamma di argomenti scientifici, tra cui l'origine della vita e la prospettiva del nostro posto nell'universo.",
+        "poster": "https://image.tmdb.org/t/p/w342/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
+        "runtime": 0,
+        "title": "Cosmo",
+        "tmdb_id": 1430,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 471,
+        "year": 1980
       }
     ],
     "movie:414906": [
@@ -3521,7 +3175,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25411,
+        "vote_count": 25415,
         "year": 2009
       },
       {
@@ -3542,22 +3196,6 @@
       }
     ],
     "movie:466420": [
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3026,
-        "year": 2022
-      },
       {
         "genres": [
           "Azione",
@@ -3640,6 +3278,22 @@
       {
         "genres": [
           "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3026,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
           "Dramma"
         ],
         "overview": "Una serie antologica su crimini o assassini di alto profilo che hanno catturato l'attenzione e la notorietà del pubblico come Jeffry Dahmer, i fatelli Menendez e Ed Gein.",
@@ -3683,7 +3337,7 @@
         "tmdb_id": 155,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 37715,
+        "vote_count": 37719,
         "year": 2008
       },
       {
@@ -3764,7 +3418,7 @@
         "tmdb_id": 1621552,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 1016,
+        "vote_count": 1019,
         "year": 2026
       },
       {
@@ -3798,7 +3452,7 @@
         "tmdb_id": 70160,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 24338,
+        "vote_count": 24339,
         "year": 2012
       }
     ],
@@ -3817,7 +3471,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19436,
+        "vote_count": 19437,
         "year": 2001
       },
       {
@@ -3835,22 +3489,6 @@
         "vote": 8.3,
         "vote_count": 9582,
         "year": 1997
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Fantasy",
-          "Avventura"
-        ],
-        "overview": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo",
-        "poster": "https://image.tmdb.org/t/p/w342/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
-        "runtime": 0,
-        "title": "Wildwood - I segreti del bosco proibito",
-        "tmdb_id": 791523,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 511,
-        "year": 2026
       },
       {
         "genres": [
@@ -3940,6 +3578,23 @@
         "vote": 8.2,
         "vote_count": 9488,
         "year": 2022
+      },
+      {
+        "genres": [
+          "Avventura",
+          "Animazione",
+          "Famiglia",
+          "Fantasy"
+        ],
+        "overview": "Una piccola creatura del bosco e un maestoso uccello si scambiano improvvisamente di corpo e devono fare squadra per sopravvivere all'avventura più folle della loro vita.",
+        "poster": "https://image.tmdb.org/t/p/w342/uCRXsCpMZJDrxAAXJC2xHOz6r9T.jpg",
+        "runtime": 102,
+        "title": "Swapped - Al tuo posto",
+        "tmdb_id": 1007757,
+        "type": "movie",
+        "vote": 8.8,
+        "vote_count": 2355,
+        "year": 2026
       }
     ],
     "movie:508965": [
@@ -4203,7 +3858,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19436,
+        "vote_count": 19437,
         "year": 2001
       },
       {
@@ -4253,7 +3908,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13314,
+        "vote_count": 13315,
         "year": 2016
       },
       {
@@ -4269,7 +3924,7 @@
         "tmdb_id": 13,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31174,
+        "vote_count": 31177,
         "year": 1994
       },
       {
@@ -4498,7 +4153,7 @@
         "tmdb_id": 93405,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 18051,
+        "vote_count": 18053,
         "year": 2021
       },
       {
@@ -4512,7 +4167,7 @@
         "tmdb_id": 87108,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 8679,
+        "vote_count": 8681,
         "year": 2019
       },
       {
@@ -4549,22 +4204,6 @@
       },
       {
         "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3026,
-        "year": 2022
-      },
-      {
-        "genres": [
           "Dramma"
         ],
         "overview": "Charlie e Nick scoprono che la loro amicizia potrebbe essere qualcosa di più mentre si destreggiano tra la scuola e l'amore adolescenziale in questa serie di formazione.",
@@ -4588,7 +4227,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 6008,
+        "vote_count": 6009,
         "year": 2020
       },
       {
@@ -4604,6 +4243,21 @@
         "type": "tv",
         "vote": 7.5,
         "vote_count": 1531,
+        "year": 2020
+      },
+      {
+        "genres": [
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Un fatidico weekend fuori casa che si conclude in tragedia accende la passione di Alma e spinge questa donna sposata a dubitare di chi le sta accanto.",
+        "poster": "https://image.tmdb.org/t/p/w342/6zeyla3S5RKYdXIn0tFkQof2d6I.jpg",
+        "runtime": 0,
+        "title": "Oscuro desiderio",
+        "tmdb_id": 105214,
+        "type": "tv",
+        "vote": 7.3,
+        "vote_count": 4291,
         "year": 2020
       }
     ],
@@ -4622,7 +4276,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19436,
+        "vote_count": 19437,
         "year": 2001
       },
       {
@@ -4638,7 +4292,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23283,
+        "vote_count": 23285,
         "year": 2003
       },
       {
@@ -4672,7 +4326,7 @@
         "tmdb_id": 120,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 29154,
+        "vote_count": 29156,
         "year": 2001
       },
       {
@@ -4703,7 +4357,7 @@
         "tmdb_id": 672,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 24575,
+        "vote_count": 24576,
         "year": 2002
       },
       {
@@ -4719,7 +4373,7 @@
         "tmdb_id": 121,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 25234,
+        "vote_count": 25236,
         "year": 2002
       },
       {
@@ -4734,7 +4388,7 @@
         "tmdb_id": 674,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23120,
+        "vote_count": 23121,
         "year": 2005
       }
     ],
@@ -4768,7 +4422,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23283,
+        "vote_count": 23285,
         "year": 2003
       },
       {
@@ -4783,7 +4437,7 @@
         "tmdb_id": 673,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 24172,
+        "vote_count": 24174,
         "year": 2004
       },
       {
@@ -4798,24 +4452,8 @@
         "tmdb_id": 671,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 30855,
+        "vote_count": 30856,
         "year": 2001
-      },
-      {
-        "genres": [
-          "Avventura",
-          "Azione",
-          "Fantasy"
-        ],
-        "overview": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
-        "poster": "https://image.tmdb.org/t/p/w342/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
-        "runtime": 173,
-        "title": "Odissea",
-        "tmdb_id": 1368337,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 6139,
-        "year": 2026
       },
       {
         "genres": [
@@ -4831,7 +4469,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19436,
+        "vote_count": 19437,
         "year": 2001
       },
       {
@@ -4864,6 +4502,22 @@
         "vote": 7.7,
         "vote_count": 21652,
         "year": 2007
+      },
+      {
+        "genres": [
+          "Avventura",
+          "Fantasy",
+          "Azione"
+        ],
+        "overview": "Le forze di Sauron hanno attaccato la capitale di Gondor, Minas Tirith, nel suo assedio finale contro l'umanità. Tenuto da un debole sovrintendente, quello che una volta era un fastoso regno non ha mai avuto così bisogno del proprio re. Mentre Gandalf tenta disperatamente di spin",
+        "poster": "https://image.tmdb.org/t/p/w342/eCua9No8HqVxGajDQrG8mvRCtJM.jpg",
+        "runtime": 201,
+        "title": "Il Signore degli Anelli - Il ritorno del re",
+        "tmdb_id": 122,
+        "type": "movie",
+        "vote": 8.5,
+        "vote_count": 28104,
+        "year": 2003
       }
     ],
     "movie:687163": [
@@ -4897,7 +4551,7 @@
         "tmdb_id": 284053,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 22957,
+        "vote_count": 22958,
         "year": 2017
       },
       {
@@ -4961,7 +4615,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 5923,
+        "vote_count": 5926,
         "year": 2025
       },
       {
@@ -4977,7 +4631,7 @@
         "tmdb_id": 634649,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 23806,
+        "vote_count": 23808,
         "year": 2021
       },
       {
@@ -4993,147 +4647,8 @@
         "tmdb_id": 157336,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 42322,
+        "vote_count": 42329,
         "year": 2014
-      }
-    ],
-    "movie:791523": [
-      {
-        "genres": [
-          "Animazione",
-          "Avventura",
-          "Fantasy",
-          "Azione"
-        ],
-        "overview": "L'Avatar Aang, l'ultimo dominatore dell'aria, scopre un antico potere che potrebbe salvare la sua civiltà dall'estinzione. Insieme ai suoi amici, deve trovarlo prima che cada nelle mani sbagliate e distrugga la pace per cui hanno sacrificato tutto.",
-        "poster": "https://image.tmdb.org/t/p/w342/4Nil4DQfBGymHuL2Q9nQwg27orY.jpg",
-        "runtime": 100,
-        "title": "Avatar Aang: L’ultimo dominatore dell’aria",
-        "tmdb_id": 980431,
-        "type": "movie",
-        "vote": 8.9,
-        "vote_count": 1525,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Avventura",
-          "Animazione",
-          "Famiglia",
-          "Fantasy"
-        ],
-        "overview": "Una piccola creatura del bosco e un maestoso uccello si scambiano improvvisamente di corpo e devono fare squadra per sopravvivere all'avventura più folle della loro vita.",
-        "poster": "https://image.tmdb.org/t/p/w342/uCRXsCpMZJDrxAAXJC2xHOz6r9T.jpg",
-        "runtime": 102,
-        "title": "Swapped - Al tuo posto",
-        "tmdb_id": 1007757,
-        "type": "movie",
-        "vote": 8.8,
-        "vote_count": 2353,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Fantasy",
-          "Animazione",
-          "Avventura"
-        ],
-        "overview": "Sophie ha diciotto anni e ogni giorno lavora instancabilmente nel negozio di cappelli del suo defunto padre. Un giorno, durante una rara escursione in città, per caso incontra il Mago Howl. Howl è ardito e bello, ma come tutti i maghi un po' smidollato. La Strega della Spazzatura",
-        "poster": "https://image.tmdb.org/t/p/w342/5Sr9s8ZesaDKQhZl2fMuvOxIaxQ.jpg",
-        "runtime": 0,
-        "title": "Il castello errante di Howl",
-        "tmdb_id": 4935,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 11806,
-        "year": 2004
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Famiglia",
-          "Fantasy",
-          "Avventura"
-        ],
-        "overview": "La piccola Chihiro non sopporta l'idea di traslocare e di perdere i propri amici, ma non può far niente per impedirlo. Proprio quando la famiglia è in viaggio verso la nuova casa, il padre imbocca una strada sterrata che termina davanti a un tunnel misterioso. I genitori sceglier",
-        "poster": "https://image.tmdb.org/t/p/w342/3PV6lq9BNmoyyDXr5tdNeeESEMn.jpg",
-        "runtime": 0,
-        "title": "La città incantata",
-        "tmdb_id": 129,
-        "type": "movie",
-        "vote": 8.5,
-        "vote_count": 19436,
-        "year": 2001
-      },
-      {
-        "genres": [
-          "Avventura",
-          "Fantasy",
-          "Animazione"
-        ],
-        "overview": "In seguito allo scontro con un animale posseduto da un demone il principe Ashitaka viene contaminato da una maledizione mortale. Si mette dunque in viaggio per scoprirne l'origine e chiedere una cura al grande Dio Bestia, l'unico in grado di guarirlo. Arrivato nelle regioni da cu",
-        "poster": "https://image.tmdb.org/t/p/w342/3alL6upCn0GX9Rp1RXtGzmJbEQa.jpg",
-        "runtime": 0,
-        "title": "Princess Mononoke",
-        "tmdb_id": 128,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 9582,
-        "year": 1997
-      },
-      {
-        "genres": [
-          "Famiglia",
-          "Commedia",
-          "Avventura",
-          "Fantasy",
-          "Animazione"
-        ],
-        "overview": "Un idraulico di Brooklyn di nome Mario viaggia attraverso il Regno dei Funghi con una principessa di nome Peach e un fungo antropomorfo di nome Toad per trovare il fratello di Mario, Luigi, e salvare il mondo da uno spietato mostro sputafuoco di nome Bowser.",
-        "poster": "https://image.tmdb.org/t/p/w342/tOFwmYtHWvbMCyegqOEclUB8IvV.jpg",
-        "runtime": 92,
-        "title": "Super Mario Bros. Il Film",
-        "tmdb_id": 502356,
-        "type": "movie",
-        "vote": 7.6,
-        "vote_count": 11434,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Azione",
-          "Avventura",
-          "Animazione",
-          "Famiglia",
-          "Fantasy"
-        ],
-        "overview": "Babbo Natale, la Fatina dei denti, il Coniglio di Pasqua e Sandman proteggono i bambini di tutto il mondo, offrendo loro non solo i doni materiali ma anche la capacità di meravigliarsi, di fantasticare, di sperare, di sognare. Li ha scelti tanto tempo fa l'Uomo nella Luna, il sag",
-        "poster": "https://image.tmdb.org/t/p/w342/kxJCpgyKFV017a4L6lw7t0gcoiD.jpg",
-        "runtime": 90,
-        "title": "Le 5 leggende",
-        "tmdb_id": 81188,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 7388,
-        "year": 2012
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Fantasy",
-          "Avventura",
-          "Famiglia"
-        ],
-        "overview": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello de",
-        "poster": "https://image.tmdb.org/t/p/w342/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
-        "runtime": 89,
-        "title": "Shrek",
-        "tmdb_id": 808,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 19776,
-        "year": 2001
       }
     ],
     "movie:838240": [
@@ -5201,7 +4716,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24346,
+        "vote_count": 24348,
         "year": 2015
       },
       {
@@ -5224,6 +4739,24 @@
       {
         "genres": [
           "Animazione",
+          "Azione",
+          "Fantasy",
+          "Dramma",
+          "Horror"
+        ],
+        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
+        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
+        "runtime": 0,
+        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
+        "tmdb_id": 1311031,
+        "type": "movie",
+        "vote": 8.8,
+        "vote_count": 2441,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Animazione",
           "Mistero",
           "Dramma"
         ],
@@ -5239,37 +4772,18 @@
       },
       {
         "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
+          "Commedia",
+          "Dramma"
         ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "overview": "Un muratore in crisi e un'imprenditrice insoddisfatta rimangono coinvolti in un incidente causato dalla rabbia al volante. La faida che segue fa emergere i loro istinti più cupi.",
+        "poster": "https://image.tmdb.org/t/p/w342/jVJvxBSk7nXTzyFZVAswPZuTQza.jpg",
         "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
+        "title": "BEEF - LO SCONTRO",
+        "tmdb_id": 154385,
         "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3026,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Azione",
-          "Fantasy",
-          "Dramma",
-          "Horror"
-        ],
-        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
-        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
-        "runtime": 0,
-        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
-        "tmdb_id": 1311031,
-        "type": "movie",
-        "vote": 8.8,
-        "vote_count": 2439,
-        "year": 2025
+        "vote": 7.8,
+        "vote_count": 1104,
+        "year": 2023
       }
     ],
     "movie:866398": [
@@ -5335,7 +4849,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25526,
+        "vote_count": 25528,
         "year": 2012
       },
       {
@@ -5351,7 +4865,7 @@
         "tmdb_id": 155,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 37715,
+        "vote_count": 37719,
         "year": 2008
       },
       {
@@ -5367,7 +4881,7 @@
         "tmdb_id": 1621552,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 1016,
+        "vote_count": 1019,
         "year": 2026
       },
       {
@@ -5418,7 +4932,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 5923,
+        "vote_count": 5926,
         "year": 2025
       },
       {
@@ -5434,7 +4948,7 @@
         "tmdb_id": 634649,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 23806,
+        "vote_count": 23808,
         "year": 2021
       },
       {
@@ -5466,7 +4980,7 @@
         "tmdb_id": 786892,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 5506,
+        "vote_count": 5508,
         "year": 2024
       },
       {
@@ -5554,22 +5068,6 @@
       },
       {
         "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3026,
-        "year": 2022
-      },
-      {
-        "genres": [
           "Action & Adventure",
           "Mistero",
           "Dramma"
@@ -5581,24 +5079,8 @@
         "tmdb_id": 93405,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 18051,
+        "vote_count": 18053,
         "year": 2021
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 735,
-        "year": 2023
       },
       {
         "genres": [
@@ -5662,6 +5144,39 @@
         "vote": 8.4,
         "vote_count": 2038,
         "year": 2024
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia",
+          "Fantascienza"
+        ],
+        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
+        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
+        "runtime": 102,
+        "title": "Il mio amico Robot",
+        "tmdb_id": 838240,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 887,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Action & Adventure",
+          "Dramma",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Un liceo diventa ground zero per un'epidemia di virus zombi. Gli studenti intrappolati devono combattere per uscire o trasformarsi in uno dei rabbiosi infetti.",
+        "poster": "https://image.tmdb.org/t/p/w342/9nBbvUnYK7N1k2P4bldLcCOCtNx.jpg",
+        "runtime": 0,
+        "title": "Non siamo più vivi",
+        "tmdb_id": 99966,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 4546,
+        "year": 2022
       }
     ],
     "tv:125988": [
@@ -5839,7 +5354,7 @@
         "tmdb_id": 4613,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 4552,
+        "vote_count": 4553,
         "year": 2001
       },
       {
@@ -5855,7 +5370,7 @@
         "tmdb_id": 44217,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 8092,
+        "vote_count": 8095,
         "year": 2013
       },
       {
@@ -5874,22 +5389,6 @@
         "vote": 8.5,
         "vote_count": 1689,
         "year": 2024
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 735,
-        "year": 2023
       },
       {
         "genres": [
@@ -5920,6 +5419,156 @@
         "vote": 8.2,
         "vote_count": 3005,
         "year": 2023
+      },
+      {
+        "genres": [
+          "Azione",
+          "Crime",
+          "Dramma",
+          "Thriller"
+        ],
+        "overview": "La polizia di Macao richiama in servizio un agente esperto nel tracciamento, attualmente in pensione, per aiutarli a catturare una pericolosa banda di ladri professionisti.",
+        "poster": "https://image.tmdb.org/t/p/w342/aTq2VZLuQzwfCPiBlWeJG8z6XKD.jpg",
+        "runtime": 142,
+        "title": "The Shadow's Edge - Colpo su colpo",
+        "tmdb_id": 1419406,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 1659,
+        "year": 2025
+      }
+    ],
+    "tv:12971": [
+      {
+        "genres": [
+          "Commedia",
+          "Action & Adventure",
+          "Animazione",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Tornati in Giappone dopo un allenamento in Cina, Ranma Saotome e suo padre Genma vengono ospitati dalla famiglia Tendo per unire le rispettive scuole di arti marziali. Qui il ragazzo scopre di dover sposare la giovane Akane, ma la convivenza viene stravolta da un bizzarro segreto",
+        "poster": "https://image.tmdb.org/t/p/w342/6LmWAQFMD2j8gTUGgmD8vq7xxyA.jpg",
+        "runtime": 0,
+        "title": "Ranma ½",
+        "tmdb_id": 57706,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 1563,
+        "year": 1989
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Sci-Fi & Fantasy",
+          "Action & Adventure"
+        ],
+        "overview": "Dotato di una straordinaria forza fisica, il liceale Yuji Itadori ingoia il dito dello Spettro  Bifronte per salvare il suo amico, diventando l'ospite di Ryomen Sukuna, il Re delle Maledizioni. Sotto la tutela del potente stregone Satoru Gojo, Yuji entra nell'Istituto di Magia di",
+        "poster": "https://image.tmdb.org/t/p/w342/zKFkzRn1UyE11Jv9CJjVmvmQFvR.jpg",
+        "runtime": 0,
+        "title": "Jujutsu Kaisen",
+        "tmdb_id": 95479,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 4776,
+        "year": 2020
+      },
+      {
+        "genres": [
+          "Action & Adventure",
+          "Animazione",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "In un mondo in cui la gran parte della popolazione possiede superpoteri chiamati Quirk, il giovane Izuku Midoriya nasce tragicamente privo di alcuna abilità. Nonostante le avversità, il suo incrollabile senso di giustizia colpisce All Might, l'eroe numero uno, che decide di eredi",
+        "poster": "https://image.tmdb.org/t/p/w342/dmUuNVWAJumRkDNuauFaLSvga00.jpg",
+        "runtime": 0,
+        "title": "My Hero Academia",
+        "tmdb_id": 65930,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 5453,
+        "year": 2016
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Sci-Fi & Fantasy",
+          "Action & Adventure"
+        ],
+        "overview": "Rick è uno scienziato che si è trasferito dalla famiglia di sua figlia Beth, una veterinaria e cardiochirurga per equini. Passa la maggior parte del suo tempo inventando vari gadget high-tech e portando con sé il giovane nipote Morty (e successivamente la nipote Summer) in perico",
+        "poster": "https://image.tmdb.org/t/p/w342/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
+        "runtime": 0,
+        "title": "Rick and Morty",
+        "tmdb_id": 60625,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 11687,
+        "year": 2013
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Action & Adventure",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Naruto è un giovane ninja ribelle ed emarginato a causa di un demone sigillato nel suo corpo. Nonostante sia sempre lasciato ai margini dagli abitanti del Villaggio della Foglia, lui sogna di diventare Hokage per difendere tutti.",
+        "poster": "https://image.tmdb.org/t/p/w342/mErFfyQuQ9kkbsR30d8CkZf0Z6s.jpg",
+        "runtime": 0,
+        "title": "Naruto",
+        "tmdb_id": 46260,
+        "type": "tv",
+        "vote": 8.4,
+        "vote_count": 6226,
+        "year": 2002
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Action & Adventure",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "La serie si svolge due anni e mezzo dopo che Naruto parte per allenarsi con Jiraiya. Al suo ritorno, Naruto scopre che tutti lo hanno superato di grado, e lui è rimasto indietro. Tuttavia, l'obiettivo di Naruto è sempre quello di salvare Sasuke, per questo dovrà affrontare nemici",
+        "poster": "https://image.tmdb.org/t/p/w342/qOxedwaJzdms2alAmIEHEnDeDzg.jpg",
+        "runtime": 0,
+        "title": "Naruto Shippuden",
+        "tmdb_id": 31910,
+        "type": "tv",
+        "vote": 8.5,
+        "vote_count": 8895,
+        "year": 2007
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Action & Adventure",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Dopo la sconfitta di Majin Buu, la Terra vive un periodo di pace. Ma nell'Universo 7 si risveglia Beerus, il temibile Dio della Distruzione, incuriosito da una profezia che parla di un guerriero Saiyan capace di tenergli testa. Seguendo queste voci, Beerus arriva sulla Terra e in",
+        "poster": "https://image.tmdb.org/t/p/w342/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+        "runtime": 0,
+        "title": "Dragon Ball Super: Beerus",
+        "tmdb_id": 312359,
+        "type": "tv",
+        "vote": 9.6,
+        "vote_count": 447,
+        "year": 2026
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Commedia",
+          "Action & Adventure",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Mordecai la ghiandaia azzurra, e Rigby il procione sono amici per la pelle e lavorano – o meglio, fanno finta di lavorare – per Benson, un distributore di gomme da masticare che amministra un grande parco. Gli altri personaggi che popolano lo spazio verde sono Skips, uno yeti ing",
+        "poster": "https://image.tmdb.org/t/p/w342/mS5SLxMYcKfUxA0utBSR5MOAWWr.jpg",
+        "runtime": 0,
+        "title": "Regular Show",
+        "tmdb_id": 31132,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 2362,
+        "year": 2010
       }
     ],
     "tv:13916": [
@@ -5957,7 +5606,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3699,
+        "vote_count": 3700,
         "year": 2012
       },
       {
@@ -5989,7 +5638,7 @@
         "tmdb_id": 246,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5297,
+        "vote_count": 5298,
         "year": 2005
       },
       {
@@ -6005,7 +5654,7 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8902,
+        "vote_count": 8904,
         "year": 2005
       },
       {
@@ -6087,7 +5736,7 @@
         "tmdb_id": 1405,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 6130,
+        "vote_count": 6133,
         "year": 2006
       },
       {
@@ -6119,7 +5768,7 @@
         "tmdb_id": 61889,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 5569,
+        "vote_count": 5570,
         "year": 2015
       },
       {
@@ -6141,22 +5790,6 @@
       {
         "genres": [
           "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3026,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Crime",
           "Dramma"
         ],
         "overview": "La trama dell'opera è basata sulla lotta tra una speciale unità di polizia e una potente banda che controlla il traffico di stupefacenti. La particolarità e l'innovazione della serie sta, oltre che nell'accurato realismo dei personaggi, siano essi poliziotti o membri delle gang, ",
@@ -6166,7 +5799,7 @@
         "tmdb_id": 1438,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2961,
+        "vote_count": 2962,
         "year": 2002
       },
       {
@@ -6181,8 +5814,23 @@
         "tmdb_id": 278,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 32140,
+        "vote_count": 32145,
         "year": 1994
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produtto",
+        "poster": "https://image.tmdb.org/t/p/w342/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
+        "runtime": 175,
+        "title": "Il padrino",
+        "tmdb_id": 238,
+        "type": "movie",
+        "vote": 8.7,
+        "vote_count": 24218,
+        "year": 1972
       }
     ],
     "tv:1405": [
@@ -6247,7 +5895,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4222,
+        "vote_count": 4224,
         "year": 2018
       },
       {
@@ -6280,7 +5928,7 @@
         "tmdb_id": 69050,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13845,
+        "vote_count": 13846,
         "year": 2017
       },
       {
@@ -6312,7 +5960,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6969,
+        "vote_count": 6971,
         "year": 2010
       }
     ],
@@ -6330,7 +5978,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6806,
+        "vote_count": 6807,
         "year": 2011
       },
       {
@@ -6427,7 +6075,7 @@
         "tmdb_id": 85271,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13123,
+        "vote_count": 13126,
         "year": 2021
       },
       {
@@ -6462,7 +6110,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -6530,7 +6178,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3699,
+        "vote_count": 3700,
         "year": 2012
       },
       {
@@ -6595,7 +6243,7 @@
         "tmdb_id": 598,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8747,
+        "vote_count": 8749,
         "year": 2002
       },
       {
@@ -6627,7 +6275,7 @@
         "tmdb_id": 61889,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 5569,
+        "vote_count": 5570,
         "year": 2015
       },
       {
@@ -6666,22 +6314,6 @@
         "genres": [
           "Crime",
           "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3026,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
           "Mistero"
         ],
         "overview": "Dexter Morgan, all'apparenza un tranquillo e metodico tecnico della polizia scientifica di Miami, è in realtà un feroce e spietato serial killer, che però agisce seguendo un proprio rigoroso codice: uccidere soltanto criminali che sono sfuggiti alla giustizia.",
@@ -6691,7 +6323,7 @@
         "tmdb_id": 1405,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 6130,
+        "vote_count": 6133,
         "year": 2006
       },
       {
@@ -6706,138 +6338,23 @@
         "tmdb_id": 1396,
         "type": "tv",
         "vote": 9.0,
-        "vote_count": 19351,
+        "vote_count": 19355,
         "year": 2008
-      }
-    ],
-    "tv:153312": [
-      {
-        "genres": [
-          "Commedia",
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Quando l'aristocratico Eddie eredita le proprietà di famiglia, trova anche un enorme impero della marijuana... i cui proprietari non hanno nessuna intenzione di andarsene.",
-        "poster": "https://image.tmdb.org/t/p/w342/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
-        "runtime": 0,
-        "title": "The Gentlemen",
-        "tmdb_id": 236235,
-        "type": "tv",
-        "vote": 7.9,
-        "vote_count": 1123,
-        "year": 2024
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
-        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
-        "runtime": 180,
-        "title": "The Wolf of Wall Street",
-        "tmdb_id": 106646,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 27196,
-        "year": 2013
-      },
-      {
-        "genres": [
-          "Crime",
-          "Storia",
-          "Dramma"
-        ],
-        "overview": "All’inizio del XX secolo, la scoperta del petrolio trasformò l’esistenza degli Osage che diventarono da un giorno all’altro immensamente ricchi. L’improvviso benessere di questi nativi americani attirò l’interesse dei bianchi che iniziarono a manipolare, estorcere e sottrarre con",
-        "poster": "https://image.tmdb.org/t/p/w342/l7CXClIApqEWrUaaSNFBMvFtKQ2.jpg",
-        "runtime": 206,
-        "title": "Killers of the Flower Moon",
-        "tmdb_id": 466420,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 4569,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In questa serie animata musicale per adulti Charlie, la principessa dell’Inferno, persegue l’arduo scopo di riabilitare i demoni per ridurre in maniera pacifica la questione del sovrappopolamento nel suo regno. Per mettere fine allo sterminio annuale imposto dal Paradiso, apre un",
-        "poster": "https://image.tmdb.org/t/p/w342/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
-        "runtime": 0,
-        "title": "Hazbin Hotel",
-        "tmdb_id": 94954,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 1689,
-        "year": 2024
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Commedia",
-          "Fantascienza"
-        ],
-        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
-        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
-        "runtime": 102,
-        "title": "Il mio amico Robot",
-        "tmdb_id": 838240,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 887,
-        "year": 2023
       },
       {
         "genres": [
           "Dramma",
           "Crime"
         ],
-        "overview": "Jimmy Keene sta per scontare una condanna a 10 anni, ma riceve un'offerta incredibile, che potrebbe ridargli la libertà: deve riuscire a far confessare Larry Hall, un presunto killer. Compiere la missione si rivela una sfida senza precedenti.",
-        "poster": "https://image.tmdb.org/t/p/w342/qu312pwM61NPTr7nexvovCClDNP.jpg",
-        "runtime": 0,
-        "title": "Black Bird",
-        "tmdb_id": 155537,
-        "type": "tv",
-        "vote": 8.1,
-        "vote_count": 1154,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma"
-        ],
-        "overview": "Una serie antologica su crimini o assassini di alto profilo che hanno catturato l'attenzione e la notorietà del pubblico come Jeffry Dahmer, i fatelli Menendez e Ed Gein.",
-        "poster": "https://image.tmdb.org/t/p/w342/eybs7GZjX4AUS4Auhvx8MJN4K42.jpg",
-        "runtime": 0,
-        "title": "DAHMER - Mostro: la storia di Jeffrey Dahmer",
-        "tmdb_id": 113988,
-        "type": "tv",
-        "vote": 8.0,
-        "vote_count": 2999,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Commedia",
-          "Crime",
-          "Mistero"
-        ],
-        "overview": "L'egocentrico multimilardiario Miles Bron, proprietario della Alpha Industries, invita i suoi amici a una fuga sulla sua isola greca privata. Quando qualcuno viene trovato morto, l'investigatore Benoit Blanc si occupa del caso.",
-        "poster": "https://image.tmdb.org/t/p/w342/yhCxL5ebwiBwkmYrjL8gqJBZKNS.jpg",
-        "runtime": 139,
-        "title": "Glass Onion - Knives Out",
-        "tmdb_id": 661374,
+        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
+        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
+        "runtime": 142,
+        "title": "Le ali della libertà",
+        "tmdb_id": 278,
         "type": "movie",
-        "vote": 7.0,
-        "vote_count": 7529,
-        "year": 2022
+        "vote": 8.7,
+        "vote_count": 32145,
+        "year": 1994
       }
     ],
     "tv:2004": [
@@ -6975,22 +6492,6 @@
     "tv:200875": [
       {
         "genres": [
-          "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 735,
-        "year": 2023
-      },
-      {
-        "genres": [
           "Dramma",
           "Action & Adventure",
           "Mistero"
@@ -7049,7 +6550,7 @@
         "tmdb_id": 93405,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 18051,
+        "vote_count": 18053,
         "year": 2021
       },
       {
@@ -7097,8 +6598,24 @@
         "tmdb_id": 1413,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6351,
+        "vote_count": 6352,
         "year": 2011
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Mistero"
+        ],
+        "overview": "Dexter Morgan, all'apparenza un tranquillo e metodico tecnico della polizia scientifica di Miami, è in realtà un feroce e spietato serial killer, che però agisce seguendo un proprio rigoroso codice: uccidere soltanto criminali che sono sfuggiti alla giustizia.",
+        "poster": "https://image.tmdb.org/t/p/w342/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+        "runtime": 0,
+        "title": "Dexter",
+        "tmdb_id": 1405,
+        "type": "tv",
+        "vote": 8.2,
+        "vote_count": 6133,
+        "year": 2006
       }
     ],
     "tv:2190": [
@@ -7149,7 +6666,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -7164,7 +6681,7 @@
         "tmdb_id": 456,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 11262,
+        "vote_count": 11263,
         "year": 1989
       },
       {
@@ -7235,141 +6752,6 @@
         "year": 2007
       }
     ],
-    "tv:220542": [
-      {
-        "genres": [
-          "Action & Adventure",
-          "Animazione",
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Bruce Wayne, alias Batman, è impegnato nella crociata contro il crimine che invade le strade della sua città: Gotham City. Nonostante salvi numerosi civili e aiuti spesso la polizia tutti quanti dubitano di lui e hanno paura di incontrarlo. Ad aiutare Batman ci saranno però il su",
-        "poster": "https://image.tmdb.org/t/p/w342/159cvXOaHeZ7FFlk6t4hgjFkx4x.jpg",
-        "runtime": 0,
-        "title": "Batman: The Animated Series",
-        "tmdb_id": 2098,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 1960,
-        "year": 1992
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Commedia",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In questa serie animata musicale per adulti Charlie, la principessa dell’Inferno, persegue l’arduo scopo di riabilitare i demoni per ridurre in maniera pacifica la questione del sovrappopolamento nel suo regno. Per mettere fine allo sterminio annuale imposto dal Paradiso, apre un",
-        "poster": "https://image.tmdb.org/t/p/w342/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
-        "runtime": 0,
-        "title": "Hazbin Hotel",
-        "tmdb_id": 94954,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 1689,
-        "year": 2024
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Commedia",
-          "Fantascienza"
-        ],
-        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
-        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
-        "runtime": 102,
-        "title": "Il mio amico Robot",
-        "tmdb_id": 838240,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 887,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Centinaia di individui a corto di denaro accettano uno strano invito a competere in giochi per bambini. Li attende un premio invitante, ma la posta in gioco è mortale.",
-        "poster": "https://image.tmdb.org/t/p/w342/nW5rupC5zMeAGgGBYXkr8JL8Xq7.jpg",
-        "runtime": 0,
-        "title": "Squid Game",
-        "tmdb_id": 93405,
-        "type": "tv",
-        "vote": 7.8,
-        "vote_count": 18051,
-        "year": 2021
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Nel 1962, nella piccola cittadina di Derry, nel Maine, quattro ragazzini vivono vicino alla base della aeronautica militare che ospita un bunker destinato a progetti speciali. Partono alla ricerca di uno dei loro amici che è misteriosamente scomparso. Quattro mesi dopo, il maggio",
-        "poster": "https://image.tmdb.org/t/p/w342/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
-        "runtime": 0,
-        "title": "IT: Welcome to Derry",
-        "tmdb_id": 200875,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 1842,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Azione",
-          "Fantasy",
-          "Dramma",
-          "Horror"
-        ],
-        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
-        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
-        "runtime": 0,
-        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
-        "tmdb_id": 1311031,
-        "type": "movie",
-        "vote": 8.8,
-        "vote_count": 2439,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Uniti da una telefonata a mezzanotte, un agente dell'FBI e un'esperta di sicurezza informatica devono dipanare una rete sempre più fitta di complotti politici.",
-        "poster": "https://image.tmdb.org/t/p/w342/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
-        "runtime": 0,
-        "title": "The Night Agent",
-        "tmdb_id": 129552,
-        "type": "tv",
-        "vote": 7.7,
-        "vote_count": 1347,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Action & Adventure",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Sconfitto il Re Demone dopo un'impresa durata dieci anni, la maga elfica Frieren e la sua compagnia di eroi si sciolgono per tornare alla vita di tutti i giorni. Dotata di una longevità straordinaria, Frieren vede gli anni scorrere in un soffio finché la morte del compagno Himmel",
-        "poster": "https://image.tmdb.org/t/p/w342/8R68IpqR97EOxlKb6KgLsBAudsy.jpg",
-        "runtime": 0,
-        "title": "Frieren - Oltre la Fine del Viaggio",
-        "tmdb_id": 209867,
-        "type": "tv",
-        "vote": 8.8,
-        "vote_count": 1059,
-        "year": 2023
-      }
-    ],
     "tv:31132": [
       {
         "genres": [
@@ -7385,7 +6767,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -7404,7 +6786,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3699,
+        "vote_count": 3700,
         "year": 2012
       },
       {
@@ -7489,7 +6871,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7891,
+        "vote_count": 7894,
         "year": 2013
       },
       {
@@ -7556,7 +6938,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -7621,24 +7003,24 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7891,
+        "vote_count": 7894,
         "year": 2013
       },
       {
         "genres": [
           "Animazione",
-          "Action & Adventure",
-          "Sci-Fi & Fantasy"
+          "Sci-Fi & Fantasy",
+          "Action & Adventure"
         ],
-        "overview": "Un gruppo di mutanti usa le proprie doti incredibili per proteggere un mondo che li odia e li teme.",
-        "poster": "https://image.tmdb.org/t/p/w342/gU4ezBtf2K9t4AsYjbSsYd8Gzga.jpg",
+        "overview": "Sono passati cinque anni dal 23° torneo Tenkaichi e Goku vive pacificamente in montagna con Chichi e suo figlio Gohan. Un giorno, un'astronave sospetta arriva sulla Terra alla ricerca di un certo Kaarot.",
+        "poster": "https://image.tmdb.org/t/p/w342/b5JAc3LgLLO4KPivkQa6v2haDIg.jpg",
         "runtime": 0,
-        "title": "X-Men '97",
-        "tmdb_id": 138502,
+        "title": "Dragon Ball Z",
+        "tmdb_id": 12971,
         "type": "tv",
-        "vote": 8.7,
-        "vote_count": 946,
-        "year": 2024
+        "vote": 8.4,
+        "vote_count": 5101,
+        "year": 1989
       }
     ],
     "tv:31910": [
@@ -7705,7 +7087,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -7753,25 +7135,24 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7891,
+        "vote_count": 7894,
         "year": 2013
       },
       {
         "genres": [
           "Animazione",
-          "Action & Adventure",
           "Sci-Fi & Fantasy",
-          "Dramma"
+          "Action & Adventure"
         ],
-        "overview": "I fratelli Edward e Alphonse Elric sono due giovani alchimisti. Decisi a trovare un modo per riappropriarsi dei loro corpi originali, saranno costretti a mettere alla prova il loro legame e i loro desideri più e più volte, giungendo a conoscenza di nuovi procedimenti alchemici ed",
-        "poster": "https://image.tmdb.org/t/p/w342/vIkH7fUQf8Olo8Apq56FQLGDXOo.jpg",
+        "overview": "Sono passati cinque anni dal 23° torneo Tenkaichi e Goku vive pacificamente in montagna con Chichi e suo figlio Gohan. Un giorno, un'astronave sospetta arriva sulla Terra alla ricerca di un certo Kaarot.",
+        "poster": "https://image.tmdb.org/t/p/w342/b5JAc3LgLLO4KPivkQa6v2haDIg.jpg",
         "runtime": 0,
-        "title": "Fullmetal Alchemist: Brotherhood",
-        "tmdb_id": 31911,
+        "title": "Dragon Ball Z",
+        "tmdb_id": 12971,
         "type": "tv",
-        "vote": 8.7,
-        "vote_count": 2674,
-        "year": 2009
+        "vote": 8.4,
+        "vote_count": 5101,
+        "year": 1989
       }
     ],
     "tv:37854": [
@@ -7806,7 +7187,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -7877,7 +7258,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3699,
+        "vote_count": 3700,
         "year": 2012
       },
       {
@@ -7964,7 +7345,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -8096,7 +7477,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -8161,24 +7542,24 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7891,
+        "vote_count": 7894,
         "year": 2013
       },
       {
         "genres": [
           "Animazione",
-          "Action & Adventure",
-          "Sci-Fi & Fantasy"
+          "Sci-Fi & Fantasy",
+          "Action & Adventure"
         ],
-        "overview": "La giovane Kagome Higurashi, apparentemente una normale studentessa di scuola media, viene suo malgrado attratta nell'antico pozzo custodito nel tempio shinto della sua famiglia, e si ritrova così a viaggiare a ritroso nel tempo di cinquecento anni, sino all'epoca Sengoku.",
-        "poster": "https://image.tmdb.org/t/p/w342/5pMVrmb6tGmNAH0sX7guM9WbrU3.jpg",
+        "overview": "Sono passati cinque anni dal 23° torneo Tenkaichi e Goku vive pacificamente in montagna con Chichi e suo figlio Gohan. Un giorno, un'astronave sospetta arriva sulla Terra alla ricerca di un certo Kaarot.",
+        "poster": "https://image.tmdb.org/t/p/w342/b5JAc3LgLLO4KPivkQa6v2haDIg.jpg",
         "runtime": 0,
-        "title": "InuYasha",
-        "tmdb_id": 35610,
+        "title": "Dragon Ball Z",
+        "tmdb_id": 12971,
         "type": "tv",
-        "vote": 8.6,
-        "vote_count": 2128,
-        "year": 2000
+        "vote": 8.4,
+        "vote_count": 5101,
+        "year": 1989
       }
     ],
     "tv:48891": [
@@ -8195,24 +7576,8 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27196,
+        "vote_count": 27200,
         "year": 2013
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3026,
-        "year": 2022
       },
       {
         "genres": [
@@ -8248,6 +7613,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3026,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Thriller",
           "Crime",
           "Commedia"
@@ -8259,7 +7640,7 @@
         "tmdb_id": 680,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31598,
+        "vote_count": 31607,
         "year": 1994
       },
       {
@@ -8308,7 +7689,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       }
     ],
@@ -8326,7 +7707,7 @@
         "tmdb_id": 1405,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 6130,
+        "vote_count": 6133,
         "year": 2006
       },
       {
@@ -8358,7 +7739,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6969,
+        "vote_count": 6971,
         "year": 2010
       },
       {
@@ -8390,7 +7771,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4222,
+        "vote_count": 4224,
         "year": 2018
       },
       {
@@ -8423,7 +7804,7 @@
         "tmdb_id": 69050,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13845,
+        "vote_count": 13846,
         "year": 2017
       },
       {
@@ -8477,7 +7858,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3699,
+        "vote_count": 3700,
         "year": 2012
       },
       {
@@ -8546,7 +7927,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7891,
+        "vote_count": 7894,
         "year": 2013
       },
       {
@@ -8598,7 +7979,7 @@
         "tmdb_id": 61889,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 5569,
+        "vote_count": 5570,
         "year": 2015
       },
       {
@@ -8631,7 +8012,7 @@
         "tmdb_id": 1412,
         "type": "tv",
         "vote": 6.8,
-        "vote_count": 6607,
+        "vote_count": 6608,
         "year": 2012
       },
       {
@@ -8647,7 +8028,7 @@
         "tmdb_id": 2288,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6335,
+        "vote_count": 6338,
         "year": 2005
       },
       {
@@ -8763,7 +8144,7 @@
         "tmdb_id": 1412,
         "type": "tv",
         "vote": 6.8,
-        "vote_count": 6607,
+        "vote_count": 6608,
         "year": 2012
       },
       {
@@ -8779,7 +8160,7 @@
         "tmdb_id": 2288,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 6335,
+        "vote_count": 6338,
         "year": 2005
       },
       {
@@ -8826,7 +8207,7 @@
         "tmdb_id": 62560,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 5787,
+        "vote_count": 5788,
         "year": 2015
       },
       {
@@ -8859,7 +8240,7 @@
         "tmdb_id": 66732,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 22321,
+        "vote_count": 22323,
         "year": 2016
       },
       {
@@ -8906,7 +8287,7 @@
         "tmdb_id": 63174,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 15846,
+        "vote_count": 15848,
         "year": 2016
       },
       {
@@ -8938,7 +8319,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -8954,7 +8335,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7891,
+        "vote_count": 7894,
         "year": 2013
       },
       {
@@ -8990,7 +8371,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -9006,7 +8387,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7891,
+        "vote_count": 7894,
         "year": 2013
       },
       {
@@ -9093,20 +8474,18 @@
       {
         "genres": [
           "Animazione",
-          "Action & Adventure",
-          "Commedia",
           "Sci-Fi & Fantasy",
-          "Famiglia"
+          "Action & Adventure"
         ],
-        "overview": "Le avventure della tredicenne Anne Boonchuy egocentrica che viene magicamente trasportata nel mondo fittizio di Amphibia, una palude rurale piena di rane.  Con l'aiuto di una giovane rana eccitabile di nome Sprig, Anne si trasformerà in un eroe e scoprirà la prima vera amicizia d",
-        "poster": "https://image.tmdb.org/t/p/w342/7ov9VoZYdwBlbDcFr72nxIw1L12.jpg",
+        "overview": "Sono passati cinque anni dal 23° torneo Tenkaichi e Goku vive pacificamente in montagna con Chichi e suo figlio Gohan. Un giorno, un'astronave sospetta arriva sulla Terra alla ricerca di un certo Kaarot.",
+        "poster": "https://image.tmdb.org/t/p/w342/b5JAc3LgLLO4KPivkQa6v2haDIg.jpg",
         "runtime": 0,
-        "title": "Anfibia",
-        "tmdb_id": 85349,
+        "title": "Dragon Ball Z",
+        "tmdb_id": 12971,
         "type": "tv",
-        "vote": 8.6,
-        "vote_count": 378,
-        "year": 2019
+        "vote": 8.4,
+        "vote_count": 5101,
+        "year": 1989
       }
     ],
     "tv:66732": [
@@ -9159,7 +8538,7 @@
         "tmdb_id": 40075,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 3699,
+        "vote_count": 3700,
         "year": 2012
       },
       {
@@ -9209,7 +8588,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -9225,7 +8604,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7891,
+        "vote_count": 7894,
         "year": 2013
       },
       {
@@ -9260,7 +8639,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4222,
+        "vote_count": 4224,
         "year": 2018
       },
       {
@@ -9293,7 +8672,7 @@
         "tmdb_id": 69050,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13845,
+        "vote_count": 13846,
         "year": 2017
       },
       {
@@ -9325,7 +8704,7 @@
         "tmdb_id": 1405,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 6130,
+        "vote_count": 6133,
         "year": 2006
       },
       {
@@ -9373,7 +8752,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 6969,
+        "vote_count": 6971,
         "year": 2010
       }
     ],
@@ -9457,7 +8836,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6211,
+        "vote_count": 6212,
         "year": 2021
       },
       {
@@ -9626,7 +9005,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -9676,7 +9055,7 @@
         "tmdb_id": 93405,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 18051,
+        "vote_count": 18053,
         "year": 2021
       },
       {
@@ -9752,7 +9131,7 @@
         "tmdb_id": 75006,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 10260,
+        "vote_count": 10261,
         "year": 2019
       },
       {
@@ -9852,7 +9231,7 @@
         "tmdb_id": 4607,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 5551,
+        "vote_count": 5555,
         "year": 2004
       },
       {
@@ -9869,7 +9248,7 @@
         "tmdb_id": 2098,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 1960,
+        "vote_count": 1961,
         "year": 1992
       },
       {
@@ -9891,18 +9270,19 @@
       {
         "genres": [
           "Animazione",
-          "Mistero",
-          "Dramma"
+          "Dramma",
+          "Sci-Fi & Fantasy",
+          "Action & Adventure"
         ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
+        "overview": "Quando Mark Grayson eredita i superpoteri a 17 anni, si unisce a suo padre come uno dei più grandi supereroi della Terra. Tutti i suoi sogni sembrano essersi avverati, finché un evento scioccante non cambia tutto.",
+        "poster": "https://image.tmdb.org/t/p/w342/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
         "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
+        "title": "INVINCIBLE",
+        "tmdb_id": 95557,
         "type": "tv",
-        "vote": 8.7,
-        "vote_count": 735,
-        "year": 2023
+        "vote": 8.6,
+        "vote_count": 6212,
+        "year": 2021
       }
     ],
     "tv:94954": [
@@ -9954,7 +9334,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -10004,7 +9384,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6211,
+        "vote_count": 6212,
         "year": 2021
       },
       {
@@ -10075,7 +9455,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6211,
+        "vote_count": 6212,
         "year": 2021
       },
       {
@@ -10091,7 +9471,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6403,
+        "vote_count": 6406,
         "year": 2021
       },
       {
@@ -10158,7 +9538,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11685,
+        "vote_count": 11687,
         "year": 2013
       },
       {
@@ -10576,7 +9956,7 @@
           "tmdb_id": 61889,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 5569,
+          "vote_count": 5570,
           "year": 2015
         },
         {
@@ -10609,7 +9989,7 @@
           "tmdb_id": 93405,
           "type": "tv",
           "vote": 7.8,
-          "vote_count": 18051,
+          "vote_count": 18053,
           "year": 2021
         },
         {
@@ -10626,7 +10006,7 @@
           "tmdb_id": 60625,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 11685,
+          "vote_count": 11687,
           "year": 2013
         },
         {
@@ -10642,7 +10022,7 @@
           "tmdb_id": 1413,
           "type": "tv",
           "vote": 8.1,
-          "vote_count": 6351,
+          "vote_count": 6352,
           "year": 2011
         },
         {
@@ -10657,7 +10037,7 @@
           "tmdb_id": 48891,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 4309,
+          "vote_count": 4311,
           "year": 2013
         },
         {
@@ -10673,7 +10053,7 @@
           "tmdb_id": 66732,
           "type": "tv",
           "vote": 8.5,
-          "vote_count": 22321,
+          "vote_count": 22323,
           "year": 2016
         },
         {
@@ -10689,6 +10069,20 @@
           "type": "tv",
           "vote": 8.2,
           "vote_count": 4310,
+          "year": 2019
+        },
+        {
+          "genres": [
+            "Dramma"
+          ],
+          "overview": "Chernobyl è una miniserie televisiva statunitense e britannica, creata e scritta da Craig Mazin e diretta da Johan Renck. Le cinque puntate drammatizzano la vera storia di una delle peggiori catastrofi create dall'uomo a oltre 30 anni dall'accaduto e segue gli uomini e le donne c",
+          "poster": "https://image.tmdb.org/t/p/w342/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+          "runtime": 0,
+          "title": "Chernobyl",
+          "tmdb_id": 87108,
+          "type": "tv",
+          "vote": 8.7,
+          "vote_count": 8681,
           "year": 2019
         },
         {
@@ -10709,20 +10103,6 @@
         },
         {
           "genres": [
-            "Dramma"
-          ],
-          "overview": "Chernobyl è una miniserie televisiva statunitense e britannica, creata e scritta da Craig Mazin e diretta da Johan Renck. Le cinque puntate drammatizzano la vera storia di una delle peggiori catastrofi create dall'uomo a oltre 30 anni dall'accaduto e segue gli uomini e le donne c",
-          "poster": "https://image.tmdb.org/t/p/w342/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
-          "runtime": 0,
-          "title": "Chernobyl",
-          "tmdb_id": 87108,
-          "type": "tv",
-          "vote": 8.7,
-          "vote_count": 8679,
-          "year": 2019
-        },
-        {
-          "genres": [
             "Sci-Fi & Fantasy",
             "Western"
           ],
@@ -10733,7 +10113,7 @@
           "tmdb_id": 63247,
           "type": "tv",
           "vote": 8.0,
-          "vote_count": 6557,
+          "vote_count": 6559,
           "year": 2016
         }
       ],
@@ -10757,7 +10137,7 @@
           "tmdb_id": 129,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 19436,
+          "vote_count": 19437,
           "year": 2001
         },
         {
@@ -10773,7 +10153,7 @@
           "tmdb_id": 1429,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 7891,
+          "vote_count": 7894,
           "year": 2013
         },
         {
@@ -10789,7 +10169,7 @@
           "tmdb_id": 372058,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 13314,
+          "vote_count": 13315,
           "year": 2016
         },
         {
@@ -10853,7 +10233,7 @@
           "tmdb_id": 13916,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 5334,
+          "vote_count": 5335,
           "year": 2006
         },
         {
@@ -10919,24 +10299,8 @@
           "tmdb_id": 1311031,
           "type": "movie",
           "vote": 8.8,
-          "vote_count": 2439,
+          "vote_count": 2441,
           "year": 2025
-        },
-        {
-          "genres": [
-            "Animazione",
-            "Mistero",
-            "Dramma"
-          ],
-          "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-          "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-          "runtime": 0,
-          "title": "Il monologo della Speziale",
-          "tmdb_id": 220542,
-          "type": "tv",
-          "vote": 8.7,
-          "vote_count": 735,
-          "year": 2023
         },
         {
           "genres": [
@@ -10969,6 +10333,22 @@
           "vote": 8.4,
           "vote_count": 6226,
           "year": 2002
+        },
+        {
+          "genres": [
+            "Animazione",
+            "Sci-Fi & Fantasy",
+            "Action & Adventure"
+          ],
+          "overview": "Sono passati cinque anni dal 23° torneo Tenkaichi e Goku vive pacificamente in montagna con Chichi e suo figlio Gohan. Un giorno, un'astronave sospetta arriva sulla Terra alla ricerca di un certo Kaarot.",
+          "poster": "https://image.tmdb.org/t/p/w342/b5JAc3LgLLO4KPivkQa6v2haDIg.jpg",
+          "runtime": 0,
+          "title": "Dragon Ball Z",
+          "tmdb_id": 12971,
+          "type": "tv",
+          "vote": 8.4,
+          "vote_count": 5101,
+          "year": 1989
         }
       ],
       "subtitle": "Animazione giapponese dal catalogo Bobo; lingua del player da verificare",
@@ -10989,7 +10369,7 @@
           "tmdb_id": 1396,
           "type": "tv",
           "vote": 9.0,
-          "vote_count": 19351,
+          "vote_count": 19355,
           "year": 2008
         },
         {
@@ -11018,7 +10398,7 @@
           "tmdb_id": 346,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 4536,
+          "vote_count": 4537,
           "year": 1954
         },
         {
@@ -11049,7 +10429,7 @@
           "tmdb_id": 278,
           "type": "movie",
           "vote": 8.7,
-          "vote_count": 32140,
+          "vote_count": 32145,
           "year": 1994
         },
         {
@@ -11070,6 +10450,21 @@
         {
           "genres": [
             "Crime",
+            "Dramma"
+          ],
+          "overview": "La trama dell'opera è basata sulla lotta tra una speciale unità di polizia e una potente banda che controlla il traffico di stupefacenti. La particolarità e l'innovazione della serie sta, oltre che nell'accurato realismo dei personaggi, siano essi poliziotti o membri delle gang, ",
+          "poster": "https://image.tmdb.org/t/p/w342/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
+          "runtime": 0,
+          "title": "The Wire",
+          "tmdb_id": 1438,
+          "type": "tv",
+          "vote": 8.6,
+          "vote_count": 2962,
+          "year": 2002
+        },
+        {
+          "genres": [
+            "Crime",
             "Dramma",
             "Mistero"
           ],
@@ -11080,7 +10475,7 @@
           "tmdb_id": 1405,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 6130,
+          "vote_count": 6133,
           "year": 2006
         },
         {
@@ -11095,23 +10490,8 @@
           "tmdb_id": 238,
           "type": "movie",
           "vote": 8.7,
-          "vote_count": 24217,
+          "vote_count": 24218,
           "year": 1972
-        },
-        {
-          "genres": [
-            "Crime",
-            "Dramma"
-          ],
-          "overview": "La trama dell'opera è basata sulla lotta tra una speciale unità di polizia e una potente banda che controlla il traffico di stupefacenti. La particolarità e l'innovazione della serie sta, oltre che nell'accurato realismo dei personaggi, siano essi poliziotti o membri delle gang, ",
-          "poster": "https://image.tmdb.org/t/p/w342/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
-          "runtime": 0,
-          "title": "The Wire",
-          "tmdb_id": 1438,
-          "type": "tv",
-          "vote": 8.6,
-          "vote_count": 2961,
-          "year": 2002
         },
         {
           "genres": [
@@ -11126,7 +10506,7 @@
           "tmdb_id": 634649,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 23806,
+          "vote_count": 23808,
           "year": 2021
         },
         {
@@ -11141,7 +10521,7 @@
           "tmdb_id": 456,
           "type": "tv",
           "vote": 8.0,
-          "vote_count": 11262,
+          "vote_count": 11263,
           "year": 1989
         },
         {
@@ -11156,7 +10536,7 @@
           "tmdb_id": 671,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 30855,
+          "vote_count": 30856,
           "year": 2001
         }
       ],
@@ -11260,7 +10640,7 @@
           "tmdb_id": 155,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 37715,
+          "vote_count": 37719,
           "year": 2008
         },
         {
@@ -11276,7 +10656,7 @@
           "tmdb_id": 22,
           "type": "movie",
           "vote": 7.8,
-          "vote_count": 23283,
+          "vote_count": 23285,
           "year": 2003
         },
         {
@@ -11324,23 +10704,8 @@
           "tmdb_id": 49026,
           "type": "movie",
           "vote": 7.8,
-          "vote_count": 25526,
+          "vote_count": 25528,
           "year": 2012
-        },
-        {
-          "genres": [
-            "Avventura",
-            "Fantasy"
-          ],
-          "overview": "La scuola di Hogwarts ospita quest'anno il Torneo Tremaghi, famosa competizione in cui tre studenti, appartenenti a tre scuole di magia diverse, dovranno sfidarsi in pericolose prove. Il Calice di Fuoco ha scelto anche Harry, il quale, suo malgrado, dovrà partecipare al Torneo, n",
-          "poster": "https://image.tmdb.org/t/p/w342/ghM7AvW4MWY9casNIjltqzCMjJQ.jpg",
-          "runtime": 157,
-          "title": "Harry Potter e il calice di fuoco",
-          "tmdb_id": 674,
-          "type": "movie",
-          "vote": 7.8,
-          "vote_count": 23120,
-          "year": 2005
         },
         {
           "genres": [
@@ -11355,96 +10720,27 @@
           "tmdb_id": 157336,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 42322,
+          "vote_count": 42329,
           "year": 2014
-        }
-      ],
-      "subtitle": "Film memorabili che superano la prova del tempo",
-      "title": "Grandi film da recuperare"
-    },
-    {
-      "id": "new",
-      "items": [
-        {
-          "genres": [
-            "Horror",
-            "Thriller"
-          ],
-          "overview": "Dopo aver spezzato il misterioso bastoncino del desiderio per conquistare il cuore della ragazza che ama un romantico senza speranza ottiene esattamente ciò che ha chiesto ma presto scopre che alcuni desideri hanno un prezzo sinistro e pericoloso.",
-          "poster": "https://image.tmdb.org/t/p/w342/kwprCwsIV4LvAqJC1dmiTAdZDJ1.jpg",
-          "runtime": 110,
-          "title": "Obsession",
-          "tmdb_id": 1339713,
-          "type": "movie",
-          "vote": 8.1,
-          "vote_count": 7040,
-          "year": 2026
         },
         {
           "genres": [
             "Avventura",
-            "Azione",
             "Fantasy"
           ],
-          "overview": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
-          "poster": "https://image.tmdb.org/t/p/w342/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
-          "runtime": 173,
-          "title": "Odissea",
-          "tmdb_id": 1368337,
+          "overview": "La scuola di Hogwarts ospita quest'anno il Torneo Tremaghi, famosa competizione in cui tre studenti, appartenenti a tre scuole di magia diverse, dovranno sfidarsi in pericolose prove. Il Calice di Fuoco ha scelto anche Harry, il quale, suo malgrado, dovrà partecipare al Torneo, n",
+          "poster": "https://image.tmdb.org/t/p/w342/ghM7AvW4MWY9casNIjltqzCMjJQ.jpg",
+          "runtime": 157,
+          "title": "Harry Potter e il calice di fuoco",
+          "tmdb_id": 674,
           "type": "movie",
-          "vote": 8.0,
-          "vote_count": 6139,
-          "year": 2026
-        },
-        {
-          "genres": [
-            "Crime",
-            "Dramma",
-            "Commedia"
-          ],
-          "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-          "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-          "runtime": 0,
-          "title": "Tulsa King",
-          "tmdb_id": 153312,
-          "type": "tv",
-          "vote": 8.3,
-          "vote_count": 3026,
-          "year": 2022
-        },
-        {
-          "genres": [
-            "Documentario"
-          ],
-          "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
-          "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
-          "runtime": 0,
-          "title": "You Can See Everything",
-          "tmdb_id": 1765072,
-          "type": "movie",
-          "vote": 8.3,
-          "vote_count": 587,
-          "year": 2026
-        },
-        {
-          "genres": [
-            "Animazione",
-            "Fantasy",
-            "Avventura"
-          ],
-          "overview": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo",
-          "poster": "https://image.tmdb.org/t/p/w342/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
-          "runtime": 0,
-          "title": "Wildwood - I segreti del bosco proibito",
-          "tmdb_id": 791523,
-          "type": "movie",
-          "vote": 8.3,
-          "vote_count": 511,
-          "year": 2026
+          "vote": 7.8,
+          "vote_count": 23121,
+          "year": 2005
         }
       ],
-      "subtitle": "Nuove uscite selezionate per consenso e rilevanza",
-      "title": "Novità interessanti"
+      "subtitle": "Film memorabili che superano la prova del tempo",
+      "title": "Grandi film da recuperare"
     }
   ]
 }
