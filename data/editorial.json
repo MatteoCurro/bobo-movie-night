@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:21:58+00:00",
+  "generated_at": "2026-12-20T18:26:20+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -34,6 +34,20 @@
         "vote": 8.4,
         "vote_count": 492,
         "year": 2020
+      },
+      {
+        "genres": [
+          "Documentario"
+        ],
+        "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
+        "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+        "runtime": 0,
+        "title": "You Can See Everything",
+        "tmdb_id": 1765072,
+        "type": "movie",
+        "vote": 8.3,
+        "vote_count": 594,
+        "year": 2026
       },
       {
         "genres": [
@@ -107,24 +121,8 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22048,
+        "vote_count": 22049,
         "year": 2017
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Musica",
-          "Thriller"
-        ],
-        "overview": "Andrew studia batteria jazz nella più prestigiosa ed importante scuola di musica di New York, è al suo primo anno e già viene notato da Terence Fletcher, temutissimo e inflessibile insegnante che a sorpresa lo vuole nella propria band. Il ragazzo è eccitato dalla possibilità ma n",
-        "poster": "https://image.tmdb.org/t/p/w342/jQwkXN38AGrK2s3LJqxZow1Ic7z.jpg",
-        "runtime": 107,
-        "title": "Whiplash",
-        "tmdb_id": 244786,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 17620,
-        "year": 2014
       }
     ],
     "movie:10494": [
@@ -222,7 +220,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20688,
+        "vote_count": 20689,
         "year": 2001
       },
       {
@@ -239,7 +237,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       },
       {
@@ -351,7 +349,7 @@
         "tmdb_id": 419430,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 19846,
+        "vote_count": 19848,
         "year": 2017
       },
       {
@@ -367,7 +365,7 @@
         "tmdb_id": 329865,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 20415,
+        "vote_count": 20420,
         "year": 2016
       },
       {
@@ -384,7 +382,7 @@
         "tmdb_id": 198663,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 18781,
+        "vote_count": 18783,
         "year": 2014
       }
     ],
@@ -435,7 +433,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18823,
+        "vote_count": 18825,
         "year": 2014
       },
       {
@@ -450,7 +448,7 @@
         "tmdb_id": 597,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 28287,
+        "vote_count": 28289,
         "year": 1997
       },
       {
@@ -482,7 +480,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13317,
+        "vote_count": 13318,
         "year": 2016
       },
       {
@@ -532,7 +530,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       },
       {
@@ -549,7 +547,7 @@
         "tmdb_id": 9806,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 19697,
+        "vote_count": 19699,
         "year": 2004
       },
       {
@@ -567,7 +565,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19778,
+        "vote_count": 19780,
         "year": 2001
       },
       {
@@ -584,7 +582,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 21011,
+        "vote_count": 21013,
         "year": 1995
       },
       {
@@ -637,7 +635,7 @@
         "tmdb_id": 354912,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22048,
+        "vote_count": 22049,
         "year": 2017
       },
       {
@@ -690,7 +688,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       },
       {
@@ -723,7 +721,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1528,
+        "vote_count": 1529,
         "year": 2026
       },
       {
@@ -759,7 +757,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19778,
+        "vote_count": 19780,
         "year": 2001
       },
       {
@@ -815,7 +813,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19778,
+        "vote_count": 19780,
         "year": 2001
       },
       {
@@ -886,7 +884,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2355,
+        "vote_count": 2356,
         "year": 2026
       },
       {
@@ -903,7 +901,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20688,
+        "vote_count": 20689,
         "year": 2001
       },
       {
@@ -919,7 +917,7 @@
         "tmdb_id": 12,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 21389,
+        "vote_count": 21390,
         "year": 2003
       },
       {
@@ -971,7 +969,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1528,
+        "vote_count": 1529,
         "year": 2026
       },
       {
@@ -1127,7 +1125,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20688,
+        "vote_count": 20689,
         "year": 2001
       },
       {
@@ -1144,7 +1142,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       },
       {
@@ -1209,7 +1207,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19384,
+        "vote_count": 19385,
         "year": 2007
       }
     ],
@@ -1318,7 +1316,7 @@
         "tmdb_id": 694,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 19889,
+        "vote_count": 19890,
         "year": 1980
       },
       {
@@ -1421,7 +1419,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24348,
+        "vote_count": 24349,
         "year": 2015
       },
       {
@@ -1438,7 +1436,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20688,
+        "vote_count": 20689,
         "year": 2001
       },
       {
@@ -1489,7 +1487,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1528,
+        "vote_count": 1529,
         "year": 2026
       },
       {
@@ -1505,7 +1503,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23285,
+        "vote_count": 23286,
         "year": 2003
       },
       {
@@ -1555,7 +1553,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20510,
+        "vote_count": 20513,
         "year": 2012
       },
       {
@@ -1603,7 +1601,7 @@
         "tmdb_id": 284052,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 24405,
+        "vote_count": 24407,
         "year": 2016
       }
     ],
@@ -1670,7 +1668,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25533,
+        "vote_count": 25535,
         "year": 2012
       },
       {
@@ -1686,7 +1684,7 @@
         "tmdb_id": 155,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 37723,
+        "vote_count": 37727,
         "year": 2008
       },
       {
@@ -1734,7 +1732,7 @@
         "tmdb_id": 475557,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 28937,
+        "vote_count": 28940,
         "year": 2019
       }
     ],
@@ -1752,7 +1750,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25533,
+        "vote_count": 25535,
         "year": 2012
       },
       {
@@ -1884,7 +1882,7 @@
         "tmdb_id": 286217,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 22332,
+        "vote_count": 22334,
         "year": 2015
       },
       {
@@ -1900,7 +1898,7 @@
         "tmdb_id": 118340,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 30872,
+        "vote_count": 30874,
         "year": 2014
       },
       {
@@ -1916,7 +1914,7 @@
         "tmdb_id": 100402,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 20912,
+        "vote_count": 20913,
         "year": 2014
       },
       {
@@ -1932,7 +1930,7 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25574,
+        "vote_count": 25577,
         "year": 2015
       },
       {
@@ -1948,7 +1946,7 @@
         "tmdb_id": 76341,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 25152,
+        "vote_count": 25156,
         "year": 2015
       },
       {
@@ -1964,7 +1962,7 @@
         "tmdb_id": 68721,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 24357,
+        "vote_count": 24360,
         "year": 2013
       },
       {
@@ -1980,7 +1978,7 @@
         "tmdb_id": 281957,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 20096,
+        "vote_count": 20097,
         "year": 2015
       },
       {
@@ -1998,8 +1996,99 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24348,
+        "vote_count": 24349,
         "year": 2015
+      }
+    ],
+    "movie:1765072": [
+      {
+        "genres": [
+          "Documentario",
+          "Musica"
+        ],
+        "overview": "Dopo anni sotto i riflettori, Selena Gomez conquista una fama inimmaginabile. Ma proprio quando raggiunge un nuovo apice, una svolta inaspettata la trascina nell’oscurità. Questo documentario schietto e intimo ripercorre il suo viaggio di sei anni verso una nuova luce.",
+        "poster": "https://image.tmdb.org/t/p/w342/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+        "runtime": 95,
+        "title": "Selena Gomez: My Mind & Me",
+        "tmdb_id": 1022256,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 642,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Documentario",
+          "Dramma"
+        ],
+        "overview": "Il conduttore racconta la sua vita e la storia evoluzionistica della vita sulla Terra, soffrendo per la scomparsa di aree selvagge e proponendo prospettive per il futuro.",
+        "poster": "https://image.tmdb.org/t/p/w342/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
+        "runtime": 83,
+        "title": "David Attenborough: una vita sul nostro pianeta",
+        "tmdb_id": 664280,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 492,
+        "year": 2020
+      },
+      {
+        "genres": [
+          "Documentario",
+          "Musica",
+          "Storia"
+        ],
+        "overview": "Giuseppe Tornatore, regista premio Oscar, rende omaggio all'amico e collaboratore Ennio Morricone, ripercorrendo la vita e le opere del leggendario compositore. Lo aiutano le interviste a rinomati registi e musicisti, le registrazioni di alcuni acclamato tour mondiali del maestro",
+        "poster": "https://image.tmdb.org/t/p/w342/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
+        "runtime": 150,
+        "title": "Ennio",
+        "tmdb_id": 396194,
+        "type": "movie",
+        "vote": 8.3,
+        "vote_count": 399,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Documentario"
+        ],
+        "overview": "Carl Sagan copre una vasta gamma di argomenti scientifici, tra cui l'origine della vita e la prospettiva del nostro posto nell'universo.",
+        "poster": "https://image.tmdb.org/t/p/w342/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
+        "runtime": 0,
+        "title": "Cosmo",
+        "tmdb_id": 1430,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 471,
+        "year": 1980
+      },
+      {
+        "genres": [
+          "Documentario"
+        ],
+        "overview": "Pianeta Terra è la prima serie naturalistica girata interamente in HD (alta definizione); un viaggio tra i diversi habitat della Terra, alla scoperta delle forme di vita più affascinanti e dei fenomeni naturali più spettacolari. In oltre 4 anni di riprese sono state realizzate se",
+        "poster": "https://image.tmdb.org/t/p/w342/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
+        "runtime": 0,
+        "title": "Pianeta Terra",
+        "tmdb_id": 1044,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 1353,
+        "year": 2006
+      },
+      {
+        "genres": [
+          "Documentario",
+          "Storia"
+        ],
+        "overview": "Il film ricostruisce i crimini commessi dai nazisti nei campi di concentramento durante la Seconda Guerra Mondiale. Tutti i protagonisti si dichiarano innocenti: di chi è allora la colpa di questi crimini? Resnais compie un viaggio oltre i limiti dell'orrore per tenere desta la n",
+        "poster": "https://image.tmdb.org/t/p/w342/8MoSfr50lHOC39Tox5DtJBegc1q.jpg",
+        "runtime": 32,
+        "title": "Notte e nebbia",
+        "tmdb_id": 803,
+        "type": "movie",
+        "vote": 8.3,
+        "vote_count": 604,
+        "year": 1956
       }
     ],
     "movie:2062": [
@@ -2017,7 +2106,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20688,
+        "vote_count": 20689,
         "year": 2001
       },
       {
@@ -2035,7 +2124,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19778,
+        "vote_count": 19780,
         "year": 2001
       },
       {
@@ -2138,7 +2227,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       }
     ],
@@ -2189,7 +2278,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 27060,
+        "vote_count": 27061,
         "year": 2010
       },
       {
@@ -2254,7 +2343,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18823,
+        "vote_count": 18825,
         "year": 2014
       },
       {
@@ -2271,7 +2360,7 @@
         "tmdb_id": 198663,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 18781,
+        "vote_count": 18783,
         "year": 2014
       }
     ],
@@ -2289,7 +2378,7 @@
         "tmdb_id": 122,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 28109,
+        "vote_count": 28112,
         "year": 2003
       },
       {
@@ -2337,7 +2426,7 @@
         "tmdb_id": 120,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 29162,
+        "vote_count": 29165,
         "year": 2001
       },
       {
@@ -2354,7 +2443,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1528,
+        "vote_count": 1529,
         "year": 2026
       },
       {
@@ -2404,7 +2493,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20510,
+        "vote_count": 20513,
         "year": 2012
       }
     ],
@@ -2714,7 +2803,7 @@
         "tmdb_id": 98,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22108,
+        "vote_count": 22112,
         "year": 2000
       },
       {
@@ -2760,7 +2849,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23737,
+        "vote_count": 23740,
         "year": 2005
       },
       {
@@ -2776,7 +2865,7 @@
         "tmdb_id": 263115,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 21257,
+        "vote_count": 21258,
         "year": 2017
       },
       {
@@ -2826,7 +2915,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18911,
+        "vote_count": 18913,
         "year": 2016
       },
       {
@@ -2844,7 +2933,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24348,
+        "vote_count": 24349,
         "year": 2015
       },
       {
@@ -2892,7 +2981,7 @@
         "tmdb_id": 597,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 28287,
+        "vote_count": 28289,
         "year": 1997
       },
       {
@@ -2944,7 +3033,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13317,
+        "vote_count": 13318,
         "year": 2016
       },
       {
@@ -2960,7 +3049,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18911,
+        "vote_count": 18913,
         "year": 2016
       },
       {
@@ -2978,7 +3067,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24348,
+        "vote_count": 24349,
         "year": 2015
       },
       {
@@ -3026,7 +3115,7 @@
         "tmdb_id": 597,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 28287,
+        "vote_count": 28289,
         "year": 1997
       },
       {
@@ -3160,6 +3249,20 @@
       },
       {
         "genres": [
+          "Documentario"
+        ],
+        "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
+        "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+        "runtime": 0,
+        "title": "You Can See Everything",
+        "tmdb_id": 1765072,
+        "type": "movie",
+        "vote": 8.3,
+        "vote_count": 594,
+        "year": 2026
+      },
+      {
+        "genres": [
           "Dramma",
           "Guerra",
           "Romance",
@@ -3174,20 +3277,6 @@
         "vote": 7.3,
         "vote_count": 979,
         "year": 2005
-      },
-      {
-        "genres": [
-          "Documentario"
-        ],
-        "overview": "Carl Sagan copre una vasta gamma di argomenti scientifici, tra cui l'origine della vita e la prospettiva del nostro posto nell'universo.",
-        "poster": "https://image.tmdb.org/t/p/w342/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
-        "runtime": 0,
-        "title": "Cosmo",
-        "tmdb_id": 1430,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 471,
-        "year": 1980
       }
     ],
     "movie:414906": [
@@ -3370,7 +3459,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18823,
+        "vote_count": 18825,
         "year": 2014
       },
       {
@@ -3432,7 +3521,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25417,
+        "vote_count": 25419,
         "year": 2009
       },
       {
@@ -3530,7 +3619,7 @@
         "tmdb_id": 194764,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 1642,
+        "vote_count": 1641,
         "year": 2024
       },
       {
@@ -3594,7 +3683,7 @@
         "tmdb_id": 155,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 37723,
+        "vote_count": 37727,
         "year": 2008
       },
       {
@@ -3709,7 +3798,7 @@
         "tmdb_id": 70160,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 24344,
+        "vote_count": 24345,
         "year": 2012
       }
     ],
@@ -3728,7 +3817,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       },
       {
@@ -3778,7 +3867,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19778,
+        "vote_count": 19780,
         "year": 2001
       },
       {
@@ -3795,7 +3884,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1528,
+        "vote_count": 1529,
         "year": 2026
       },
       {
@@ -3904,7 +3993,7 @@
         "tmdb_id": 82728,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 773,
+        "vote_count": 772,
         "year": 2018
       },
       {
@@ -3938,7 +4027,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20688,
+        "vote_count": 20689,
         "year": 2001
       },
       {
@@ -3955,7 +4044,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19384,
+        "vote_count": 19385,
         "year": 2007
       },
       {
@@ -4010,7 +4099,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19778,
+        "vote_count": 19780,
         "year": 2001
       },
       {
@@ -4027,7 +4116,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19384,
+        "vote_count": 19385,
         "year": 2007
       },
       {
@@ -4114,7 +4203,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       },
       {
@@ -4164,7 +4253,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13317,
+        "vote_count": 13318,
         "year": 2016
       },
       {
@@ -4180,7 +4269,7 @@
         "tmdb_id": 13,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31181,
+        "vote_count": 31182,
         "year": 1994
       },
       {
@@ -4244,7 +4333,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18911,
+        "vote_count": 18913,
         "year": 2016
       },
       {
@@ -4533,7 +4622,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       },
       {
@@ -4549,7 +4638,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23285,
+        "vote_count": 23286,
         "year": 2003
       },
       {
@@ -4567,7 +4656,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19778,
+        "vote_count": 19780,
         "year": 2001
       },
       {
@@ -4583,7 +4672,7 @@
         "tmdb_id": 120,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 29162,
+        "vote_count": 29165,
         "year": 2001
       },
       {
@@ -4614,7 +4703,7 @@
         "tmdb_id": 672,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 24578,
+        "vote_count": 24579,
         "year": 2002
       },
       {
@@ -4645,7 +4734,7 @@
         "tmdb_id": 674,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23123,
+        "vote_count": 23124,
         "year": 2005
       }
     ],
@@ -4679,7 +4768,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23285,
+        "vote_count": 23286,
         "year": 2003
       },
       {
@@ -4694,7 +4783,7 @@
         "tmdb_id": 673,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 24175,
+        "vote_count": 24177,
         "year": 2004
       },
       {
@@ -4709,7 +4798,7 @@
         "tmdb_id": 671,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 30857,
+        "vote_count": 30861,
         "year": 2001
       },
       {
@@ -4742,7 +4831,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       },
       {
@@ -4773,7 +4862,7 @@
         "tmdb_id": 675,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 21654,
+        "vote_count": 21655,
         "year": 2007
       }
     ],
@@ -4808,7 +4897,7 @@
         "tmdb_id": 284053,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 22961,
+        "vote_count": 22962,
         "year": 2017
       },
       {
@@ -4888,7 +4977,7 @@
         "tmdb_id": 634649,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 23811,
+        "vote_count": 23815,
         "year": 2021
       },
       {
@@ -4904,7 +4993,7 @@
         "tmdb_id": 157336,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 42336,
+        "vote_count": 42340,
         "year": 2014
       }
     ],
@@ -4923,7 +5012,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1528,
+        "vote_count": 1529,
         "year": 2026
       },
       {
@@ -4940,7 +5029,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2355,
+        "vote_count": 2356,
         "year": 2026
       },
       {
@@ -4973,7 +5062,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19439,
+        "vote_count": 19444,
         "year": 2001
       },
       {
@@ -5043,7 +5132,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19778,
+        "vote_count": 19780,
         "year": 2001
       }
     ],
@@ -5112,7 +5201,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24348,
+        "vote_count": 24349,
         "year": 2015
       },
       {
@@ -5246,7 +5335,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25533,
+        "vote_count": 25535,
         "year": 2012
       },
       {
@@ -5262,7 +5351,7 @@
         "tmdb_id": 155,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 37723,
+        "vote_count": 37727,
         "year": 2008
       },
       {
@@ -5345,7 +5434,7 @@
         "tmdb_id": 634649,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 23811,
+        "vote_count": 23815,
         "year": 2021
       },
       {
@@ -6092,7 +6181,7 @@
         "tmdb_id": 278,
         "type": "movie",
         "vote": 8.7,
-        "vote_count": 32150,
+        "vote_count": 32153,
         "year": 1994
       }
     ],
@@ -6651,7 +6740,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27204,
+        "vote_count": 27207,
         "year": 2013
       },
       {
@@ -6782,7 +6871,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20688,
+        "vote_count": 20689,
         "year": 2001
       },
       {
@@ -6863,7 +6952,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19778,
+        "vote_count": 19780,
         "year": 2001
       },
       {
@@ -6913,7 +7002,7 @@
         "tmdb_id": 222766,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 1470,
+        "vote_count": 1471,
         "year": 2024
       },
       {
@@ -6929,7 +7018,7 @@
         "tmdb_id": 108545,
         "type": "tv",
         "vote": 7.5,
-        "vote_count": 1806,
+        "vote_count": 1807,
         "year": 2024
       },
       {
@@ -7109,7 +7198,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20688,
+        "vote_count": 20689,
         "year": 2001
       },
       {
@@ -7142,7 +7231,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19384,
+        "vote_count": 19385,
         "year": 2007
       }
     ],
@@ -7940,7 +8029,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20688,
+        "vote_count": 20689,
         "year": 2001
       },
       {
@@ -8106,7 +8195,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27204,
+        "vote_count": 27207,
         "year": 2013
       },
       {
@@ -8170,7 +8259,7 @@
         "tmdb_id": 680,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31609,
+        "vote_count": 31612,
         "year": 1994
       },
       {
@@ -8752,7 +8841,7 @@
         "tmdb_id": 62286,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 5289,
+        "vote_count": 5290,
         "year": 2015
       }
     ],
@@ -9632,7 +9721,7 @@
         "tmdb_id": 82883,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 5227,
+        "vote_count": 5228,
         "year": 2019
       },
       {
@@ -9730,7 +9819,7 @@
         "tmdb_id": 222766,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 1470,
+        "vote_count": 1471,
         "year": 2024
       },
       {
@@ -10668,7 +10757,7 @@
           "tmdb_id": 129,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 19439,
+          "vote_count": 19444,
           "year": 2001
         },
         {
@@ -10700,7 +10789,7 @@
           "tmdb_id": 372058,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 13317,
+          "vote_count": 13318,
           "year": 2016
         },
         {
@@ -10960,7 +11049,7 @@
           "tmdb_id": 278,
           "type": "movie",
           "vote": 8.7,
-          "vote_count": 32150,
+          "vote_count": 32153,
           "year": 1994
         },
         {
@@ -10995,21 +11084,6 @@
         },
         {
           "genres": [
-            "Dramma",
-            "Crime"
-          ],
-          "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produtto",
-          "poster": "https://image.tmdb.org/t/p/w342/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
-          "runtime": 175,
-          "title": "Il padrino",
-          "tmdb_id": 238,
-          "type": "movie",
-          "vote": 8.7,
-          "vote_count": 24222,
-          "year": 1972
-        },
-        {
-          "genres": [
             "Crime",
             "Dramma",
             "Mistero"
@@ -11026,6 +11100,21 @@
         },
         {
           "genres": [
+            "Dramma",
+            "Crime"
+          ],
+          "overview": "Anni Quaranta. Come è consuetudine, durante il rinfresco per festeggiare le nozze della figlia Conny con Carlo, il \"padrino\" don Vito Corleone promette assistenza e protezione a familiari e amici. Invia il figliastro Tom Hagen in California per convincere in ogni modo il produtto",
+          "poster": "https://image.tmdb.org/t/p/w342/gemuM3FvVaWSEBrfk6nVFIOBhBY.jpg",
+          "runtime": 175,
+          "title": "Il padrino",
+          "tmdb_id": 238,
+          "type": "movie",
+          "vote": 8.7,
+          "vote_count": 24224,
+          "year": 1972
+        },
+        {
+          "genres": [
             "Azione",
             "Avventura",
             "Fantascienza"
@@ -11037,7 +11126,7 @@
           "tmdb_id": 634649,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 23811,
+          "vote_count": 23815,
           "year": 2021
         },
         {
@@ -11067,7 +11156,7 @@
           "tmdb_id": 671,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 30857,
+          "vote_count": 30861,
           "year": 2001
         }
       ],
@@ -11105,7 +11194,7 @@
           "tmdb_id": 597,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 28287,
+          "vote_count": 28289,
           "year": 1997
         },
         {
@@ -11121,7 +11210,7 @@
           "tmdb_id": 210577,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 20870,
+          "vote_count": 20871,
           "year": 2014
         },
         {
@@ -11138,7 +11227,7 @@
           "tmdb_id": 585,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 20688,
+          "vote_count": 20689,
           "year": 2001
         },
         {
@@ -11155,8 +11244,56 @@
           "tmdb_id": 2062,
           "type": "movie",
           "vote": 7.9,
-          "vote_count": 19384,
+          "vote_count": 19385,
           "year": 2007
+        },
+        {
+          "genres": [
+            "Azione",
+            "Thriller",
+            "Crime"
+          ],
+          "overview": "Il crimine organizzato a Gotham City ha le ore contate. Batman, il tenente Gordon, il nuovo Procuratore Distrettuale e alcuni improbabili epigoni dell'Uomo Pipistrello in imbottiture da hockey hanno dichiarato guerra ai criminali. La loro fortuna e i loro dollari, accumulati in u",
+          "poster": "https://image.tmdb.org/t/p/w342/qIhsgno1mjbzUbs4H6DaRjhskAR.jpg",
+          "runtime": 146,
+          "title": "Il cavaliere oscuro",
+          "tmdb_id": 155,
+          "type": "movie",
+          "vote": 8.5,
+          "vote_count": 37727,
+          "year": 2008
+        },
+        {
+          "genres": [
+            "Avventura",
+            "Fantasy",
+            "Azione"
+          ],
+          "overview": "Caraibi, 1700. La figlia del governatore viene rapita dal malvagio pirata Barbossa. Will Turner  amico d'infanzia della ragazza e segretamente innamorato di lei, si unisce a Jack Sparrow, un pirata vagabondo e per cui la parola strano suona eufemistica, per portare in salvo la fa",
+          "poster": "https://image.tmdb.org/t/p/w342/r6ISuJLJ5U9MACu8lyCGmdZcHq3.jpg",
+          "runtime": 135,
+          "title": "La maledizione della prima luna",
+          "tmdb_id": 22,
+          "type": "movie",
+          "vote": 7.8,
+          "vote_count": 23286,
+          "year": 2003
+        },
+        {
+          "genres": [
+            "Animazione",
+            "Famiglia",
+            "Avventura"
+          ],
+          "overview": "Nemo, un giovane e avventuroso pesce pagliaccio, viene inaspettatamente portato via dalla sua casa nella Grande Barriera Corallina e finito nell'acquario di uno studio dentistico. Toccherà al suo terribile padre Marlin e a Dory, un pesce amichevole ma smemorato, riportare Nemo a ",
+          "poster": "https://image.tmdb.org/t/p/w342/oXs67sAZuZOtTGjLG0TL1KdqqpR.jpg",
+          "runtime": 100,
+          "title": "Alla ricerca di Nemo",
+          "tmdb_id": 12,
+          "type": "movie",
+          "vote": 7.8,
+          "vote_count": 21390,
+          "year": 2003
         },
         {
           "genres": [
@@ -11177,54 +11314,6 @@
         {
           "genres": [
             "Azione",
-            "Thriller",
-            "Crime"
-          ],
-          "overview": "Il crimine organizzato a Gotham City ha le ore contate. Batman, il tenente Gordon, il nuovo Procuratore Distrettuale e alcuni improbabili epigoni dell'Uomo Pipistrello in imbottiture da hockey hanno dichiarato guerra ai criminali. La loro fortuna e i loro dollari, accumulati in u",
-          "poster": "https://image.tmdb.org/t/p/w342/qIhsgno1mjbzUbs4H6DaRjhskAR.jpg",
-          "runtime": 146,
-          "title": "Il cavaliere oscuro",
-          "tmdb_id": 155,
-          "type": "movie",
-          "vote": 8.5,
-          "vote_count": 37723,
-          "year": 2008
-        },
-        {
-          "genres": [
-            "Avventura",
-            "Fantasy",
-            "Azione"
-          ],
-          "overview": "Caraibi, 1700. La figlia del governatore viene rapita dal malvagio pirata Barbossa. Will Turner  amico d'infanzia della ragazza e segretamente innamorato di lei, si unisce a Jack Sparrow, un pirata vagabondo e per cui la parola strano suona eufemistica, per portare in salvo la fa",
-          "poster": "https://image.tmdb.org/t/p/w342/r6ISuJLJ5U9MACu8lyCGmdZcHq3.jpg",
-          "runtime": 135,
-          "title": "La maledizione della prima luna",
-          "tmdb_id": 22,
-          "type": "movie",
-          "vote": 7.8,
-          "vote_count": 23285,
-          "year": 2003
-        },
-        {
-          "genres": [
-            "Animazione",
-            "Famiglia",
-            "Avventura"
-          ],
-          "overview": "Nemo, un giovane e avventuroso pesce pagliaccio, viene inaspettatamente portato via dalla sua casa nella Grande Barriera Corallina e finito nell'acquario di uno studio dentistico. Toccherà al suo terribile padre Marlin e a Dory, un pesce amichevole ma smemorato, riportare Nemo a ",
-          "poster": "https://image.tmdb.org/t/p/w342/oXs67sAZuZOtTGjLG0TL1KdqqpR.jpg",
-          "runtime": 100,
-          "title": "Alla ricerca di Nemo",
-          "tmdb_id": 12,
-          "type": "movie",
-          "vote": 7.8,
-          "vote_count": 21389,
-          "year": 2003
-        },
-        {
-          "genres": [
-            "Azione",
             "Crime",
             "Thriller"
           ],
@@ -11235,7 +11324,7 @@
           "tmdb_id": 49026,
           "type": "movie",
           "vote": 7.8,
-          "vote_count": 25533,
+          "vote_count": 25535,
           "year": 2012
         },
         {
@@ -11250,7 +11339,7 @@
           "tmdb_id": 674,
           "type": "movie",
           "vote": 7.8,
-          "vote_count": 23123,
+          "vote_count": 23124,
           "year": 2005
         },
         {
@@ -11266,7 +11355,7 @@
           "tmdb_id": 157336,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 42336,
+          "vote_count": 42340,
           "year": 2014
         }
       ],
@@ -11322,6 +11411,20 @@
           "vote": 8.3,
           "vote_count": 3026,
           "year": 2022
+        },
+        {
+          "genres": [
+            "Documentario"
+          ],
+          "overview": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condanna",
+          "poster": "https://image.tmdb.org/t/p/w342/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+          "runtime": 0,
+          "title": "You Can See Everything",
+          "tmdb_id": 1765072,
+          "type": "movie",
+          "vote": 8.3,
+          "vote_count": 594,
+          "year": 2026
         },
         {
           "genres": [

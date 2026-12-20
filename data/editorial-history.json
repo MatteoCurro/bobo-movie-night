@@ -309,8 +309,8 @@
         "movie:278",
         "tv:2190",
         "tv:1438",
-        "movie:238",
         "tv:1405",
+        "movie:238",
         "movie:634649",
         "tv:456",
         "movie:671",
@@ -319,16 +319,17 @@
         "movie:210577",
         "movie:585",
         "movie:2062",
-        "movie:424",
         "movie:155",
         "movie:22",
         "movie:12",
+        "movie:424",
         "movie:49026",
         "movie:674",
         "movie:157336",
         "movie:1339713",
         "movie:1368337",
         "tv:153312",
+        "movie:1765072",
         "movie:791523"
       ],
       "week": "2026-W51"
@@ -887,7 +888,7 @@
         "new"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
