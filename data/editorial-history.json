@@ -256,9 +256,9 @@
       "ids": [
         "movie:687163",
         "movie:969681",
+        "tv:126308",
         "tv:125988",
         "tv:124834",
-        "tv:126308",
         "tv:94954",
         "movie:414906",
         "tv:83867",
@@ -285,8 +285,8 @@
         "tv:48891",
         "tv:66732",
         "tv:86831",
-        "tv:87108",
         "tv:60797",
+        "tv:87108",
         "tv:63247",
         "movie:129",
         "tv:1429",
@@ -299,18 +299,18 @@
         "movie:128",
         "tv:95479",
         "movie:1311031",
+        "tv:220542",
         "tv:312359",
         "tv:46260",
-        "tv:12971",
         "tv:1396",
         "tv:2004",
-        "movie:346",
         "tv:5920",
+        "movie:346",
         "movie:278",
         "tv:2190",
         "tv:1438",
-        "tv:1405",
         "movie:238",
+        "tv:1405",
         "movie:634649",
         "tv:456",
         "movie:671",
@@ -319,13 +319,17 @@
         "movie:210577",
         "movie:585",
         "movie:2062",
+        "movie:424",
         "movie:155",
         "movie:22",
         "movie:12",
-        "movie:424",
         "movie:49026",
+        "movie:674",
         "movie:157336",
-        "movie:674"
+        "movie:1339713",
+        "movie:1368337",
+        "tv:153312",
+        "movie:791523"
       ],
       "week": "2026-W51"
     }
@@ -707,7 +711,7 @@
         "new"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count",
@@ -731,7 +735,7 @@
         "week"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -1711,7 +1715,7 @@
         "new"
       ],
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -2214,7 +2218,7 @@
         "new"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -2383,7 +2387,7 @@
         "anime"
       ],
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
