@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:05:55+00:00",
+  "generated_at": "2026-12-22T20:27:26+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -36,7 +36,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11437,
+        "vote_count": 11440,
         "year": 2023
       },
       {
@@ -90,7 +90,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9500,
+        "vote_count": 9501,
         "year": 2022
       },
       {
@@ -188,7 +188,7 @@
         "tmdb_id": 936075,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 4934,
+        "vote_count": 4938,
         "year": 2026
       },
       {
@@ -410,7 +410,7 @@
         "tmdb_id": 687163,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 9389,
+        "vote_count": 9392,
         "year": 2026
       },
       {
@@ -426,7 +426,7 @@
         "tmdb_id": 696806,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5352,
+        "vote_count": 5353,
         "year": 2022
       },
       {
@@ -459,7 +459,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7805,
+        "vote_count": 7813,
         "year": 2026
       },
       {
@@ -476,7 +476,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9743,
+        "vote_count": 9745,
         "year": 2023
       },
       {
@@ -544,7 +544,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9743,
+        "vote_count": 9745,
         "year": 2023
       },
       {
@@ -596,7 +596,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11437,
+        "vote_count": 11440,
         "year": 2023
       },
       {
@@ -631,7 +631,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9500,
+        "vote_count": 9501,
         "year": 2022
       },
       {
@@ -1203,7 +1203,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11437,
+        "vote_count": 11440,
         "year": 2023
       }
     ],
@@ -1276,7 +1276,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11437,
+        "vote_count": 11440,
         "year": 2023
       },
       {
@@ -1294,7 +1294,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9500,
+        "vote_count": 9501,
         "year": 2022
       },
       {
@@ -1413,6 +1413,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Commedia",
           "Thriller",
           "Dramma"
@@ -1458,22 +1474,6 @@
         "vote": 8.5,
         "vote_count": 13330,
         "year": 2016
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
-        "poster": "https://image.tmdb.org/t/p/w342/dSJ7jHhmfnrcNrEJVmH6uW9TdLz.jpg",
-        "runtime": 0,
-        "title": "Tokyo Godfathers",
-        "tmdb_id": 13398,
-        "type": "movie",
-        "vote": 7.9,
-        "vote_count": 1605,
-        "year": 2003
       }
     ],
     "movie:1311031": [
@@ -1592,7 +1592,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9743,
+        "vote_count": 9745,
         "year": 2023
       },
       {
@@ -1607,7 +1607,7 @@
         "tmdb_id": 911430,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 5209,
+        "vote_count": 5212,
         "year": 2025
       }
     ],
@@ -1679,7 +1679,7 @@
         "tmdb_id": 13916,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 5344,
+        "vote_count": 5346,
         "year": 2006
       },
       {
@@ -1779,7 +1779,7 @@
         "tmdb_id": 507089,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 5343,
+        "vote_count": 5344,
         "year": 2023
       },
       {
@@ -1958,7 +1958,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24363,
+        "vote_count": 24364,
         "year": 2015
       },
       {
@@ -1975,7 +1975,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -1996,18 +1996,19 @@
       },
       {
         "genres": [
-          "Commedia",
-          "Dramma"
+          "Crime",
+          "Dramma",
+          "Commedia"
         ],
-        "overview": "Guido, un giovane ebreo amante della vita e della poesia, si reca ad Arezzo con l'amico Ferruccio in cerca di lavoro. Si fa assumere come cameriere dallo zio Eliseo, che gestisce il Grand Hotel, e s'innamora di Dora, un'insegnante promessa sposa all'antipatico fascista Rodolfo. C",
-        "poster": "https://image.tmdb.org/t/p/w342/fuzbu9hFSDskrwjVKvcEUzp4DDH.jpg",
-        "runtime": 116,
-        "title": "La vita è bella",
-        "tmdb_id": 637,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 14531,
-        "year": 1997
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
       }
     ],
     "movie:1368337": [
@@ -2139,7 +2140,7 @@
         "tmdb_id": 453395,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 11360,
+        "vote_count": 11363,
         "year": 2022
       }
     ],
@@ -2157,7 +2158,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4800,
+        "vote_count": 4802,
         "year": 2024
       },
       {
@@ -2173,7 +2174,7 @@
         "tmdb_id": 603692,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 8675,
+        "vote_count": 8679,
         "year": 2023
       },
       {
@@ -2189,7 +2190,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25547,
+        "vote_count": 25549,
         "year": 2012
       },
       {
@@ -2337,7 +2338,7 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25597,
+        "vote_count": 25599,
         "year": 2015
       },
       {
@@ -2353,7 +2354,7 @@
         "tmdb_id": 76341,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 25170,
+        "vote_count": 25172,
         "year": 2015
       },
       {
@@ -2369,7 +2370,7 @@
         "tmdb_id": 68721,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 24373,
+        "vote_count": 24375,
         "year": 2013
       },
       {
@@ -2403,7 +2404,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24363,
+        "vote_count": 24364,
         "year": 2015
       }
     ],
@@ -2527,7 +2528,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7805,
+        "vote_count": 7813,
         "year": 2026
       },
       {
@@ -2544,7 +2545,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9743,
+        "vote_count": 9745,
         "year": 2023
       },
       {
@@ -2576,7 +2577,7 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25597,
+        "vote_count": 25599,
         "year": 2015
       },
       {
@@ -2592,7 +2593,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5060,
+        "vote_count": 5061,
         "year": 2024
       },
       {
@@ -2624,7 +2625,7 @@
         "tmdb_id": 76600,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 15075,
+        "vote_count": 15076,
         "year": 2022
       },
       {
@@ -2640,7 +2641,7 @@
         "tmdb_id": 76341,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 25170,
+        "vote_count": 25172,
         "year": 2015
       }
     ],
@@ -2724,6 +2725,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Dramma",
           "Crime"
         ],
@@ -2752,21 +2769,6 @@
         "vote": 8.5,
         "vote_count": 20341,
         "year": 1999
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
-        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
-        "runtime": 142,
-        "title": "Le ali della libertà",
-        "tmdb_id": 278,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 32175,
-        "year": 1994
       }
     ],
     "movie:240": [
@@ -2849,6 +2851,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Dramma",
           "Crime"
         ],
@@ -2877,21 +2895,6 @@
         "vote": 8.5,
         "vote_count": 20341,
         "year": 1999
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
-        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
-        "runtime": 142,
-        "title": "Le ali della libertà",
-        "tmdb_id": 278,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 32175,
-        "year": 1994
       }
     ],
     "movie:244786": [
@@ -2940,7 +2943,7 @@
         "tmdb_id": 936075,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 4934,
+        "vote_count": 4938,
         "year": 2026
       },
       {
@@ -3101,7 +3104,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7805,
+        "vote_count": 7813,
         "year": 2026
       },
       {
@@ -3118,7 +3121,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9743,
+        "vote_count": 9745,
         "year": 2023
       },
       {
@@ -3151,7 +3154,7 @@
         "tmdb_id": 70160,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 24361,
+        "vote_count": 24365,
         "year": 2012
       }
     ],
@@ -3383,6 +3386,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Dramma",
           "Crime"
         ],
@@ -3395,22 +3414,6 @@
         "vote": 8.5,
         "vote_count": 15224,
         "year": 1990
-      },
-      {
-        "genres": [
-          "Fantasy",
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "E' il racconto che Paul Edgecomb fa all'amica Elaine Connelly in una casa di riposo. Sono passati circa sessanta anni da quando lavorava come capo delle guardie del braccio della morte nel penitenziario di Could Mountain. Durante la grande depressione, nel carcere del sud degli U",
-        "poster": "https://image.tmdb.org/t/p/w342/kptqTcldosy8JPf75JT16oTYUMB.jpg",
-        "runtime": 188,
-        "title": "Il miglio verde",
-        "tmdb_id": 497,
-        "type": "movie",
-        "vote": 8.5,
-        "vote_count": 20341,
-        "year": 1999
       }
     ],
     "movie:359364": [
@@ -3581,7 +3584,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24363,
+        "vote_count": 24364,
         "year": 2015
       },
       {
@@ -3716,7 +3719,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24363,
+        "vote_count": 24364,
         "year": 2015
       },
       {
@@ -3817,7 +3820,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13217,
+        "vote_count": 13218,
         "year": 2023
       },
       {
@@ -3867,7 +3870,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4577,
+        "vote_count": 4578,
         "year": 2023
       },
       {
@@ -3913,7 +3916,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25435,
+        "vote_count": 25436,
         "year": 2009
       },
       {
@@ -3934,6 +3937,22 @@
       }
     ],
     "movie:466420": [
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
+      },
       {
         "genres": [
           "Crime",
@@ -3963,7 +3982,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13217,
+        "vote_count": 13218,
         "year": 2023
       },
       {
@@ -4026,22 +4045,6 @@
         "type": "tv",
         "vote": 8.1,
         "vote_count": 1155,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Commedia"
-        ],
-        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
-        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
-        "runtime": 0,
-        "title": "Tulsa King",
-        "tmdb_id": 153312,
-        "type": "tv",
-        "vote": 8.3,
-        "vote_count": 3030,
         "year": 2022
       },
       {
@@ -4195,7 +4198,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11437,
+        "vote_count": 11440,
         "year": 2023
       }
     ],
@@ -4246,6 +4249,22 @@
         "vote": 8.1,
         "vote_count": 28955,
         "year": 2019
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
       },
       {
         "genres": [
@@ -4308,21 +4327,6 @@
         "vote": 8.4,
         "vote_count": 14531,
         "year": 1997
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Thriller"
-        ],
-        "overview": "Un uomo di trent'anni è insofferente su tutto e la notte non riesce più a dormire. In cerca di qualche luogo dove scaricare la propria ansia si mette a frequentare quei corsi dove gruppi di malati gravi si riuniscono e confessano agli altri le rispettive situazioni. Mentre si las",
-        "poster": "https://image.tmdb.org/t/p/w342/rtNLQ8HbPElzEfrHjrzSr07prKT.jpg",
-        "runtime": 139,
-        "title": "Fight Club",
-        "tmdb_id": 550,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 33660,
-        "year": 1999
       }
     ],
     "movie:497": [
@@ -4421,6 +4425,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Dramma",
           "Crime"
         ],
@@ -4433,21 +4453,6 @@
         "vote": 8.5,
         "vote_count": 15224,
         "year": 1990
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Siamo nel 1946. Processato per l'omicidio della moglie e del suo amante, Andy, un bancario del New England, viene condannato a un doppio ergastolo e recluso nel penitenziario di Shawshank. All'inizio è vittima delle violenze dei reclusi, poi però diventa il consulente finanziario",
-        "poster": "https://image.tmdb.org/t/p/w342/9OxcvTJwZDjQTFvY2NxiwnSrQS6.jpg",
-        "runtime": 142,
-        "title": "Le ali della libertà",
-        "tmdb_id": 278,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 32175,
-        "year": 1994
       }
     ],
     "movie:508965": [
@@ -4553,7 +4558,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9500,
+        "vote_count": 9501,
         "year": 2022
       },
       {
@@ -4911,7 +4916,7 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9323,
+        "vote_count": 9326,
         "year": 2023
       },
       {
@@ -4927,7 +4932,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7805,
+        "vote_count": 7813,
         "year": 2026
       },
       {
@@ -4943,7 +4948,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5060,
+        "vote_count": 5061,
         "year": 2024
       },
       {
@@ -4975,7 +4980,7 @@
         "tmdb_id": 76600,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 15075,
+        "vote_count": 15076,
         "year": 2022
       }
     ],
@@ -5133,6 +5138,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Commedia",
           "Thriller",
           "Dramma"
@@ -5213,22 +5234,6 @@
         "vote": 8.5,
         "vote_count": 1691,
         "year": 2024
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Commedia",
-          "Action & Adventure"
-        ],
-        "overview": "L'ex Vendicatore Clint Barton ha una missione apparentemente semplice: tornare dalla sua famiglia per Natale. Possibile? Magari con l'aiuto di Kate Bishop, un'arciere di 22 anni con il sogno di diventare un supereroe. I due sono costretti a lavorare insieme quando una presenza de",
-        "poster": "https://image.tmdb.org/t/p/w342/2hVSIuRLmYsguq2oAoIaInwMVyT.jpg",
-        "runtime": 0,
-        "title": "Hawkeye",
-        "tmdb_id": 88329,
-        "type": "tv",
-        "vote": 7.8,
-        "vote_count": 3974,
-        "year": 2021
       }
     ],
     "movie:664280": [
@@ -5278,6 +5283,22 @@
         "type": "tv",
         "vote": 8.4,
         "vote_count": 7407,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
         "year": 2022
       },
       {
@@ -5338,20 +5359,6 @@
         "vote": 7.8,
         "vote_count": 380,
         "year": 2020
-      },
-      {
-        "genres": [
-          "Dramma"
-        ],
-        "overview": "Le vicende di Shaun Murphy, un giovane chirurgo autistico con la Sindrome del savant, proveniente da una cittadina nel Wyoming, Casper, dove ha vissuto un'infanzia travagliata.",
-        "poster": "https://image.tmdb.org/t/p/w342/luhKkdD80qe62fwop6sdrXK9jUT.jpg",
-        "runtime": 0,
-        "title": "The Good Doctor",
-        "tmdb_id": 71712,
-        "type": "tv",
-        "vote": 8.4,
-        "vote_count": 13020,
-        "year": 2017
       }
     ],
     "movie:680": [
@@ -5368,7 +5375,7 @@
         "tmdb_id": 1054867,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4735,
+        "vote_count": 4738,
         "year": 2025
       },
       {
@@ -5402,6 +5409,22 @@
         "vote": 8.3,
         "vote_count": 19078,
         "year": 1991
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
       },
       {
         "genres": [
@@ -5448,7 +5471,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4800,
+        "vote_count": 4802,
         "year": 2024
       },
       {
@@ -5466,21 +5489,6 @@
         "vote": 7.8,
         "vote_count": 4248,
         "year": 2021
-      },
-      {
-        "genres": [
-          "Commedia",
-          "Crime"
-        ],
-        "overview": "Jacob \"Jake\" Peralta, un giovane e brillante detective del NYPD, tuttavia poco incline a rispettare le regole, è alle prese con diversi casi polizieschi sotto la guida del nuovo e severo Capitano Holt. Fanno parte della squadra investigativa del dipartimento anche i detective Amy",
-        "poster": "https://image.tmdb.org/t/p/w342/nrroFQpBiOvcxgTw112H9Kljjzo.jpg",
-        "runtime": 0,
-        "title": "Brooklyn Nine-Nine",
-        "tmdb_id": 48891,
-        "type": "tv",
-        "vote": 8.2,
-        "vote_count": 4317,
-        "year": 2013
       }
     ],
     "movie:687163": [
@@ -5513,7 +5521,7 @@
         "tmdb_id": 696806,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5352,
+        "vote_count": 5353,
         "year": 2022
       },
       {
@@ -5546,7 +5554,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 7805,
+        "vote_count": 7813,
         "year": 2026
       },
       {
@@ -5580,7 +5588,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9743,
+        "vote_count": 9745,
         "year": 2023
       },
       {
@@ -5596,7 +5604,7 @@
         "tmdb_id": 83533,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4866,
+        "vote_count": 4869,
         "year": 2025
       },
       {
@@ -5697,6 +5705,22 @@
       },
       {
         "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
+      },
+      {
+        "genres": [
           "Fantasy",
           "Dramma",
           "Crime"
@@ -5725,21 +5749,6 @@
         "vote": 8.7,
         "vote_count": 32175,
         "year": 1994
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Crime"
-        ],
-        "overview": "Il film tratta della giovinezza e dei primi passi nel mondo del crimine di Vito Corleone, e delle difficoltà cinquant'anni più tardi di suo figlio, Michael, a mantenere in piedi l'impero Corleone. Il tutto tra vicende di emigrazione, tradimenti familiari, inchieste governative e ",
-        "poster": "https://image.tmdb.org/t/p/w342/jftmAcdl5D94eANbhHugbUJDULI.jpg",
-        "runtime": 200,
-        "title": "Il padrino - Parte II",
-        "tmdb_id": 240,
-        "type": "movie",
-        "vote": 8.6,
-        "vote_count": 14794,
-        "year": 1974
       }
     ],
     "movie:791523": [
@@ -5841,7 +5850,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11437,
+        "vote_count": 11440,
         "year": 2023
       },
       {
@@ -5895,7 +5904,7 @@
         "tmdb_id": 414906,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 13133,
+        "vote_count": 13138,
         "year": 2022
       },
       {
@@ -6008,7 +6017,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4800,
+        "vote_count": 4802,
         "year": 2024
       }
     ],
@@ -6077,7 +6086,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24363,
+        "vote_count": 24364,
         "year": 2015
       },
       {
@@ -6111,8 +6120,24 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9743,
+        "vote_count": 9745,
         "year": 2023
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
+        "year": 2022
       },
       {
         "genres": [
@@ -6130,24 +6155,6 @@
         "vote": 8.3,
         "vote_count": 6993,
         "year": 2024
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Azione",
-          "Fantasy",
-          "Dramma",
-          "Horror"
-        ],
-        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
-        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
-        "runtime": 0,
-        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
-        "tmdb_id": 1311031,
-        "type": "movie",
-        "vote": 8.8,
-        "vote_count": 2443,
-        "year": 2025
       }
     ],
     "movie:866398": [
@@ -6164,7 +6171,7 @@
         "tmdb_id": 603692,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 8675,
+        "vote_count": 8679,
         "year": 2023
       },
       {
@@ -6262,7 +6269,7 @@
         "tmdb_id": 49026,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 25547,
+        "vote_count": 25549,
         "year": 2012
       },
       {
@@ -6530,7 +6537,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11437,
+        "vote_count": 11440,
         "year": 2023
       },
       {
@@ -6548,7 +6555,7 @@
         "tmdb_id": 315162,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 9500,
+        "vote_count": 9501,
         "year": 2022
       }
     ],
@@ -6567,7 +6574,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9743,
+        "vote_count": 9745,
         "year": 2023
       },
       {
@@ -6615,7 +6622,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5060,
+        "vote_count": 5061,
         "year": 2024
       },
       {
@@ -6647,7 +6654,7 @@
         "tmdb_id": 653346,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 4653,
+        "vote_count": 4654,
         "year": 2024
       },
       {
@@ -6679,7 +6686,7 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9323,
+        "vote_count": 9326,
         "year": 2023
       }
     ],
@@ -6697,7 +6704,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4577,
+        "vote_count": 4578,
         "year": 2023
       },
       {
@@ -6714,6 +6721,22 @@
         "type": "tv",
         "vote": 8.4,
         "vote_count": 7407,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+        "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+        "runtime": 0,
+        "title": "Tulsa King",
+        "tmdb_id": 153312,
+        "type": "tv",
+        "vote": 8.3,
+        "vote_count": 3030,
         "year": 2022
       },
       {
@@ -6797,21 +6820,6 @@
         "type": "tv",
         "vote": 7.7,
         "vote_count": 1459,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Commedia",
-          "Dramma"
-        ],
-        "overview": "Un muratore in crisi e un'imprenditrice insoddisfatta rimangono coinvolti in un incidente causato dalla rabbia al volante. La faida che segue fa emergere i loro istinti più cupi.",
-        "poster": "https://image.tmdb.org/t/p/w342/jVJvxBSk7nXTzyFZVAswPZuTQza.jpg",
-        "runtime": 0,
-        "title": "BEEF - LO SCONTRO",
-        "tmdb_id": 154385,
-        "type": "tv",
-        "vote": 7.8,
-        "vote_count": 1111,
         "year": 2023
       }
     ],
@@ -7047,7 +7055,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -7163,7 +7171,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -7413,7 +7421,7 @@
         "tmdb_id": 31911,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 2678,
+        "vote_count": 2679,
         "year": 2009
       },
       {
@@ -7498,7 +7506,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -7615,6 +7623,134 @@
         "vote": 8.4,
         "vote_count": 6227,
         "year": 2002
+      }
+    ],
+    "tv:153312": [
+      {
+        "genres": [
+          "Commedia",
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Quando l'aristocratico Eddie eredita le proprietà di famiglia, trova anche un enorme impero della marijuana... i cui proprietari non hanno nessuna intenzione di andarsene.",
+        "poster": "https://image.tmdb.org/t/p/w342/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
+        "runtime": 0,
+        "title": "The Gentlemen",
+        "tmdb_id": 236235,
+        "type": "tv",
+        "vote": 7.9,
+        "vote_count": 1128,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori",
+        "poster": "https://image.tmdb.org/t/p/w342/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
+        "runtime": 180,
+        "title": "The Wolf of Wall Street",
+        "tmdb_id": 106646,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 27228,
+        "year": 2013
+      },
+      {
+        "genres": [
+          "Crime",
+          "Storia",
+          "Dramma"
+        ],
+        "overview": "All’inizio del XX secolo, la scoperta del petrolio trasformò l’esistenza degli Osage che diventarono da un giorno all’altro immensamente ricchi. L’improvviso benessere di questi nativi americani attirò l’interesse dei bianchi che iniziarono a manipolare, estorcere e sottrarre con",
+        "poster": "https://image.tmdb.org/t/p/w342/l7CXClIApqEWrUaaSNFBMvFtKQ2.jpg",
+        "runtime": 206,
+        "title": "Killers of the Flower Moon",
+        "tmdb_id": 466420,
+        "type": "movie",
+        "vote": 7.4,
+        "vote_count": 4578,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia",
+          "Fantascienza"
+        ],
+        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
+        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
+        "runtime": 102,
+        "title": "Il mio amico Robot",
+        "tmdb_id": 838240,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 887,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Mistero"
+        ],
+        "overview": "Questa arguta spy story segue le vicende di una disfunzionale squadra di agenti dell'MI5 e del loro odioso capo, il famigerato Jackson Lamb, mentre navigano tra le luci e le ombre del mondo dello spionaggio per difendere l'Inghilterra da forze sinistre.",
+        "poster": "https://image.tmdb.org/t/p/w342/9VCkgs1zefGI2qjJzr1gSwAmzmf.jpg",
+        "runtime": 0,
+        "title": "Slow Horses",
+        "tmdb_id": 95480,
+        "type": "tv",
+        "vote": 8.1,
+        "vote_count": 1207,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Crime"
+        ],
+        "overview": "Jimmy Keene sta per scontare una condanna a 10 anni, ma riceve un'offerta incredibile, che potrebbe ridargli la libertà: deve riuscire a far confessare Larry Hall, un presunto killer. Compiere la missione si rivela una sfida senza precedenti.",
+        "poster": "https://image.tmdb.org/t/p/w342/qu312pwM61NPTr7nexvovCClDNP.jpg",
+        "runtime": 0,
+        "title": "Black Bird",
+        "tmdb_id": 155537,
+        "type": "tv",
+        "vote": 8.1,
+        "vote_count": 1155,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Commedia"
+        ],
+        "overview": "Carmy, un giovane chef di cucina raffinata, torna a casa a Chicago per gestire il negozio di sandwich di famiglia. Mentre lotta per trasformare il negozio e sé stesso, lavora insieme a un team di cucina sopra le righe che alla fine si rivela essere la sua famiglia scelta.",
+        "poster": "https://image.tmdb.org/t/p/w342/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+        "runtime": 0,
+        "title": "The Bear",
+        "tmdb_id": 136315,
+        "type": "tv",
+        "vote": 8.1,
+        "vote_count": 2110,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma"
+        ],
+        "overview": "Una serie antologica su crimini o assassini di alto profilo che hanno catturato l'attenzione e la notorietà del pubblico come Jeffry Dahmer, i fatelli Menendez e Ed Gein.",
+        "poster": "https://image.tmdb.org/t/p/w342/eybs7GZjX4AUS4Auhvx8MJN4K42.jpg",
+        "runtime": 0,
+        "title": "DAHMER - Mostro: la storia di Jeffrey Dahmer",
+        "tmdb_id": 113988,
+        "type": "tv",
+        "vote": 8.0,
+        "vote_count": 3000,
+        "year": 2022
       }
     ],
     "tv:259909": [
@@ -7811,7 +7947,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -7875,7 +8011,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7902,
+        "vote_count": 7903,
         "year": 2013
       }
     ],
@@ -7958,7 +8094,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -8006,7 +8142,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7902,
+        "vote_count": 7903,
         "year": 2013
       }
     ],
@@ -8042,7 +8178,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -8230,7 +8366,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -8278,7 +8414,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7902,
+        "vote_count": 7903,
         "year": 2013
       }
     ],
@@ -8297,7 +8433,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -8313,7 +8449,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7902,
+        "vote_count": 7903,
         "year": 2013
       },
       {
@@ -8575,7 +8711,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27225,
+        "vote_count": 27228,
         "year": 2013
       },
       {
@@ -8779,7 +8915,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7902,
+        "vote_count": 7903,
         "year": 2013
       },
       {
@@ -8962,7 +9098,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -8978,7 +9114,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7902,
+        "vote_count": 7903,
         "year": 2013
       },
       {
@@ -9209,7 +9345,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       }
     ],
@@ -9518,7 +9654,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6217,
+        "vote_count": 6218,
         "year": 2021
       },
       {
@@ -9765,7 +9901,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6217,
+        "vote_count": 6218,
         "year": 2021
       },
       {
@@ -9964,7 +10100,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6217,
+        "vote_count": 6218,
         "year": 2021
       },
       {
@@ -10049,7 +10185,7 @@
         "tmdb_id": 95557,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 6217,
+        "vote_count": 6218,
         "year": 2021
       },
       {
@@ -10116,7 +10252,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11698,
+        "vote_count": 11699,
         "year": 2013
       },
       {
@@ -10154,7 +10290,7 @@
           "tmdb_id": 936075,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 4934,
+          "vote_count": 4938,
           "year": 2026
         },
         {
@@ -10187,7 +10323,7 @@
           "tmdb_id": 569094,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 9743,
+          "vote_count": 9745,
           "year": 2023
         },
         {
@@ -10283,7 +10419,7 @@
           "tmdb_id": 687163,
           "type": "movie",
           "vote": 8.6,
-          "vote_count": 9389,
+          "vote_count": 9392,
           "year": 2026
         },
         {
@@ -10299,7 +10435,7 @@
           "tmdb_id": 969681,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 7805,
+          "vote_count": 7813,
           "year": 2026
         }
       ],
@@ -10413,7 +10549,7 @@
           "tmdb_id": 466420,
           "type": "movie",
           "vote": 7.4,
-          "vote_count": 4577,
+          "vote_count": 4578,
           "year": 2023
         },
         {
@@ -10429,7 +10565,7 @@
           "tmdb_id": 866398,
           "type": "movie",
           "vote": 7.3,
-          "vote_count": 4800,
+          "vote_count": 4802,
           "year": 2024
         },
         {
@@ -10671,7 +10807,7 @@
           "tmdb_id": 60625,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 11698,
+          "vote_count": 11699,
           "year": 2013
         },
         {
@@ -10759,7 +10895,7 @@
           "tmdb_id": 1429,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 7902,
+          "vote_count": 7903,
           "year": 2013
         },
         {
@@ -10839,7 +10975,7 @@
           "tmdb_id": 13916,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 5344,
+          "vote_count": 5346,
           "year": 2006
         },
         {
@@ -11367,6 +11503,22 @@
           "vote": 8.0,
           "vote_count": 6246,
           "year": 2026
+        },
+        {
+          "genres": [
+            "Crime",
+            "Dramma",
+            "Commedia"
+          ],
+          "overview": "Tulsa King segue il capo della mafia newyorkese Dwight \"Il Generale\" Manfredi, appena uscito di prigione dopo 25 anni ed esiliato a Tulsa, in Oklahoma. Rendendosi conto che la sua famiglia mafiosa potrebbe non avere in mente i suoi interessi, Dwight costruisce lentamente una \"ban",
+          "poster": "https://image.tmdb.org/t/p/w342/bbhGWT5ln5dTFKP2DBCELOwK3jA.jpg",
+          "runtime": 0,
+          "title": "Tulsa King",
+          "tmdb_id": 153312,
+          "type": "tv",
+          "vote": 8.3,
+          "vote_count": 3030,
+          "year": 2022
         },
         {
           "genres": [
