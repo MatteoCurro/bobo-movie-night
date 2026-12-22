@@ -183,11 +183,11 @@
           "type": "movie"
         },
         {
-          "tmdb_id": 1619544,
+          "tmdb_id": 1551025,
           "type": "movie"
         },
         {
-          "tmdb_id": 1551025,
+          "tmdb_id": 1619544,
           "type": "movie"
         },
         {
@@ -224,6 +224,10 @@
         },
         {
           "tmdb_id": 220542,
+          "type": "tv"
+        },
+        {
+          "tmdb_id": 209867,
           "type": "tv"
         }
       ],
@@ -321,11 +325,11 @@
           "type": "tv"
         },
         {
-          "tmdb_id": 113962,
+          "tmdb_id": 296244,
           "type": "tv"
         },
         {
-          "tmdb_id": 296244,
+          "tmdb_id": 113962,
           "type": "tv"
         }
       ],
@@ -352,6 +356,10 @@
         },
         {
           "tmdb_id": 250307,
+          "type": "tv"
+        },
+        {
+          "tmdb_id": 100088,
           "type": "tv"
         }
       ],
@@ -422,6 +430,28 @@
       "label": "HBO Max"
     },
     {
+      "id": "rai",
+      "items": [
+        {
+          "tmdb_id": 974635,
+          "type": "movie"
+        },
+        {
+          "tmdb_id": 271855,
+          "type": "tv"
+        },
+        {
+          "tmdb_id": 286822,
+          "type": "tv"
+        },
+        {
+          "tmdb_id": 273419,
+          "type": "tv"
+        }
+      ],
+      "label": "RaiPlay"
+    },
+    {
       "id": "crunchyroll",
       "items": [
         {
@@ -477,11 +507,11 @@
       "type": "movie"
     },
     {
-      "tmdb_id": 1286656,
-      "type": "movie"
+      "tmdb_id": 337372,
+      "type": "tv"
     },
     {
-      "tmdb_id": 1117898,
+      "tmdb_id": 1286656,
       "type": "movie"
     },
     {
@@ -489,43 +519,23 @@
       "type": "movie"
     },
     {
-      "tmdb_id": 337372,
-      "type": "tv"
-    },
-    {
-      "tmdb_id": 296244,
-      "type": "tv"
+      "tmdb_id": 1117898,
+      "type": "movie"
     },
     {
       "tmdb_id": 1381273,
       "type": "movie"
     },
     {
-      "tmdb_id": 259909,
+      "tmdb_id": 296244,
       "type": "tv"
     },
     {
+      "tmdb_id": 1585239,
+      "type": "movie"
+    },
+    {
       "tmdb_id": 1623160,
-      "type": "movie"
-    },
-    {
-      "tmdb_id": 1515392,
-      "type": "movie"
-    },
-    {
-      "tmdb_id": 791523,
-      "type": "movie"
-    },
-    {
-      "tmdb_id": 1300968,
-      "type": "movie"
-    },
-    {
-      "tmdb_id": 1400940,
-      "type": "movie"
-    },
-    {
-      "tmdb_id": 1870711,
       "type": "movie"
     },
     {
@@ -533,15 +543,11 @@
       "type": "movie"
     },
     {
-      "tmdb_id": 1423191,
-      "type": "movie"
-    },
-    {
-      "tmdb_id": 153312,
+      "tmdb_id": 259909,
       "type": "tv"
     },
     {
-      "tmdb_id": 1339713,
+      "tmdb_id": 1870711,
       "type": "movie"
     },
     {
@@ -553,7 +559,23 @@
       "type": "tv"
     },
     {
-      "tmdb_id": 1567605,
+      "tmdb_id": 1458099,
+      "type": "movie"
+    },
+    {
+      "tmdb_id": 791523,
+      "type": "movie"
+    },
+    {
+      "tmdb_id": 1423191,
+      "type": "movie"
+    },
+    {
+      "tmdb_id": 1515392,
+      "type": "movie"
+    },
+    {
+      "tmdb_id": 1339713,
       "type": "movie"
     },
     {
@@ -561,35 +583,23 @@
       "type": "movie"
     },
     {
+      "tmdb_id": 81723,
+      "type": "tv"
+    },
+    {
+      "tmdb_id": 1300968,
+      "type": "movie"
+    },
+    {
       "tmdb_id": 1389765,
       "type": "movie"
     },
     {
-      "tmdb_id": 1765072,
+      "tmdb_id": 1567605,
       "type": "movie"
-    },
-    {
-      "tmdb_id": 64840,
-      "type": "tv"
     },
     {
       "tmdb_id": 1559982,
-      "type": "movie"
-    },
-    {
-      "tmdb_id": 1421903,
-      "type": "movie"
-    },
-    {
-      "tmdb_id": 254630,
-      "type": "tv"
-    },
-    {
-      "tmdb_id": 1058424,
-      "type": "movie"
-    },
-    {
-      "tmdb_id": 1260649,
       "type": "movie"
     },
     {
@@ -601,21 +611,37 @@
       "type": "movie"
     },
     {
-      "tmdb_id": 124364,
-      "type": "tv"
-    },
-    {
-      "tmdb_id": 220542,
-      "type": "tv"
-    },
-    {
-      "tmdb_id": 1083381,
+      "tmdb_id": 1379486,
       "type": "movie"
     },
     {
-      "tmdb_id": 1300926,
+      "tmdb_id": 1058424,
+      "type": "movie"
+    },
+    {
+      "tmdb_id": 1765072,
+      "type": "movie"
+    },
+    {
+      "tmdb_id": 291074,
+      "type": "tv"
+    },
+    {
+      "tmdb_id": 64840,
+      "type": "tv"
+    },
+    {
+      "tmdb_id": 1260649,
+      "type": "movie"
+    },
+    {
+      "tmdb_id": 1421903,
+      "type": "movie"
+    },
+    {
+      "tmdb_id": 1248832,
       "type": "movie"
     }
   ],
-  "updated_at": "2026-12-22T03:21:26+00:00"
+  "updated_at": "2026-12-22T14:05:43+00:00"
 }
