@@ -369,7 +369,7 @@
         "tv:75006",
         "tv:46298",
         "tv:60625",
-        "tv:66732",
+        "tv:87108",
         "tv:12971",
         "movie:129",
         "tv:35610",
@@ -395,13 +395,13 @@
         "movie:121",
         "movie:769",
         "movie:27205",
-        "movie:637",
         "movie:807",
         "movie:1891",
+        "movie:637",
         "movie:244786",
-        "movie:105",
         "movie:274",
         "movie:510",
+        "movie:105",
         "movie:278",
         "movie:238",
         "movie:155",
@@ -411,8 +411,6 @@
         "movie:1339713",
         "tv:259909",
         "movie:1368337",
-        "tv:153312",
-        "movie:1765072",
         "movie:791523"
       ],
       "week": "2026-W52"
@@ -1903,7 +1901,8 @@
     },
     "movie:807": {
       "categories": [
-        "classics"
+        "classics",
+        "cinephiles"
       ],
       "first_seen": "2026-11-25",
       "last_seen": "2026-12-23",
@@ -3599,7 +3598,7 @@
         "mini"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
