@@ -55,6 +55,54 @@ with tempfile.TemporaryDirectory() as t:
     assert episode(1)['seasons']['1']['1']['name']=='Pilot stagione 1'
     assert status2['catalog']['movie']['added']==0,status2
     assert status2['catalog']['tv']['added']==0,status2
+    # Periodic refresh: a previously indexed series receives new episodes
+    # and a new season, without removing old episode metadata.
+    old=(m.dt.date.today()-m.dt.timedelta(days=14)).isoformat()
+    recent=(m.dt.date.today()-m.dt.timedelta(days=13)).isoformat()
+    for tid,stamp in ((1,old),(2,recent)):
+        path=root/'data'/'episodes'/f'{tid}.json'
+        doc=json.loads(path.read_text())
+        doc['episode_images']['observed_at']=stamp
+        doc['episode_images']['seasons']['1']['1']['image']='https://image.tmdb.org/t/p/w342/oldimg.jpg'
+        path.write_text(json.dumps(doc))
+    calls.clear()
+    def periodic(path,params=None):
+        if path=='/tv/1':
+            calls.append(path)
+            return {'seasons':[{'season_number':1,'episode_count':3},
+                               {'season_number':2,'episode_count':1}]}
+        if path=='/tv/1/season/1':
+            calls.append(path)
+            return {'episodes':[{'episode_number':1,'name':'Pilot aggiornato'},
+                                {'episode_number':3,'name':'Nuova puntata'}]}
+        if path=='/tv/1/season/2':
+            calls.append(path)
+            return {'episodes':[{'episode_number':1,'name':'Nuova stagione'}]}
+        return fetch(path,params)
+    m.update(root,periodic)
+    tv=json.loads((root/'data/tv.json').read_text())['items']
+    assert next(x for x in tv if x['tmdb_id']==1)['seasons']==[{'n':1,'episodes':3},{'n':2,'episodes':1}]
+    assert episode(1)['seasons']['1']['3']['name']=='Nuova puntata'
+    assert episode(1)['seasons']['2']['1']['name']=='Nuova stagione'
+    assert episode(1)['seasons']['1']['1']['image'].endswith('/oldimg.jpg')
+    assert episode(1)['seasons']['1']['2']['name']=='Secondo episodio'
+    assert episode(1)['observed_at']==m.DATE
+    assert '/tv/2' not in calls and '/tv/2/season/1' not in calls
+    calls.clear()
+    m.update(root,periodic)
+    assert '/tv/1' not in calls and '/tv/1/season/1' not in calls
+    # A bad detail response cannot erase either seasons or the retry state.
+    path=root/'data'/'episodes'/'1.json'
+    doc=json.loads(path.read_text())
+    doc['episode_images']['observed_at']=old
+    path.write_text(json.dumps(doc))
+    snapshot=path.read_bytes()
+    def unavailable(path,params=None):
+        if path=='/tv/1':return {'seasons':[]}
+        return periodic(path,params)
+    m.update(root,unavailable)
+    assert path.read_bytes()==snapshot
+    assert next(x for x in json.loads((root/'data/tv.json').read_text())['items'] if x['tmdb_id']==1)['seasons']==[{'n':1,'episodes':3},{'n':2,'episodes':1}]
     # Total source outage must not replace the retained catalog.
     snapshot=(root/'data/movies.json').read_bytes()
     def bad(path,params=None):

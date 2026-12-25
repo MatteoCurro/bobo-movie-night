@@ -20,6 +20,7 @@ TOKEN = os.environ.get("TMDB_ACCESS_TOKEN", "").strip()
 DATE = dt.date.today().isoformat()
 KINDS = ("movie", "tv")
 MIN_ITEMS = 100
+EPISODE_REFRESH_DAYS = 14
 IMG = re.compile(r"^/[a-zA-Z0-9_-]{5,180}\.(?:jpg|jpeg|png|webp)$")
 PROVIDERS = {8:"netflix", 119:"prime", 337:"disney", 350:"apple",
              531:"paramount", 29:"skygo", 39:"now",1899:"hbo",
@@ -148,24 +149,30 @@ def select_episode_series(root:Path, rows:list, facts:dict, touched:set[int], ma
         done=old.get("checked_seasons") or {}
         images=old.get("seasons") or {}
         if not numbers:
-            if due_for_retry(state.get("last_attempt"),21):partial.append((tid not in touched,row))
+            if due_for_retry(state.get("last_attempt"),EPISODE_REFRESH_DAYS):partial.append((tid not in touched,row))
         elif any(str(n) not in done and str(n) not in images for n in numbers):
             partial.append((tid not in touched,row))
-        elif due_for_retry(old.get("observed_at"),90):
-            stale.append((tid not in touched,row))
+        elif due_for_retry(old.get("observed_at"),EPISODE_REFRESH_DAYS):
+            stale.append((tid not in touched,old.get("observed_at") or "",row))
     fresh.sort(key=lambda x:x[0])
     partial.sort(key=lambda x:x[0])
-    stale.sort(key=lambda x:x[0])
-    # At least a quarter of the batch completes previously started series.
-    continuation=max(1,maximum//4)
-    work=[row for _,row in fresh[:maximum-continuation]]
-    work.extend(row for _,row in partial[:continuation])
+    stale.sort(key=lambda x:(x[0],x[1]))
+    # Reserve room for overdue refreshes, while preserving the original
+    # breadth-first acquisition and continuation queues.
+    reserve=min(len(stale),max(1,maximum//2))
+    acquisition=maximum-reserve
+    continuation=min(acquisition,max(1,acquisition//4))
+    first=fresh[:acquisition-continuation]+partial[:continuation]
+    work=[row for _,row in first]
+    work.extend(row for _,_,row in stale[:reserve])
     if len(work)<maximum:
-        remainder=fresh[maximum-continuation:]+partial[continuation:]+stale
+        remainder=fresh[acquisition-continuation:]+partial[continuation:]
         work.extend(row for _,row in remainder[:maximum-len(work)])
+    if len(work)<maximum:
+        work.extend(row for _,_,row in stale[reserve:reserve+maximum-len(work)])
     return work[:maximum]
 
-def update(root:Path, fetch=api, limit:int=120, episode_limit:int=80, season_budget:int=140) -> dict:
+def update(root:Path, fetch=api, limit:int=120, episode_limit:int=140, season_budget:int=140) -> dict:
     catalog={}; previous={}; counts={}
     for kind,name in (("movie","movies.json"),("tv","tv.json")):
         path=root/"data"/name
@@ -277,19 +284,35 @@ def update(root:Path, fetch=api, limit:int=120, episode_limit:int=80, season_bud
     seasons_fetched=0;episodes_checked=0;failed_requests=0
     for row in candidates:
         if seasons_fetched>=season_budget:break
+        if failed_requests>=12:
+            print("::warning::Too many episode fetch failures; preserving queued series for retry")
+            break
         tid=int(row["tmdb_id"])
         filepath=episode_file(root,tid)
         state=load_json(filepath,{"schema":1,"type":"tv","tmdb_id":tid})
         current=state.get("episode_images") or {}
         season_items=row.get("seasons") or []
         numbers=season_numbers(season_items)
-        if not numbers:
+        refresh_due=bool(current) and due_for_retry(current.get("observed_at"),EPISODE_REFRESH_DAYS)
+        grown=set()
+        if not numbers or refresh_due:
             try:
                 detail=fetch("/tv/"+str(tid),{"language":"it-IT"})
-                season_items=[{"n":int(x["season_number"]),"episodes":int(x["episode_count"])}
-                              for x in detail.get("seasons",[]) if isinstance(x,dict)
-                              and isinstance(x.get("season_number"),int)
-                              and isinstance(x.get("episode_count"),int) and x["episode_count"]>0]
+                fresh_seasons=[{"n":int(x["season_number"]),"episodes":int(x["episode_count"])}
+                               for x in detail.get("seasons",[]) if isinstance(x,dict)
+                               and isinstance(x.get("season_number"),int)
+                               and isinstance(x.get("episode_count"),int) and x["episode_count"]>0]
+                # A partial response must not erase known seasons or episode counts.
+                previous_counts={x["n"]:x["episodes"] for x in season_items
+                                 if isinstance(x,dict) and x.get("n") in numbers}
+                combined=dict(previous_counts)
+                for x in fresh_seasons:
+                    n=x["n"]
+                    if x["episodes"]>combined.get(n,0):grown.add(n)
+                    combined[n]=max(combined.get(n,0),x["episodes"])
+                if refresh_due and not fresh_seasons:
+                    raise ValueError("TMDB series response has no usable seasons")
+                season_items=[{"n":n,"episodes":count} for n,count in sorted(combined.items())]
                 numbers=season_numbers(season_items)
                 if numbers:row["seasons"]=season_items
             except (ValueError,KeyError,urllib.error.URLError,TimeoutError) as exc:
@@ -302,17 +325,22 @@ def update(root:Path, fetch=api, limit:int=120, episode_limit:int=80, season_bud
         images=dict(current.get("seasons") or {})
         checked=dict(current.get("checked_seasons") or {})
         missing=[n for n in numbers if str(n) not in checked and str(n) not in images]
-        if missing:
+        if refresh_due:
+            # New episodes normally arrive in the latest season. Refresh it
+            # first, plus a newly grown or not-yet-indexed season if needed.
+            chosen=[numbers[-1]]
+            others=sorted((grown|set(missing))-{numbers[-1]},reverse=True)
+            chosen.extend(others[:1])
+        elif missing:
             # First pass obtains a recent season as well as the first one.
             if len(missing)>2 and not images:
                 chosen=[missing[0],missing[-1]]
             else:
                 chosen=missing[:2]
-        elif due_for_retry(current.get("observed_at"),90):
-            chosen=sorted(set(numbers[:1]+numbers[-1:]))
         else:
             continue
         attempted=False
+        latest_ok=False
         for season in chosen:
             if seasons_fetched>=season_budget:break
             seasons_fetched+=1
@@ -324,11 +352,24 @@ def update(root:Path, fetch=api, limit:int=120, episode_limit:int=80, season_bud
                 failed_requests+=1
                 continue
             found=episode_facts(response)
-            if found:images[str(season)]={**images.get(str(season),{}),**found}
+            if found:
+                retained=dict(images.get(str(season),{}))
+                for number,record in found.items():
+                    retained[number]={**retained.get(number,{}),**record}
+                images[str(season)]=retained
+            # A season response can have newer episode counts than the
+            # series summary. Never decrease a known count.
+            highest=max((x["episode_number"] for x in response["episodes"]
+                         if isinstance(x,dict) and isinstance(x.get("episode_number"),int)),default=0)
+            for x in season_items:
+                if x["n"]==season and highest>x["episodes"]:
+                    x["episodes"]=highest
             checked[str(season)]=DATE
             attempted=True
+            if season==numbers[-1]:latest_ok=True
         if attempted:
-            state["episode_images"]={"source":"tmdb","observed_at":DATE,
+            state["episode_images"]={"source":"tmdb",
+                                     "observed_at":current.get("observed_at") if refresh_due and not latest_ok else DATE,
                                      "seasons":images,"checked_seasons":checked}
             state["last_attempt"]=DATE
             save_json(filepath,state)
