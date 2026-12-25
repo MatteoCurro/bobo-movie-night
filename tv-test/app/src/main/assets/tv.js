@@ -342,7 +342,7 @@ async function episodeNames(item){
  status.episodeNames={};
  if(item.type!=='tv')return;
  try {
-  const response=await fetch(BASE+'data/episodes/'+item.tmdb_id+'.json');
+  const response=await fetch(BASE+'data/episodes/'+item.tmdb_id+'.json',{cache:'no-cache'});
   if(!response.ok)return;
   const data=await response.json();
   if(seq!==requestVersion||status.chosen!==item)return;
@@ -367,16 +367,23 @@ function drawEpisodes(){
     '<strong>Episodio '+n+'</strong><span>'+esc(name||'Premi OK per riprodurre')+'</span></button>';
  }).join('');
 }
-async function loadDetail(item,serial){
- const key=item.type+':'+item.tmdb_id,bucket=(Number(item.tmdb_id)%64).toString(16).padStart(2,'0');
+function fetchDetailShard(bucket,kind){
+ const request=()=>fetch(BASE+'data/tv-detail/'+bucket+'.json',
+  kind==='tv'?{cache:'no-cache'}:{})
+  .then(r=>{if(!r.ok)throw Error('Scheda non disponibile');return r.json();});
+ // Series can gain episodes while the television app remains open.
+ // Revalidate the shared feed each time a series detail is opened.
+ if(kind==='tv')return request();
  if(!detailPromises.has(bucket)){
-  detailPromises.set(bucket,fetch(BASE+'data/tv-detail/'+bucket+'.json')
-   .then(r=>{if(!r.ok)throw Error('Scheda non disponibile');return r.json();})
-   .catch(e=>{detailPromises.delete(bucket);throw e;}));
+  detailPromises.set(bucket,request().catch(e=>{detailPromises.delete(bucket);throw e;}));
   if(detailPromises.size>8)detailPromises.delete(detailPromises.keys().next().value);
  }
+ return detailPromises.get(bucket);
+}
+async function loadDetail(item,serial){
+ const key=item.type+':'+item.tmdb_id,bucket=(Number(item.tmdb_id)%64).toString(16).padStart(2,'0');
  try{
-  const data=await detailPromises.get(bucket),more=data.items?.[key];
+  const data=await fetchDetailShard(bucket,item.type),more=data.items?.[key];
   if(!more||serial!==detailSerial||!status.chosen||status.chosen.type+':'+status.chosen.tmdb_id!==key)return;
   Object.assign(status.chosen,more);status.index.set(key,status.chosen);
   const heroImg=$('.detail-backdrop .hero-art');
@@ -389,7 +396,7 @@ async function loadDetail(item,serial){
   status.seasons=getSeasons(more);
   const slot=$('#tv-seasons-slot');if(slot)slot.innerHTML=seasonControls();
   const play=$('#hero-play');if(play&&more.type==='tv')play.textContent='▶ Riproduci S'+status.season+' E'+status.episode;
-  drawEpisodes();episodeNames(more);
+  drawEpisodes();episodeNames(status.chosen);
   window.BoboTVExtras?.updateDetail(more);
  }catch(e){}
 }
