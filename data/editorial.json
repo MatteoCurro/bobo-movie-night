@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:38:50+00:00",
+  "generated_at": "2026-12-25T19:51:55+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -123,7 +123,7 @@
         "tmdb_id": 1184918,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7000,
+        "vote_count": 7001,
         "year": 2024
       },
       {
@@ -188,7 +188,7 @@
         "tmdb_id": 936075,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 4948,
+        "vote_count": 4954,
         "year": 2026
       },
       {
@@ -426,7 +426,7 @@
         "tmdb_id": 696806,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5363,
+        "vote_count": 5364,
         "year": 2022
       },
       {
@@ -525,7 +525,7 @@
         "tmdb_id": 1184918,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7000,
+        "vote_count": 7001,
         "year": 2024
       }
     ],
@@ -715,7 +715,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 6308,
+        "vote_count": 6314,
         "year": 2026
       },
       {
@@ -864,7 +864,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 6308,
+        "vote_count": 6314,
         "year": 2026
       },
       {
@@ -997,7 +997,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 6308,
+        "vote_count": 6314,
         "year": 2026
       },
       {
@@ -1542,7 +1542,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 6308,
+        "vote_count": 6314,
         "year": 2026
       },
       {
@@ -1746,133 +1746,8 @@
         "tmdb_id": 1184918,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7000,
+        "vote_count": 7001,
         "year": 2024
-      }
-    ],
-    "movie:1339713": [
-      {
-        "genres": [
-          "Horror",
-          "Azione",
-          "Thriller"
-        ],
-        "overview": "Tornati nella regione natia con un discreto bottino e con abbondanti alcolici dalla malavita di Chicago, i gemelli Smoke e Stack trasformano una baracca in un locale di ballo e gioco clandestino per la popolazione nera. La festa notturna innesca una gioia contagiosa, ma presto si",
-        "poster": "https://image.tmdb.org/t/p/w342/gGhvLVcdWQanE1XuPkC3iE4PJN9.jpg",
-        "runtime": 137,
-        "title": "I peccatori",
-        "tmdb_id": 1233413,
-        "type": "movie",
-        "vote": 7.5,
-        "vote_count": 5816,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "Una guardia giurata problematica inizia a lavorare da Freddy Fazbear's Pizza. Mentre trascorre la sua prima notte di lavoro, si rende conto che il turno di notte da Freddy non sarà così facile da superare.",
-        "poster": "https://image.tmdb.org/t/p/w342/mmxEjGy1wHy4Frf8Uk1k7mdbW6A.jpg",
-        "runtime": 110,
-        "title": "Five Nights at Freddy's",
-        "tmdb_id": 507089,
-        "type": "movie",
-        "vote": 7.2,
-        "vote_count": 5351,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller",
-          "Crime"
-        ],
-        "overview": "I quattro sopravvissuti agli omicidi compiuti da Ghostface, le sorelle Sam e Tara Carpenter, insieme ai gemelli Chad e Mindy Meeks, si lasciano alle spalle quanto accaduto a Woodsboro per iniziare un nuovo capitolo della loro vita trasferendosi a New York. Ma anche nella grande m",
-        "poster": "https://image.tmdb.org/t/p/w342/iz0rgk4HReWQvSdRkYdchmrHmm5.jpg",
-        "runtime": 123,
-        "title": "Scream 6",
-        "tmdb_id": 934433,
-        "type": "movie",
-        "vote": 6.9,
-        "vote_count": 3426,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "Micheal, a soli 6 anni ammazza la sorella e viene internato ma dopo 15 anni fugge per recarsi al suo paese. E' il 31 Ottobre, e secondo l'antica tradizione americana è la notte in cui si esorcizzano le streghe, grazie a questa concomitanza Micheal può mietere altre vittime.",
-        "poster": "https://image.tmdb.org/t/p/w342/uxLqrN38fSQEUVpM4S1suhnW3X.jpg",
-        "runtime": 91,
-        "title": "Halloween - La notte delle streghe",
-        "tmdb_id": 948,
-        "type": "movie",
-        "vote": 7.6,
-        "vote_count": 6554,
-        "year": 1978
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "Il bambino tanto atteso da Katherine Torn (Lee Remick) muore alla nascita. Il marito, l’ambasciatore italiano a Roma Robert Thorn (Gregory Peck), non sa come dirglielo. Su consiglio di Padre Spiletto (Martin Benson), direttore dell’ospedale, e senza dir nulla alla moglie, Robert ",
-        "poster": "https://image.tmdb.org/t/p/w342/q3Iflttxm969nxQN1zffecCGU5s.jpg",
-        "runtime": 111,
-        "title": "Il presagio",
-        "tmdb_id": 794,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 2573,
-        "year": 1976
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "Finney Shaw, un timido ma intelligente ragazzo di 13 anni, viene rapito da un sadico assassino che lo rinchiude in un seminterrato insonorizzato dove le urla servono a poco. Quando un telefono disconnesso inizia a squillare sul muro, Finney scopre di poter sentire le voci delle p",
-        "poster": "https://image.tmdb.org/t/p/w342/jj7zRPozCiKgresivgdE2OtyIAh.jpg",
-        "runtime": 102,
-        "title": "Black Phone",
-        "tmdb_id": 756999,
-        "type": "movie",
-        "vote": 7.5,
-        "vote_count": 6301,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller"
-        ],
-        "overview": "L'aspirante scrittore Jack Torrance si trasferisce tra i monti per trovare il giusto isolamento che gli permetterà di completare il suo romanzo. L'uomo accetta quindi l'incarico di custode invernale di un enorme albergo tra le montagne, dove lo seguono la moglie e il figlioletto ",
-        "poster": "https://image.tmdb.org/t/p/w342/shTUOizWjurXOl5Bp2riMvSNIbZ.jpg",
-        "runtime": 142,
-        "title": "Shining",
-        "tmdb_id": 694,
-        "type": "movie",
-        "vote": 8.2,
-        "vote_count": 19919,
-        "year": 1980
-      },
-      {
-        "genres": [
-          "Horror",
-          "Thriller",
-          "Mistero"
-        ],
-        "overview": "Marion Crane, impiegata in una società immobiliare, scappa con 40.000$ rubati dalle casse della ditta. Durante la fuga verso casa del fidanzato però, decide di fermarsi nel Motel gestito dal giovane Norman Bates e dalla madre, che però vive rintanata nella casa attigua al Motel s",
-        "poster": "https://image.tmdb.org/t/p/w342/tdqX0MWaFHuGwUygYn7j6eluOdP.jpg",
-        "runtime": 109,
-        "title": "Psyco",
-        "tmdb_id": 539,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 11586,
-        "year": 1960
       }
     ],
     "movie:13398": [
@@ -1975,7 +1850,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -2158,7 +2033,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4808,
+        "vote_count": 4809,
         "year": 2024
       },
       {
@@ -2704,7 +2579,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7221,
+        "vote_count": 7224,
         "year": 2015
       },
       {
@@ -2720,7 +2595,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -2830,7 +2705,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7221,
+        "vote_count": 7224,
         "year": 2015
       },
       {
@@ -2846,7 +2721,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -2943,7 +2818,7 @@
         "tmdb_id": 936075,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 4948,
+        "vote_count": 4954,
         "year": 2026
       },
       {
@@ -3365,7 +3240,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7221,
+        "vote_count": 7224,
         "year": 2015
       },
       {
@@ -3381,7 +3256,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -3640,6 +3515,22 @@
       {
         "genres": [
           "Animazione",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
+        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
+        "runtime": 0,
+        "title": "Il monologo della Speziale",
+        "tmdb_id": 220542,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 741,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Animazione",
           "Dramma",
           "Commedia"
         ],
@@ -3652,23 +3543,6 @@
         "vote": 7.9,
         "vote_count": 1605,
         "year": 2003
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Commedia",
-          "Fantascienza"
-        ],
-        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
-        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
-        "runtime": 102,
-        "title": "Il mio amico Robot",
-        "tmdb_id": 838240,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 887,
-        "year": 2023
       }
     ],
     "movie:378064": [
@@ -3775,6 +3649,22 @@
       {
         "genres": [
           "Animazione",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
+        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
+        "runtime": 0,
+        "title": "Il monologo della Speziale",
+        "tmdb_id": 220542,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 741,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Animazione",
           "Dramma",
           "Commedia"
         ],
@@ -3787,23 +3677,6 @@
         "vote": 7.9,
         "vote_count": 1605,
         "year": 2003
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Commedia",
-          "Fantascienza"
-        ],
-        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
-        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
-        "runtime": 102,
-        "title": "Il mio amico Robot",
-        "tmdb_id": 838240,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 887,
-        "year": 2023
       }
     ],
     "movie:424": [
@@ -3885,7 +3758,7 @@
         "tmdb_id": 49046,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 5182,
+        "vote_count": 5183,
         "year": 2022
       },
       {
@@ -3966,7 +3839,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -4358,7 +4231,7 @@
         "tmdb_id": 1398,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 3882,
+        "vote_count": 3886,
         "year": 1999
       },
       {
@@ -4404,7 +4277,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7221,
+        "vote_count": 7224,
         "year": 2015
       },
       {
@@ -4420,7 +4293,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -4717,7 +4590,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7221,
+        "vote_count": 7224,
         "year": 2015
       }
     ],
@@ -4884,7 +4757,7 @@
         "tmdb_id": 1184918,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7000,
+        "vote_count": 7001,
         "year": 2024
       },
       {
@@ -5375,7 +5248,7 @@
         "tmdb_id": 1054867,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4758,
+        "vote_count": 4760,
         "year": 2025
       },
       {
@@ -5471,7 +5344,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4808,
+        "vote_count": 4809,
         "year": 2024
       },
       {
@@ -5521,7 +5394,7 @@
         "tmdb_id": 696806,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5363,
+        "vote_count": 5364,
         "year": 2022
       },
       {
@@ -5571,7 +5444,7 @@
         "tmdb_id": 1184918,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7000,
+        "vote_count": 7001,
         "year": 2024
       },
       {
@@ -5604,7 +5477,7 @@
         "tmdb_id": 83533,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4878,
+        "vote_count": 4880,
         "year": 2025
       },
       {
@@ -5684,7 +5557,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7221,
+        "vote_count": 7224,
         "year": 2015
       },
       {
@@ -5700,7 +5573,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -5969,7 +5842,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -6017,7 +5890,7 @@
         "tmdb_id": 866398,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4808,
+        "vote_count": 4809,
         "year": 2024
       }
     ],
@@ -6125,6 +5998,22 @@
       },
       {
         "genres": [
+          "Animazione",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
+        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
+        "runtime": 0,
+        "title": "Il monologo della Speziale",
+        "tmdb_id": 220542,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 741,
+        "year": 2023
+      },
+      {
+        "genres": [
           "Crime",
           "Dramma",
           "Commedia"
@@ -6138,23 +6027,6 @@
         "vote": 8.3,
         "vote_count": 3036,
         "year": 2022
-      },
-      {
-        "genres": [
-          "Famiglia",
-          "Animazione",
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "L'epica avventura segue il viaggio di un robot - l'unità ROZZUM 7134, abbreviato Roz - che dopo un naufragio si ritrova su un'isola disabitata dove dovrà imparare ad adattarsi all’ostile ambiente circostante, costruendo gradualmente relazioni con gli altri animali dell’isola e ad",
-        "poster": "https://image.tmdb.org/t/p/w342/rTLuc7yMbrkl1V9uocfoRcjJqdm.jpg",
-        "runtime": 102,
-        "title": "Il robot selvaggio",
-        "tmdb_id": 1184918,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 7000,
-        "year": 2024
       }
     ],
     "movie:866398": [
@@ -6319,7 +6191,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -6693,6 +6565,22 @@
     "tv:100088": [
       {
         "genres": [
+          "Animazione",
+          "Mistero",
+          "Dramma"
+        ],
+        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
+        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
+        "runtime": 0,
+        "title": "Il monologo della Speziale",
+        "tmdb_id": 220542,
+        "type": "tv",
+        "vote": 8.7,
+        "vote_count": 741,
+        "year": 2023
+      },
+      {
+        "genres": [
           "Crime",
           "Storia",
           "Dramma"
@@ -6769,7 +6657,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -6804,22 +6692,6 @@
         "type": "tv",
         "vote": 7.6,
         "vote_count": 1712,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Dramma",
-          "Action & Adventure"
-        ],
-        "overview": "Sopravvissuta all'attacco di Godzilla a San Francisco, Cate è ancora una volta scossa da un segreto sconvolgente. Tra terrificanti minacce intraprende un'avventura in giro per il mondo che le farà conoscere la verità sulla sua famiglia e sulla misteriosa organizzazione nota come ",
-        "poster": "https://image.tmdb.org/t/p/w342/jxreNunNZ1HJLFO24hQ5t4O942w.jpg",
-        "runtime": 0,
-        "title": "Monarch: Legacy of Monsters",
-        "tmdb_id": 202411,
-        "type": "tv",
-        "vote": 7.7,
-        "vote_count": 1460,
         "year": 2023
       }
     ],
@@ -7055,7 +6927,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -7171,7 +7043,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -7506,7 +7378,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -7734,7 +7606,7 @@
         "tmdb_id": 136315,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 2115,
+        "vote_count": 2116,
         "year": 2022
       },
       {
@@ -7750,6 +7622,141 @@
         "type": "tv",
         "vote": 8.0,
         "vote_count": 3002,
+        "year": 2022
+      }
+    ],
+    "tv:220542": [
+      {
+        "genres": [
+          "Action & Adventure",
+          "Animazione",
+          "Dramma",
+          "Mistero"
+        ],
+        "overview": "Bruce Wayne, alias Batman, è impegnato nella crociata contro il crimine che invade le strade della sua città: Gotham City. Nonostante salvi numerosi civili e aiuti spesso la polizia tutti quanti dubitano di lui e hanno paura di incontrarlo. Ad aiutare Batman ci saranno però il su",
+        "poster": "https://image.tmdb.org/t/p/w342/159cvXOaHeZ7FFlk6t4hgjFkx4x.jpg",
+        "runtime": 0,
+        "title": "Batman: The Animated Series",
+        "tmdb_id": 2098,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 1964,
+        "year": 1992
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia",
+          "Fantascienza"
+        ],
+        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
+        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
+        "runtime": 102,
+        "title": "Il mio amico Robot",
+        "tmdb_id": 838240,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 887,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Mistero"
+        ],
+        "overview": "Dexter Morgan si risveglia dal coma e scopre che Harrison se n'è andato senza lasciare traccia. Rendendosi conto del peso di ciò che ha fatto passare a suo figlio, Dexter parte per New York City, determinato a trovarlo e sistemare le cose. Ma la chiusura dei conti non sarà facile",
+        "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+        "runtime": 0,
+        "title": "Dexter: Resurrection",
+        "tmdb_id": 259909,
+        "type": "tv",
+        "vote": 8.6,
+        "vote_count": 849,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Azione",
+          "Fantasy",
+          "Dramma",
+          "Horror"
+        ],
+        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
+        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
+        "runtime": 0,
+        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
+        "tmdb_id": 1311031,
+        "type": "movie",
+        "vote": 8.8,
+        "vote_count": 2449,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Action & Adventure",
+          "Dramma",
+          "Mistero"
+        ],
+        "overview": "Uniti da una telefonata a mezzanotte, un agente dell'FBI e un'esperta di sicurezza informatica devono dipanare una rete sempre più fitta di complotti politici.",
+        "poster": "https://image.tmdb.org/t/p/w342/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
+        "runtime": 0,
+        "title": "The Night Agent",
+        "tmdb_id": 129552,
+        "type": "tv",
+        "vote": 7.7,
+        "vote_count": 1351,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Action & Adventure",
+          "Dramma",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Sconfitto il Re Demone dopo un'impresa durata dieci anni, la maga elfica Frieren e la sua compagnia di eroi si sciolgono per tornare alla vita di tutti i giorni. Dotata di una longevità straordinaria, Frieren vede gli anni scorrere in un soffio finché la morte del compagno Himmel",
+        "poster": "https://image.tmdb.org/t/p/w342/8R68IpqR97EOxlKb6KgLsBAudsy.jpg",
+        "runtime": 0,
+        "title": "Frieren - Oltre la Fine del Viaggio",
+        "tmdb_id": 209867,
+        "type": "tv",
+        "vote": 8.8,
+        "vote_count": 1065,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Crime",
+          "Dramma",
+          "Mistero"
+        ],
+        "overview": "Questa arguta spy story segue le vicende di una disfunzionale squadra di agenti dell'MI5 e del loro odioso capo, il famigerato Jackson Lamb, mentre navigano tra le luci e le ombre del mondo dello spionaggio per difendere l'Inghilterra da forze sinistre.",
+        "poster": "https://image.tmdb.org/t/p/w342/9VCkgs1zefGI2qjJzr1gSwAmzmf.jpg",
+        "runtime": 0,
+        "title": "Slow Horses",
+        "tmdb_id": 95480,
+        "type": "tv",
+        "vote": 8.1,
+        "vote_count": 1210,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Dramma",
+          "Mistero",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "Mark guida un team di impiegati la cui memoria è stata chirurgicamente scissa per dividere i ricordi della vita lavorativa da quelli della vita privata. Quando un misterioso collega compare fuori dalla Lumon Corporation, inizia un viaggio alla scoperta della verità riguardo al lo",
+        "poster": "https://image.tmdb.org/t/p/w342/jnwqpZpmwvEo0CFLjDwfnnAf4ow.jpg",
+        "runtime": 0,
+        "title": "Scissione",
+        "tmdb_id": 95396,
+        "type": "tv",
+        "vote": 8.4,
+        "vote_count": 3234,
         "year": 2022
       }
     ],
@@ -7832,7 +7839,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8108,
+        "vote_count": 8109,
         "year": 2017
       },
       {
@@ -7947,7 +7954,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -8011,7 +8018,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7909,
+        "vote_count": 7912,
         "year": 2013
       }
     ],
@@ -8094,7 +8101,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -8142,7 +8149,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7909,
+        "vote_count": 7912,
         "year": 2013
       }
     ],
@@ -8178,7 +8185,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -8366,7 +8373,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -8414,7 +8421,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7909,
+        "vote_count": 7912,
         "year": 2013
       }
     ],
@@ -8433,7 +8440,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -8449,7 +8456,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7909,
+        "vote_count": 7912,
         "year": 2013
       },
       {
@@ -8597,7 +8604,7 @@
         "tmdb_id": 62560,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 5804,
+        "vote_count": 5805,
         "year": 2015
       },
       {
@@ -8678,7 +8685,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       }
     ],
@@ -8695,7 +8702,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7221,
+        "vote_count": 7224,
         "year": 2015
       },
       {
@@ -8808,7 +8815,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       }
     ],
@@ -8915,7 +8922,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7909,
+        "vote_count": 7912,
         "year": 2013
       },
       {
@@ -8966,7 +8973,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8108,
+        "vote_count": 8109,
         "year": 2017
       },
       {
@@ -9016,7 +9023,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2220,
+        "vote_count": 2221,
         "year": 2022
       },
       {
@@ -9079,7 +9086,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7221,
+        "vote_count": 7224,
         "year": 2015
       }
     ],
@@ -9098,7 +9105,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -9114,7 +9121,7 @@
         "tmdb_id": 1429,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7909,
+        "vote_count": 7912,
         "year": 2013
       },
       {
@@ -9345,7 +9352,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       }
     ],
@@ -9364,7 +9371,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8108,
+        "vote_count": 8109,
         "year": 2017
       },
       {
@@ -9412,7 +9419,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 847,
+        "vote_count": 849,
         "year": 2025
       },
       {
@@ -9557,7 +9564,7 @@
         "tmdb_id": 60059,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 7221,
+        "vote_count": 7224,
         "year": 2015
       },
       {
@@ -9984,7 +9991,7 @@
         "tmdb_id": 105248,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 2220,
+        "vote_count": 2221,
         "year": 2022
       },
       {
@@ -10132,7 +10139,7 @@
         "tmdb_id": 202411,
         "type": "tv",
         "vote": 7.7,
-        "vote_count": 1460,
+        "vote_count": 1461,
         "year": 2023
       }
     ],
@@ -10252,7 +10259,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11710,
+        "vote_count": 11713,
         "year": 2013
       },
       {
@@ -10290,7 +10297,7 @@
           "tmdb_id": 936075,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 4948,
+          "vote_count": 4954,
           "year": 2026
         },
         {
@@ -10387,7 +10394,7 @@
           "tmdb_id": 1184918,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 7000,
+          "vote_count": 7001,
           "year": 2024
         },
         {
@@ -10565,7 +10572,7 @@
           "tmdb_id": 866398,
           "type": "movie",
           "vote": 7.3,
-          "vote_count": 4808,
+          "vote_count": 4809,
           "year": 2024
         },
         {
@@ -10667,7 +10674,7 @@
           "tmdb_id": 60059,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 7221,
+          "vote_count": 7224,
           "year": 2015
         },
         {
@@ -10807,7 +10814,7 @@
           "tmdb_id": 60625,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 11710,
+          "vote_count": 11713,
           "year": 2013
         },
         {
@@ -10895,7 +10902,7 @@
           "tmdb_id": 1429,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 7909,
+          "vote_count": 7912,
           "year": 2013
         },
         {
@@ -11459,21 +11466,6 @@
       "items": [
         {
           "genres": [
-            "Horror",
-            "Thriller"
-          ],
-          "overview": "Dopo aver spezzato il misterioso bastoncino del desiderio per conquistare il cuore della ragazza che ama un romantico senza speranza ottiene esattamente ciò che ha chiesto ma presto scopre che alcuni desideri hanno un prezzo sinistro e pericoloso.",
-          "poster": "https://image.tmdb.org/t/p/w342/kwprCwsIV4LvAqJC1dmiTAdZDJ1.jpg",
-          "runtime": 110,
-          "title": "Obsession",
-          "tmdb_id": 1339713,
-          "type": "movie",
-          "vote": 8.1,
-          "vote_count": 7121,
-          "year": 2026
-        },
-        {
-          "genres": [
             "Crime",
             "Dramma",
             "Mistero"
@@ -11485,7 +11477,7 @@
           "tmdb_id": 259909,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 847,
+          "vote_count": 849,
           "year": 2025
         },
         {
@@ -11501,7 +11493,7 @@
           "tmdb_id": 1368337,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 6308,
+          "vote_count": 6314,
           "year": 2026
         },
         {
@@ -11519,6 +11511,22 @@
           "vote": 8.3,
           "vote_count": 3036,
           "year": 2022
+        },
+        {
+          "genres": [
+            "Animazione",
+            "Mistero",
+            "Dramma"
+          ],
+          "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
+          "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
+          "runtime": 0,
+          "title": "Il monologo della Speziale",
+          "tmdb_id": 220542,
+          "type": "tv",
+          "vote": 8.7,
+          "vote_count": 741,
+          "year": 2023
         },
         {
           "genres": [
