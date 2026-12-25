@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:52:03+00:00",
+  "generated_at": "2026-12-25T17:38:50+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -683,7 +683,7 @@
         "tmdb_id": 121,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 25291,
+        "vote_count": 25293,
         "year": 2002
       },
       {
@@ -949,7 +949,7 @@
         "tmdb_id": 121,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 25291,
+        "vote_count": 25293,
         "year": 2002
       },
       {
@@ -1408,7 +1408,7 @@
         "tmdb_id": 637,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 14541,
+        "vote_count": 14542,
         "year": 1997
       },
       {
@@ -1871,7 +1871,7 @@
         "tmdb_id": 539,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11585,
+        "vote_count": 11586,
         "year": 1960
       }
     ],
@@ -2058,7 +2058,7 @@
         "tmdb_id": 121,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 25291,
+        "vote_count": 25293,
         "year": 2002
       },
       {
@@ -2689,7 +2689,7 @@
         "tmdb_id": 60574,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 11650,
+        "vote_count": 11651,
         "year": 2013
       },
       {
@@ -2815,7 +2815,7 @@
         "tmdb_id": 60574,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 11650,
+        "vote_count": 11651,
         "year": 2013
       },
       {
@@ -3350,7 +3350,7 @@
         "tmdb_id": 60574,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 11650,
+        "vote_count": 11651,
         "year": 2013
       },
       {
@@ -3640,22 +3640,6 @@
       {
         "genres": [
           "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 741,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Animazione",
           "Dramma",
           "Commedia"
         ],
@@ -3668,6 +3652,23 @@
         "vote": 7.9,
         "vote_count": 1605,
         "year": 2003
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia",
+          "Fantascienza"
+        ],
+        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
+        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
+        "runtime": 102,
+        "title": "Il mio amico Robot",
+        "tmdb_id": 838240,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 887,
+        "year": 2023
       }
     ],
     "movie:378064": [
@@ -3774,22 +3775,6 @@
       {
         "genres": [
           "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 741,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Animazione",
           "Dramma",
           "Commedia"
         ],
@@ -3802,6 +3787,23 @@
         "vote": 7.9,
         "vote_count": 1605,
         "year": 2003
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Dramma",
+          "Commedia",
+          "Fantascienza"
+        ],
+        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
+        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
+        "runtime": 102,
+        "title": "Il mio amico Robot",
+        "tmdb_id": 838240,
+        "type": "movie",
+        "vote": 8.0,
+        "vote_count": 887,
+        "year": 2023
       }
     ],
     "movie:424": [
@@ -4323,7 +4325,7 @@
         "tmdb_id": 637,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 14541,
+        "vote_count": 14542,
         "year": 1997
       }
     ],
@@ -4341,7 +4343,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4454,
+        "vote_count": 4455,
         "year": 1999
       },
       {
@@ -4387,7 +4389,7 @@
         "tmdb_id": 60574,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 11650,
+        "vote_count": 11651,
         "year": 2013
       },
       {
@@ -4700,7 +4702,7 @@
         "tmdb_id": 60574,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 11650,
+        "vote_count": 11651,
         "year": 2013
       },
       {
@@ -5310,7 +5312,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 6028,
+        "vote_count": 6030,
         "year": 2020
       },
       {
@@ -5667,7 +5669,7 @@
         "tmdb_id": 60574,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 11650,
+        "vote_count": 11651,
         "year": 2013
       },
       {
@@ -6123,22 +6125,6 @@
       },
       {
         "genres": [
-          "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 741,
-        "year": 2023
-      },
-      {
-        "genres": [
           "Crime",
           "Dramma",
           "Commedia"
@@ -6152,6 +6138,23 @@
         "vote": 8.3,
         "vote_count": 3036,
         "year": 2022
+      },
+      {
+        "genres": [
+          "Famiglia",
+          "Animazione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "L'epica avventura segue il viaggio di un robot - l'unità ROZZUM 7134, abbreviato Roz - che dopo un naufragio si ritrova su un'isola disabitata dove dovrà imparare ad adattarsi all’ostile ambiente circostante, costruendo gradualmente relazioni con gli altri animali dell’isola e ad",
+        "poster": "https://image.tmdb.org/t/p/w342/rTLuc7yMbrkl1V9uocfoRcjJqdm.jpg",
+        "runtime": 102,
+        "title": "Il robot selvaggio",
+        "tmdb_id": 1184918,
+        "type": "movie",
+        "vote": 8.3,
+        "vote_count": 7000,
+        "year": 2024
       }
     ],
     "movie:866398": [
@@ -6690,22 +6693,6 @@
     "tv:100088": [
       {
         "genres": [
-          "Animazione",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-        "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-        "runtime": 0,
-        "title": "Il monologo della Speziale",
-        "tmdb_id": 220542,
-        "type": "tv",
-        "vote": 8.7,
-        "vote_count": 741,
-        "year": 2023
-      },
-      {
-        "genres": [
           "Crime",
           "Storia",
           "Dramma"
@@ -6817,6 +6804,22 @@
         "type": "tv",
         "vote": 7.6,
         "vote_count": 1712,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Sci-Fi & Fantasy",
+          "Dramma",
+          "Action & Adventure"
+        ],
+        "overview": "Sopravvissuta all'attacco di Godzilla a San Francisco, Cate è ancora una volta scossa da un segreto sconvolgente. Tra terrificanti minacce intraprende un'avventura in giro per il mondo che le farà conoscere la verità sulla sua famiglia e sulla misteriosa organizzazione nota come ",
+        "poster": "https://image.tmdb.org/t/p/w342/jxreNunNZ1HJLFO24hQ5t4O942w.jpg",
+        "runtime": 0,
+        "title": "Monarch: Legacy of Monsters",
+        "tmdb_id": 202411,
+        "type": "tv",
+        "vote": 7.7,
+        "vote_count": 1460,
         "year": 2023
       }
     ],
@@ -6986,7 +6989,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -7135,7 +7138,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -7335,7 +7338,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -7351,7 +7354,7 @@
         "tmdb_id": 66732,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 22367,
+        "vote_count": 22368,
         "year": 2016
       }
     ],
@@ -7434,7 +7437,7 @@
         "tmdb_id": 1403,
         "type": "tv",
         "vote": 7.5,
-        "vote_count": 3996,
+        "vote_count": 3997,
         "year": 2013
       },
       {
@@ -7602,7 +7605,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -7750,141 +7753,6 @@
         "year": 2022
       }
     ],
-    "tv:220542": [
-      {
-        "genres": [
-          "Action & Adventure",
-          "Animazione",
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Bruce Wayne, alias Batman, è impegnato nella crociata contro il crimine che invade le strade della sua città: Gotham City. Nonostante salvi numerosi civili e aiuti spesso la polizia tutti quanti dubitano di lui e hanno paura di incontrarlo. Ad aiutare Batman ci saranno però il su",
-        "poster": "https://image.tmdb.org/t/p/w342/159cvXOaHeZ7FFlk6t4hgjFkx4x.jpg",
-        "runtime": 0,
-        "title": "Batman: The Animated Series",
-        "tmdb_id": 2098,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 1964,
-        "year": 1992
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Commedia",
-          "Fantascienza"
-        ],
-        "overview": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati. Durante una serata malinconica, consulta dei modelli di robot da acquistare e ne ordina uno per corrispondenza. Quando Robot gli viene recapitato a domi",
-        "poster": "https://image.tmdb.org/t/p/w342/mrzBhga3f8jXahwLYyiflmqAhOS.jpg",
-        "runtime": 102,
-        "title": "Il mio amico Robot",
-        "tmdb_id": 838240,
-        "type": "movie",
-        "vote": 8.0,
-        "vote_count": 887,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Dexter Morgan si risveglia dal coma e scopre che Harrison se n'è andato senza lasciare traccia. Rendendosi conto del peso di ciò che ha fatto passare a suo figlio, Dexter parte per New York City, determinato a trovarlo e sistemare le cose. Ma la chiusura dei conti non sarà facile",
-        "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-        "runtime": 0,
-        "title": "Dexter: Resurrection",
-        "tmdb_id": 259909,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 847,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Azione",
-          "Fantasy",
-          "Dramma",
-          "Horror"
-        ],
-        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
-        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
-        "runtime": 0,
-        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
-        "tmdb_id": 1311031,
-        "type": "movie",
-        "vote": 8.8,
-        "vote_count": 2449,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Action & Adventure",
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Uniti da una telefonata a mezzanotte, un agente dell'FBI e un'esperta di sicurezza informatica devono dipanare una rete sempre più fitta di complotti politici.",
-        "poster": "https://image.tmdb.org/t/p/w342/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
-        "runtime": 0,
-        "title": "The Night Agent",
-        "tmdb_id": 129552,
-        "type": "tv",
-        "vote": 7.7,
-        "vote_count": 1351,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Action & Adventure",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Sconfitto il Re Demone dopo un'impresa durata dieci anni, la maga elfica Frieren e la sua compagnia di eroi si sciolgono per tornare alla vita di tutti i giorni. Dotata di una longevità straordinaria, Frieren vede gli anni scorrere in un soffio finché la morte del compagno Himmel",
-        "poster": "https://image.tmdb.org/t/p/w342/8R68IpqR97EOxlKb6KgLsBAudsy.jpg",
-        "runtime": 0,
-        "title": "Frieren - Oltre la Fine del Viaggio",
-        "tmdb_id": 209867,
-        "type": "tv",
-        "vote": 8.8,
-        "vote_count": 1065,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Mistero"
-        ],
-        "overview": "Questa arguta spy story segue le vicende di una disfunzionale squadra di agenti dell'MI5 e del loro odioso capo, il famigerato Jackson Lamb, mentre navigano tra le luci e le ombre del mondo dello spionaggio per difendere l'Inghilterra da forze sinistre.",
-        "poster": "https://image.tmdb.org/t/p/w342/9VCkgs1zefGI2qjJzr1gSwAmzmf.jpg",
-        "runtime": 0,
-        "title": "Slow Horses",
-        "tmdb_id": 95480,
-        "type": "tv",
-        "vote": 8.1,
-        "vote_count": 1210,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Mark guida un team di impiegati la cui memoria è stata chirurgicamente scissa per dividere i ricordi della vita lavorativa da quelli della vita privata. Quando un misterioso collega compare fuori dalla Lumon Corporation, inizia un viaggio alla scoperta della verità riguardo al lo",
-        "poster": "https://image.tmdb.org/t/p/w342/jnwqpZpmwvEo0CFLjDwfnnAf4ow.jpg",
-        "runtime": 0,
-        "title": "Scissione",
-        "tmdb_id": 95396,
-        "type": "tv",
-        "vote": 8.4,
-        "vote_count": 3234,
-        "year": 2022
-      }
-    ],
     "tv:259909": [
       {
         "genres": [
@@ -7964,7 +7832,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8105,
+        "vote_count": 8108,
         "year": 2017
       },
       {
@@ -8012,7 +7880,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4454,
+        "vote_count": 4455,
         "year": 1999
       }
     ],
@@ -8046,7 +7914,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -8193,7 +8061,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -8465,7 +8333,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -8665,7 +8533,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -8714,7 +8582,7 @@
         "tmdb_id": 60574,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 11650,
+        "vote_count": 11651,
         "year": 2013
       },
       {
@@ -8729,7 +8597,7 @@
         "tmdb_id": 62560,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 5802,
+        "vote_count": 5804,
         "year": 2015
       },
       {
@@ -8761,7 +8629,7 @@
         "tmdb_id": 60797,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 4225,
+        "vote_count": 4226,
         "year": 2014
       },
       {
@@ -8777,7 +8645,7 @@
         "tmdb_id": 60708,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 3887,
+        "vote_count": 3888,
         "year": 2014
       },
       {
@@ -8859,7 +8727,7 @@
         "tmdb_id": 60797,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 4225,
+        "vote_count": 4226,
         "year": 2014
       },
       {
@@ -8875,7 +8743,7 @@
         "tmdb_id": 60708,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 3887,
+        "vote_count": 3888,
         "year": 2014
       },
       {
@@ -9098,7 +8966,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8105,
+        "vote_count": 8108,
         "year": 2017
       },
       {
@@ -9114,7 +8982,7 @@
         "tmdb_id": 60708,
         "type": "tv",
         "vote": 7.6,
-        "vote_count": 3887,
+        "vote_count": 3888,
         "year": 2014
       },
       {
@@ -9164,7 +9032,7 @@
         "tmdb_id": 66732,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 22367,
+        "vote_count": 22368,
         "year": 2016
       },
       {
@@ -9278,7 +9146,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -9444,7 +9312,7 @@
         "tmdb_id": 76479,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13828,
+        "vote_count": 13831,
         "year": 2019
       },
       {
@@ -9496,7 +9364,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8105,
+        "vote_count": 8108,
         "year": 2017
       },
       {
@@ -9608,7 +9476,7 @@
         "tmdb_id": 2734,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4454,
+        "vote_count": 4455,
         "year": 1999
       }
     ],
@@ -9769,7 +9637,7 @@
         "tmdb_id": 1399,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 28421,
+        "vote_count": 28422,
         "year": 2011
       },
       {
@@ -9918,7 +9786,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -9933,7 +9801,7 @@
         "tmdb_id": 82856,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 11492,
+        "vote_count": 11493,
         "year": 2019
       },
       {
@@ -9998,7 +9866,7 @@
         "tmdb_id": 66732,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 22367,
+        "vote_count": 22368,
         "year": 2016
       }
     ],
@@ -10282,7 +10150,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6426,
+        "vote_count": 6427,
         "year": 2021
       },
       {
@@ -10524,22 +10392,6 @@
         },
         {
           "genres": [
-            "Animazione",
-            "Action & Adventure",
-            "Sci-Fi & Fantasy"
-          ],
-          "overview": "In seguito alla comparsa dei misteriosi \"Gate\", portali popolati da mostri che minacciano l'umanità, speciali combattenti noti come Hunter affrontano le creature. Il giovane Sung Jinwoo, considerato il più debole tra gli Hunter di grado E, rischia la vita quotidiana per pagare le",
-          "poster": "https://image.tmdb.org/t/p/w342/eCD7WS9h4lCT8N4Xavc9u8R1IGk.jpg",
-          "runtime": 0,
-          "title": "Solo Leveling",
-          "tmdb_id": 127532,
-          "type": "tv",
-          "vote": 8.7,
-          "vote_count": 2137,
-          "year": 2024
-        },
-        {
-          "genres": [
             "Fantascienza",
             "Avventura",
             "Commedia"
@@ -10553,6 +10405,22 @@
           "vote": 8.6,
           "vote_count": 9434,
           "year": 2026
+        },
+        {
+          "genres": [
+            "Animazione",
+            "Action & Adventure",
+            "Sci-Fi & Fantasy"
+          ],
+          "overview": "In seguito alla comparsa dei misteriosi \"Gate\", portali popolati da mostri che minacciano l'umanità, speciali combattenti noti come Hunter affrontano le creature. Il giovane Sung Jinwoo, considerato il più debole tra gli Hunter di grado E, rischia la vita quotidiana per pagare le",
+          "poster": "https://image.tmdb.org/t/p/w342/eCD7WS9h4lCT8N4Xavc9u8R1IGk.jpg",
+          "runtime": 0,
+          "title": "Solo Leveling",
+          "tmdb_id": 127532,
+          "type": "tv",
+          "vote": 8.7,
+          "vote_count": 2137,
+          "year": 2024
         },
         {
           "genres": [
@@ -10784,7 +10652,7 @@
           "tmdb_id": 1399,
           "type": "tv",
           "vote": 8.5,
-          "vote_count": 28421,
+          "vote_count": 28422,
           "year": 2011
         },
         {
@@ -10815,7 +10683,7 @@
           "tmdb_id": 94605,
           "type": "tv",
           "vote": 8.7,
-          "vote_count": 6426,
+          "vote_count": 6427,
           "year": 2021
         },
         {
@@ -10830,7 +10698,7 @@
           "tmdb_id": 60574,
           "type": "tv",
           "vote": 8.5,
-          "vote_count": 11650,
+          "vote_count": 11651,
           "year": 2013
         },
         {
@@ -10845,7 +10713,7 @@
           "tmdb_id": 63174,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 15854,
+          "vote_count": 15855,
           "year": 2016
         },
         {
@@ -10874,7 +10742,7 @@
           "tmdb_id": 76479,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 13828,
+          "vote_count": 13831,
           "year": 2019
         },
         {
@@ -10955,7 +10823,7 @@
           "tmdb_id": 66732,
           "type": "tv",
           "vote": 8.5,
-          "vote_count": 22367,
+          "vote_count": 22368,
           "year": 2016
         }
       ],
@@ -11338,7 +11206,7 @@
           "tmdb_id": 121,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 25291,
+          "vote_count": 25293,
           "year": 2002
         },
         {
@@ -11384,7 +11252,7 @@
           "tmdb_id": 637,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 14541,
+          "vote_count": 14542,
           "year": 1997
         }
       ],
@@ -11485,7 +11353,7 @@
           "tmdb_id": 510,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 12119,
+          "vote_count": 12120,
           "year": 1975
         },
         {
@@ -11651,22 +11519,6 @@
           "vote": 8.3,
           "vote_count": 3036,
           "year": 2022
-        },
-        {
-          "genres": [
-            "Animazione",
-            "Mistero",
-            "Dramma"
-          ],
-          "overview": "Rapita dal quartiere a luci rosse, la giovane Maomao viene venduta come inserviente al Palazzo Imperiale. Figlia di un esperto farmacista, la ragazza possiede uno sconfinato talento medico e un'ossessione per i veleni che catturano subito l'attenzione dell'affascinante eunuco Jin",
-          "poster": "https://image.tmdb.org/t/p/w342/xwmAzaKHI8jxikuCGCja8gNIqpz.jpg",
-          "runtime": 0,
-          "title": "Il monologo della Speziale",
-          "tmdb_id": 220542,
-          "type": "tv",
-          "vote": 8.7,
-          "vote_count": 741,
-          "year": 2023
         },
         {
           "genres": [
