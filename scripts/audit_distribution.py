@@ -41,6 +41,7 @@ SIGNATURES = {
 STATIC_FILES = {
     ".nojekyll", "index.html", "discover.html", "watch.html", "favorites.html",
     "person.html", "director.html", "awards.html", "informazioni.html",
+    "tv/index.html",  # Temporary owner-authorized install guide only
     "bobo-ui.css", "bobo-ui.js", "bobo-retro.css", "bobo-polish.css",
     "bobo-friends.js", "bobo-library.js", "bobo-cloud.css", "bobo-cloud.js",
     "bobo-enhance.js", "bobo-discover.css", "bobo-discover.js",
