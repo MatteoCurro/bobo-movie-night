@@ -419,10 +419,10 @@
     },
     {
       "ids": [
-        "movie:315162",
-        "movie:361743",
-        "movie:687163",
         "movie:693134",
+        "movie:361743",
+        "movie:315162",
+        "movie:687163",
         "movie:872585",
         "movie:980431",
         "tv:99966",
@@ -466,12 +466,12 @@
         "tv:60863",
         "tv:57706",
         "movie:4935",
-        "tv:65930",
+        "tv:13916",
         "movie:389",
-        "movie:324857",
         "tv:246",
-        "movie:429",
+        "movie:324857",
         "tv:1408",
+        "movie:429",
         "movie:539",
         "movie:603",
         "movie:299536",
@@ -479,12 +479,12 @@
         "movie:77338",
         "movie:423",
         "tv:1668",
+        "movie:207",
         "movie:598",
         "movie:8587",
-        "movie:207",
         "movie:98",
-        "movie:68718",
         "movie:16869",
+        "movie:68718",
         "movie:11",
         "movie:11324",
         "movie:694",
@@ -495,7 +495,8 @@
         "movie:1368337",
         "tv:259909",
         "movie:1765072",
-        "movie:791523"
+        "movie:791523",
+        "movie:891621"
       ],
       "week": "2026-W53"
     }
@@ -2099,7 +2100,7 @@
         "new"
       ],
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-31",
       "sources": [
         "tmdb-trending",
         "bobo-editorial",
@@ -2416,7 +2417,7 @@
         "anime"
       ],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "sources": [
         "bobo-editorial",
         "tmdb-vote-count"
