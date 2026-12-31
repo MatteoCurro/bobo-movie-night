@@ -311,13 +311,9 @@ jobs:
           test -s _site/person.html && test -s _site/bobo-cinema.js && test -s _site/bobo-cinema.css
           test -s _site/bobo-players.js && test -s _site/data/player-sources.json
           cp favorites.html bobo-favorites.js bobo-favorites.css _site/
-          # Temporary owner-authorized TV install guide; rollback is scheduled.
-          if [ -f tv/index.html ] && [ "$(date -u +%s)" -lt 1798705800 ]; then
-            mkdir -p _site/tv
-            cp tv/index.html _site/tv/index.html
-          else
-            test ! -e _site/tv/index.html
-          fi
+          # Public TV download is deliberately withheld until access control exists.
+          # Do not publish the old installation page or an APK download link.
+          test ! -e _site/tv/index.html
           touch _site/.nojekyll
 
       - name: Audit tracked files and public release
