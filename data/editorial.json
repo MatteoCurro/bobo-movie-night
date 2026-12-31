@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:45:23+00:00",
+  "generated_at": "2026-12-31T08:30:54+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -4243,18 +4243,17 @@
       },
       {
         "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
+          "Azione",
+          "Dramma"
         ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4594,
+        "overview": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene ric",
+        "poster": "https://image.tmdb.org/t/p/w342/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
+        "runtime": 131,
+        "title": "Top Gun: Maverick",
+        "tmdb_id": 361743,
+        "type": "movie",
+        "vote": 8.1,
+        "vote_count": 12150,
         "year": 2022
       }
     ],
@@ -6520,138 +6519,6 @@
         "vote": 8.7,
         "vote_count": 11726,
         "year": 2013
-      }
-    ],
-    "tv:124364": [
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Wanda Maximoff e Visione, due esseri dotati di superpoteri che conducono una tranquilla vita di periferia, iniziano a sospettare che niente sia come sembra.",
-        "poster": "https://image.tmdb.org/t/p/w342/ijWWwINc8h71NQ8j1LTJMFSj5wr.jpg",
-        "runtime": 0,
-        "title": "WandaVision",
-        "tmdb_id": 85271,
-        "type": "tv",
-        "vote": 8.2,
-        "vote_count": 13162,
-        "year": 2021
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Mark guida un team di impiegati la cui memoria è stata chirurgicamente scissa per dividere i ricordi della vita lavorativa da quelli della vita privata. Quando un misterioso collega compare fuori dalla Lumon Corporation, inizia un viaggio alla scoperta della verità riguardo al lo",
-        "poster": "https://image.tmdb.org/t/p/w342/jnwqpZpmwvEo0CFLjDwfnnAf4ow.jpg",
-        "runtime": 0,
-        "title": "Scissione",
-        "tmdb_id": 95396,
-        "type": "tv",
-        "vote": 8.4,
-        "vote_count": 3257,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Alcuni eventi misteriosi modificano la rotta di una nave di migranti diretta a New York nel 1899, portando i passeggeri perplessi di fronte a un enigma spiazzante.",
-        "poster": "https://image.tmdb.org/t/p/w342/ryTInWwfswcSvD3COT8qYGp4KNa.jpg",
-        "runtime": 0,
-        "title": "1899",
-        "tmdb_id": 90669,
-        "type": "tv",
-        "vote": 7.4,
-        "vote_count": 1674,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Sci-Fi & Fantasy",
-          "Action & Adventure",
-          "Mistero"
-        ],
-        "overview": "Una potente maga nel corpo di una donna cieca incontra un uomo di una famiglia prestigiosa, che vuole il suo aiuto per cambiare il suo destino.",
-        "poster": "https://image.tmdb.org/t/p/w342/pGs6UA4rPUZEokDyTwAGdRvwrAD.jpg",
-        "runtime": 0,
-        "title": "Alchemy of Souls",
-        "tmdb_id": 135157,
-        "type": "tv",
-        "vote": 8.6,
-        "vote_count": 837,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "Strani incubi si susseguono negli otto spaventosi racconti di questa collezione horror dalle immagini mozzafiato curata da Guillermo del Toro.",
-        "poster": "https://image.tmdb.org/t/p/w342/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
-        "runtime": 0,
-        "title": "Guillermo del Toro's Cabinet of Curiosities",
-        "tmdb_id": 83659,
-        "type": "tv",
-        "vote": 7.4,
-        "vote_count": 1126,
-        "year": 2022
-      },
-      {
-        "genres": [
-          "Dramma",
-          "Mistero",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "La serie presenta diverse storie horror auto conclusive ambientate nell'universo di American Horror Story.",
-        "poster": "https://image.tmdb.org/t/p/w342/8b9FGJ9WhpkeGFOHYgKjPT5AXS6.jpg",
-        "runtime": 0,
-        "title": "American Horror Stories",
-        "tmdb_id": 113036,
-        "type": "tv",
-        "vote": 7.7,
-        "vote_count": 1018,
-        "year": 2021
-      },
-      {
-        "genres": [
-          "Crime",
-          "Dramma",
-          "Sci-Fi & Fantasy",
-          "Mistero"
-        ],
-        "overview": "La scomparsa di un bambino dà il via a una frenetica ricerca di risposte e quattro famiglie finiscono per svelare un incredibile mistero che dura da tre generazioni.",
-        "poster": "https://image.tmdb.org/t/p/w342/dXmLXRtjCUfkocm9aWVyqGjFAF4.jpg",
-        "runtime": 0,
-        "title": "Dark",
-        "tmdb_id": 70523,
-        "type": "tv",
-        "vote": 8.4,
-        "vote_count": 8128,
-        "year": 2017
-      },
-      {
-        "genres": [
-          "Sci-Fi & Fantasy",
-          "Mistero",
-          "Dramma"
-        ],
-        "overview": "Attraverso continenti e decadi, cinque amici geniali fanno scoperte sconvolgenti mentre le leggi della scienza si sgretolano ed emerge una minaccia esistenziale.",
-        "poster": "https://image.tmdb.org/t/p/w342/4j7TQD4pKVooSASeD9B0GMl3ysM.jpg",
-        "runtime": 0,
-        "title": "Il problema dei 3 corpi",
-        "tmdb_id": 108545,
-        "type": "tv",
-        "vote": 7.5,
-        "vote_count": 1821,
-        "year": 2024
       }
     ],
     "tv:1408": [
@@ -8935,22 +8802,6 @@
       },
       {
         "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4594,
-        "year": 2022
-      },
-      {
-        "genres": [
           "Crime",
           "Dramma",
           "Mistero"
@@ -8964,6 +8815,22 @@
         "vote": 8.6,
         "vote_count": 868,
         "year": 2025
+      },
+      {
+        "genres": [
+          "Mistero",
+          "Sci-Fi & Fantasy",
+          "Dramma"
+        ],
+        "overview": "Mark Verheiden (Battlestar Galactica, Daredevil) e Gary Dauberman (It) sono gli sceneggiatori e showrunner di Swamp Thing, drama soprannaturale basato sul personaggio omonimo della DC Comics. La storia racconta della ricercatrice del CDC Abby Arcane (Crystal Reed, Teen Wolf), la ",
+        "poster": "https://image.tmdb.org/t/p/w342/dD3HcMczLC9wNvfNzx4pZVyl6q8.jpg",
+        "runtime": 0,
+        "title": "Swamp Thing",
+        "tmdb_id": 79240,
+        "type": "tv",
+        "vote": 7.4,
+        "vote_count": 1099,
+        "year": 2019
       }
     ],
     "tv:70785": [
@@ -9412,22 +9279,6 @@
       },
       {
         "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4594,
-        "year": 2022
-      },
-      {
-        "genres": [
           "Dramma",
           "Mistero",
           "Sci-Fi & Fantasy"
@@ -9488,25 +9339,25 @@
         "vote": 8.4,
         "vote_count": 7438,
         "year": 2022
+      },
+      {
+        "genres": [
+          "Sci-Fi & Fantasy",
+          "Dramma",
+          "Action & Adventure"
+        ],
+        "overview": "Dopo lunghi anni di prigionia il Re dei Sogni Morfeo intraprende un viaggio attraverso mondi diversi per ritrovare quanto gli è stato rubato e recuperare i suoi poteri.",
+        "poster": "https://image.tmdb.org/t/p/w342/q54qEgagGOYCq5D1903eBVMNkbo.jpg",
+        "runtime": 0,
+        "title": "The Sandman",
+        "tmdb_id": 90802,
+        "type": "tv",
+        "vote": 7.8,
+        "vote_count": 2860,
+        "year": 2022
       }
     ],
     "tv:85271": [
-      {
-        "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
-        ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4594,
-        "year": 2022
-      },
       {
         "genres": [
           "Dramma",
@@ -9570,6 +9421,22 @@
         "type": "tv",
         "vote": 8.6,
         "vote_count": 837,
+        "year": 2022
+      },
+      {
+        "genres": [
+          "Mistero",
+          "Dramma",
+          "Sci-Fi & Fantasy"
+        ],
+        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
+        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
+        "runtime": 0,
+        "title": "FROM",
+        "tmdb_id": 124364,
+        "type": "tv",
+        "vote": 8.5,
+        "vote_count": 4594,
         "year": 2022
       },
       {
@@ -9860,18 +9727,17 @@
       },
       {
         "genres": [
-          "Mistero",
-          "Dramma",
-          "Sci-Fi & Fantasy"
+          "Azione",
+          "Dramma"
         ],
-        "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-        "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-        "runtime": 0,
-        "title": "FROM",
-        "tmdb_id": 124364,
-        "type": "tv",
-        "vote": 8.5,
-        "vote_count": 4594,
+        "overview": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene ric",
+        "poster": "https://image.tmdb.org/t/p/w342/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
+        "runtime": 131,
+        "title": "Top Gun: Maverick",
+        "tmdb_id": 361743,
+        "type": "movie",
+        "vote": 8.1,
+        "vote_count": 12150,
         "year": 2022
       }
     ],
@@ -11472,22 +11338,6 @@
           "vote": 8.1,
           "vote_count": 7205,
           "year": 2026
-        },
-        {
-          "genres": [
-            "Mistero",
-            "Dramma",
-            "Sci-Fi & Fantasy"
-          ],
-          "overview": "In una città da incubo nel centro dell’America che intrappola tutti coloro che entrano, i residenti riluttanti combattono per rimanere in vita e cercano una via d’uscita. Ma sono afflitti dalle minacce della foresta circostante, comprese le terrificanti creature notturne.",
-          "poster": "https://image.tmdb.org/t/p/w342/oRTAA5VqHi2W2rfkiJ3fHiGfI9M.jpg",
-          "runtime": 0,
-          "title": "FROM",
-          "tmdb_id": 124364,
-          "type": "tv",
-          "vote": 8.5,
-          "vote_count": 4594,
-          "year": 2022
         },
         {
           "genres": [
