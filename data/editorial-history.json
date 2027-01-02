@@ -427,9 +427,8 @@
         "tv:276161",
         "movie:969681",
         "tv:247718",
-        "movie:1218925",
-        "movie:603692",
         "movie:906126",
+        "movie:1218925",
         "movie:1242898",
         "movie:950396",
         "movie:83533",
@@ -441,6 +440,7 @@
         "movie:378064",
         "movie:1054867",
         "movie:508965",
+        "movie:986056",
         "tv:95557",
         "tv:82856",
         "tv:19885",
@@ -2200,7 +2200,8 @@
     },
     "movie:906126": {
       "categories": [
-        "hidden"
+        "hidden",
+        "week"
       ],
       "first_seen": "2027-01-01",
       "last_seen": "2027-01-02",
@@ -2327,6 +2328,17 @@
         "week"
       ],
       "first_seen": "2026-11-30",
+      "last_seen": "2027-01-02",
+      "sources": [
+        "bobo-editorial",
+        "tmdb-vote-count"
+      ]
+    },
+    "movie:986056": {
+      "categories": [
+        "hidden"
+      ],
+      "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
       "sources": [
         "bobo-editorial",

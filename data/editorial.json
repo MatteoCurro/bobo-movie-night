@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:42:48+00:00",
+  "generated_at": "2027-01-02T13:47:21+00:00",
   "method": "TMDB, selezione automatica con campione minimo e punteggio bayesiano; non recensioni indipendenti.",
   "region": "IT",
   "related": {
@@ -17,7 +17,7 @@
         "tmdb_id": 950396,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 4568,
+        "vote_count": 4570,
         "year": 2025
       },
       {
@@ -32,7 +32,7 @@
         "tmdb_id": 974576,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 3886,
+        "vote_count": 3887,
         "year": 2024
       },
       {
@@ -48,7 +48,7 @@
         "tmdb_id": 1064213,
         "type": "movie",
         "vote": 7.1,
-        "vote_count": 3832,
+        "vote_count": 3834,
         "year": 2024
       },
       {
@@ -80,7 +80,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13378,
+        "vote_count": 13380,
         "year": 2016
       },
       {
@@ -96,7 +96,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25523,
+        "vote_count": 25526,
         "year": 2009
       },
       {
@@ -112,7 +112,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 27178,
+        "vote_count": 27183,
         "year": 2010
       },
       {
@@ -147,24 +147,8 @@
         "tmdb_id": 680,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31738,
+        "vote_count": 31742,
         "year": 1994
-      },
-      {
-        "genres": [
-          "Azione",
-          "Thriller",
-          "Crime"
-        ],
-        "overview": "John Wick trova una via per sconfiggere la Gran Tavola. Ma prima di guadagnare la libertà, Wick deve affrontare un nuovo nemico che ha potenti alleanze in tutto il mondo e ha mezzi tali da tramutare vecchi amici in nuovi nemici.",
-        "poster": "https://image.tmdb.org/t/p/w342/uD6w5fB04cgYye6G8qJ7gPtDZFb.jpg",
-        "runtime": 169,
-        "title": "John Wick 4",
-        "tmdb_id": 603692,
-        "type": "movie",
-        "vote": 7.7,
-        "vote_count": 8731,
-        "year": 2023
       },
       {
         "genres": [
@@ -251,6 +235,22 @@
       {
         "genres": [
           "Azione",
+          "Thriller",
+          "Crime"
+        ],
+        "overview": "John Wick trova una via per sconfiggere la Gran Tavola. Ma prima di guadagnare la libertà, Wick deve affrontare un nuovo nemico che ha potenti alleanze in tutto il mondo e ha mezzi tali da tramutare vecchi amici in nuovi nemici.",
+        "poster": "https://image.tmdb.org/t/p/w342/uD6w5fB04cgYye6G8qJ7gPtDZFb.jpg",
+        "runtime": 169,
+        "title": "John Wick 4",
+        "tmdb_id": 603692,
+        "type": "movie",
+        "vote": 7.7,
+        "vote_count": 8731,
+        "year": 2023
+      },
+      {
+        "genres": [
+          "Azione",
           "Crime",
           "Thriller"
         ],
@@ -288,6 +288,21 @@
           "Horror",
           "Fantasy"
         ],
+        "overview": "Una racconto gotico sull'ossessione tra una giovane donna tormentata e il terrificante vampiro che si è infatuato di lei, provocando un indicibile orrore.",
+        "poster": "https://image.tmdb.org/t/p/w342/1SftujfE9iqZpGJfnREO4IBeeqV.jpg",
+        "runtime": 132,
+        "title": "Nosferatu",
+        "tmdb_id": 426063,
+        "type": "movie",
+        "vote": 6.8,
+        "vote_count": 4343,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Horror",
+          "Fantasy"
+        ],
         "overview": "Un losco commerciante di terreni, invia in Transilvania un suo agente immobiliare, il giovane Hutter, per trattare con il misterioso conte Orlok. Giunto nei Carpazi, Hutter alloggerà in una locanda, gli vengono preannunciati tristi presagi su ciò che lo attende...",
         "poster": "https://image.tmdb.org/t/p/w342/zx24O7VAs6NbJhiIrUhWysAiHS0.jpg",
         "runtime": 94,
@@ -311,7 +326,7 @@
         "tmdb_id": 497,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 20426,
+        "vote_count": 20428,
         "year": 1999
       },
       {
@@ -327,7 +342,7 @@
         "tmdb_id": 346364,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 21084,
+        "vote_count": 21086,
         "year": 2017
       },
       {
@@ -377,23 +392,6 @@
         "vote": 7.0,
         "vote_count": 2219,
         "year": 2007
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Dramma",
-          "Fantasy",
-          "Romance"
-        ],
-        "overview": "Mentre il mondo si risolleva dalla guerra e i progressi tecnologici cambiano la sua vita, Violet spera ancora di rivedere il suo ufficiale superiore da tempo scomparso.",
-        "poster": "https://image.tmdb.org/t/p/w342/gU4lIQHc3D53Ov9BNU0Je0ivF8R.jpg",
-        "runtime": 0,
-        "title": "Violet Evergarden - Il film",
-        "tmdb_id": 533514,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 573,
-        "year": 2020
       }
     ],
     "movie:10681": [
@@ -411,7 +409,7 @@
         "tmdb_id": 1184918,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7035,
+        "vote_count": 7036,
         "year": 2024
       },
       {
@@ -460,7 +458,7 @@
         "tmdb_id": 2062,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 19469,
+        "vote_count": 19472,
         "year": 2007
       },
       {
@@ -477,7 +475,7 @@
         "tmdb_id": 14160,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 22678,
+        "vote_count": 22681,
         "year": 2009
       },
       {
@@ -512,7 +510,7 @@
         "tmdb_id": 8587,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 20658,
+        "vote_count": 20660,
         "year": 1994
       },
       {
@@ -577,7 +575,7 @@
         "tmdb_id": 1078605,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 4568,
+        "vote_count": 4571,
         "year": 2025
       },
       {
@@ -623,7 +621,7 @@
         "tmdb_id": 933260,
         "type": "movie",
         "vote": 7.1,
-        "vote_count": 7024,
+        "vote_count": 7026,
         "year": 2024
       },
       {
@@ -654,7 +652,7 @@
         "tmdb_id": 419430,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 19928,
+        "vote_count": 19930,
         "year": 2017
       }
     ],
@@ -674,7 +672,7 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
+        "vote_count": 4136,
         "year": 2026
       },
       {
@@ -691,7 +689,7 @@
         "tmdb_id": 1022789,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 7336,
+        "vote_count": 7338,
         "year": 2024
       },
       {
@@ -746,7 +744,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11478,
+        "vote_count": 11479,
         "year": 2023
       },
       {
@@ -799,11 +797,27 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 21101,
+        "vote_count": 21103,
         "year": 1995
       }
     ],
     "movie:11": [
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
+      },
       {
         "genres": [
           "Fantascienza",
@@ -817,7 +831,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8075,
+        "vote_count": 8092,
         "year": 2026
       },
       {
@@ -834,7 +848,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18560,
+        "vote_count": 18562,
         "year": 2018
       },
       {
@@ -850,7 +864,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33854,
+        "vote_count": 33862,
         "year": 2018
       },
       {
@@ -866,7 +880,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40941,
+        "vote_count": 40951,
         "year": 2012
       },
       {
@@ -882,7 +896,7 @@
         "tmdb_id": 1242898,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 4072,
+        "vote_count": 4073,
         "year": 2025
       },
       {
@@ -898,7 +912,7 @@
         "tmdb_id": 1891,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 19403,
+        "vote_count": 19406,
         "year": 1980
       },
       {
@@ -914,24 +928,8 @@
         "tmdb_id": 99861,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 25681,
+        "vote_count": 25685,
         "year": 2015
-      },
-      {
-        "genres": [
-          "Azione",
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
-        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
-        "runtime": 126,
-        "title": "Thunderbolts*",
-        "tmdb_id": 986056,
-        "type": "movie",
-        "vote": 7.3,
-        "vote_count": 4644,
-        "year": 2025
       }
     ],
     "movie:11324": [
@@ -948,7 +946,7 @@
         "tmdb_id": 567,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7619,
+        "vote_count": 7620,
         "year": 1954
       },
       {
@@ -964,7 +962,7 @@
         "tmdb_id": 210577,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20947,
+        "vote_count": 20949,
         "year": 2014
       },
       {
@@ -997,7 +995,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 7020,
+        "vote_count": 7021,
         "year": 2010
       },
       {
@@ -1013,7 +1011,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25523,
+        "vote_count": 25526,
         "year": 2009
       },
       {
@@ -1029,7 +1027,7 @@
         "tmdb_id": 42009,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 6868,
+        "vote_count": 6869,
         "year": 2011
       },
       {
@@ -1097,7 +1095,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1559,
+        "vote_count": 1561,
         "year": 2026
       },
       {
@@ -1148,7 +1146,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 6529,
+        "vote_count": 6548,
         "year": 2026
       },
       {
@@ -1166,7 +1164,7 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
+        "vote_count": 4136,
         "year": 2026
       },
       {
@@ -1199,7 +1197,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2376,
+        "vote_count": 2377,
         "year": 2026
       }
     ],
@@ -1219,7 +1217,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11478,
+        "vote_count": 11479,
         "year": 2023
       },
       {
@@ -1237,7 +1235,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19864,
+        "vote_count": 19866,
         "year": 2001
       },
       {
@@ -1273,7 +1271,7 @@
         "tmdb_id": 1084242,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 3851,
+        "vote_count": 3853,
         "year": 2025
       },
       {
@@ -1290,7 +1288,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2376,
+        "vote_count": 2377,
         "year": 2026
       },
       {
@@ -1307,7 +1305,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19528,
+        "vote_count": 19532,
         "year": 2001
       },
       {
@@ -1324,7 +1322,7 @@
         "tmdb_id": 1022789,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 7336,
+        "vote_count": 7338,
         "year": 2024
       },
       {
@@ -1349,22 +1347,6 @@
     "movie:1242898": [
       {
         "genres": [
-          "Fantascienza",
-          "Azione",
-          "Avventura"
-        ],
-        "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato",
-        "poster": "https://image.tmdb.org/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-        "runtime": 144,
-        "title": "Spider-Man: Brand New Day",
-        "tmdb_id": 969681,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 8075,
-        "year": 2026
-      },
-      {
-        "genres": [
           "Azione",
           "Fantascienza",
           "Avventura"
@@ -1376,8 +1358,24 @@
         "tmdb_id": 986056,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4644,
+        "vote_count": 4648,
         "year": 2025
+      },
+      {
+        "genres": [
+          "Fantascienza",
+          "Azione",
+          "Avventura"
+        ],
+        "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato",
+        "poster": "https://image.tmdb.org/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+        "runtime": 144,
+        "title": "Spider-Man: Brand New Day",
+        "tmdb_id": 969681,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 8092,
+        "year": 2026
       },
       {
         "genres": [
@@ -1392,7 +1390,7 @@
         "tmdb_id": 617126,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 4479,
+        "vote_count": 4483,
         "year": 2025
       },
       {
@@ -1408,7 +1406,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 6001,
+        "vote_count": 6002,
         "year": 2025
       },
       {
@@ -1424,7 +1422,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5080,
+        "vote_count": 5081,
         "year": 2024
       },
       {
@@ -1473,7 +1471,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18560,
+        "vote_count": 18562,
         "year": 2018
       }
     ],
@@ -1493,7 +1491,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19864,
+        "vote_count": 19866,
         "year": 2001
       },
       {
@@ -1511,7 +1509,7 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
+        "vote_count": 4136,
         "year": 2026
       },
       {
@@ -1547,7 +1545,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11478,
+        "vote_count": 11479,
         "year": 2023
       },
       {
@@ -1582,7 +1580,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2376,
+        "vote_count": 2377,
         "year": 2026
       },
       {
@@ -1599,7 +1597,7 @@
         "tmdb_id": 585,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 20762,
+        "vote_count": 20764,
         "year": 2001
       },
       {
@@ -1615,7 +1613,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11863,
+        "vote_count": 11865,
         "year": 2004
       }
     ],
@@ -1651,7 +1649,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1559,
+        "vote_count": 1561,
         "year": 2026
       },
       {
@@ -1702,7 +1700,7 @@
         "tmdb_id": 1062722,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4268,
+        "vote_count": 4270,
         "year": 2025
       },
       {
@@ -1718,7 +1716,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 6529,
+        "vote_count": 6548,
         "year": 2026
       },
       {
@@ -1736,7 +1734,7 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
+        "vote_count": 4136,
         "year": 2026
       },
       {
@@ -1770,7 +1768,7 @@
         "tmdb_id": 1233413,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 5884,
+        "vote_count": 5887,
         "year": 2025
       },
       {
@@ -1785,7 +1783,7 @@
         "tmdb_id": 694,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 19966,
+        "vote_count": 19968,
         "year": 1980
       },
       {
@@ -1816,7 +1814,7 @@
         "tmdb_id": 507089,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 5362,
+        "vote_count": 5363,
         "year": 2023
       },
       {
@@ -1896,7 +1894,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1559,
+        "vote_count": 1561,
         "year": 2026
       },
       {
@@ -1946,7 +1944,7 @@
         "tmdb_id": 49051,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 20592,
+        "vote_count": 20594,
         "year": 2012
       },
       {
@@ -1978,7 +1976,7 @@
         "tmdb_id": 297762,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 21557,
+        "vote_count": 21558,
         "year": 2017
       },
       {
@@ -1994,7 +1992,7 @@
         "tmdb_id": 284052,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 24488,
+        "vote_count": 24492,
         "year": 2016
       },
       {
@@ -2010,7 +2008,7 @@
         "tmdb_id": 22,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 23371,
+        "vote_count": 23374,
         "year": 2003
       }
     ],
@@ -2029,7 +2027,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18891,
+        "vote_count": 18894,
         "year": 2014
       },
       {
@@ -2045,7 +2043,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 27178,
+        "vote_count": 27183,
         "year": 2010
       },
       {
@@ -2061,7 +2059,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13319,
+        "vote_count": 13324,
         "year": 2023
       },
       {
@@ -2092,7 +2090,7 @@
         "tmdb_id": 1010581,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 4267,
+        "vote_count": 4266,
         "year": 2023
       },
       {
@@ -2107,7 +2105,7 @@
         "tmdb_id": 974576,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 3886,
+        "vote_count": 3887,
         "year": 2024
       },
       {
@@ -2123,7 +2121,7 @@
         "tmdb_id": 567,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 7619,
+        "vote_count": 7620,
         "year": 1954
       },
       {
@@ -2138,7 +2136,7 @@
         "tmdb_id": 550,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 33756,
+        "vote_count": 33760,
         "year": 1999
       }
     ],
@@ -2213,7 +2211,7 @@
         "tmdb_id": 1022256,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 658,
+        "vote_count": 659,
         "year": 2022
       },
       {
@@ -2261,7 +2259,7 @@
         "tmdb_id": 769,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 15288,
+        "vote_count": 15290,
         "year": 1990
       },
       {
@@ -2325,7 +2323,7 @@
         "tmdb_id": 890,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2250,
+        "vote_count": 2251,
         "year": 1995
       },
       {
@@ -2339,7 +2337,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 6071,
+        "vote_count": 6072,
         "year": 2020
       },
       {
@@ -2353,7 +2351,7 @@
         "tmdb_id": 85552,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 11230,
+        "vote_count": 11231,
         "year": 2019
       },
       {
@@ -2388,7 +2386,7 @@
         "tmdb_id": 70160,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 24439,
+        "vote_count": 24443,
         "year": 2012
       },
       {
@@ -2404,7 +2402,7 @@
         "tmdb_id": 68721,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 24434,
+        "vote_count": 24439,
         "year": 2013
       },
       {
@@ -2420,7 +2418,7 @@
         "tmdb_id": 1771,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 23782,
+        "vote_count": 23784,
         "year": 2011
       },
       {
@@ -2436,8 +2434,24 @@
         "tmdb_id": 101299,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 19425,
+        "vote_count": 19427,
         "year": 2013
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
       },
       {
         "genres": [
@@ -2452,7 +2466,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8075,
+        "vote_count": 8092,
         "year": 2026
       },
       {
@@ -2469,7 +2483,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18560,
+        "vote_count": 18562,
         "year": 2018
       },
       {
@@ -2485,24 +2499,8 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33854,
+        "vote_count": 33862,
         "year": 2018
-      },
-      {
-        "genres": [
-          "Azione",
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "Nel futuro, su un pianeta remoto, un giovane Predatore, emarginato dal suo clan, trova un alleato improbabile in Thia e intraprende un viaggio pericoloso alla ricerca del nemico supremo.",
-        "poster": "https://image.tmdb.org/t/p/w342/zn14Felr0VlFg6A86IUx4PDt2E7.jpg",
-        "runtime": 107,
-        "title": "Predator: Badlands",
-        "tmdb_id": 1242898,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 4072,
-        "year": 2025
       }
     ],
     "movie:299536": [
@@ -2520,7 +2518,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18560,
+        "vote_count": 18562,
         "year": 2018
       },
       {
@@ -2536,7 +2534,7 @@
         "tmdb_id": 284054,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 24522,
+        "vote_count": 24524,
         "year": 2018
       },
       {
@@ -2569,7 +2567,7 @@
         "tmdb_id": 284053,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 23045,
+        "vote_count": 23048,
         "year": 2017
       },
       {
@@ -2585,8 +2583,24 @@
         "tmdb_id": 283995,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 24041,
+        "vote_count": 24044,
         "year": 2017
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
       },
       {
         "genres": [
@@ -2601,7 +2615,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8075,
+        "vote_count": 8092,
         "year": 2026
       },
       {
@@ -2617,24 +2631,8 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40941,
+        "vote_count": 40951,
         "year": 2012
-      },
-      {
-        "genres": [
-          "Azione",
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "Nel futuro, su un pianeta remoto, un giovane Predatore, emarginato dal suo clan, trova un alleato improbabile in Thia e intraprende un viaggio pericoloso alla ricerca del nemico supremo.",
-        "poster": "https://image.tmdb.org/t/p/w342/zn14Felr0VlFg6A86IUx4PDt2E7.jpg",
-        "runtime": 107,
-        "title": "Predator: Badlands",
-        "tmdb_id": 1242898,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 4072,
-        "year": 2025
       }
     ],
     "movie:324857": [
@@ -2652,7 +2650,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9810,
+        "vote_count": 9814,
         "year": 2023
       },
       {
@@ -2668,7 +2666,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33854,
+        "vote_count": 33862,
         "year": 2018
       },
       {
@@ -2684,7 +2682,7 @@
         "tmdb_id": 284054,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 24522,
+        "vote_count": 24524,
         "year": 2018
       },
       {
@@ -2717,7 +2715,7 @@
         "tmdb_id": 284053,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 23045,
+        "vote_count": 23048,
         "year": 2017
       },
       {
@@ -2733,8 +2731,24 @@
         "tmdb_id": 283995,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 24041,
+        "vote_count": 24044,
         "year": 2017
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
       },
       {
         "genres": [
@@ -2750,23 +2764,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1559,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Fantascienza",
-          "Azione",
-          "Avventura"
-        ],
-        "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato",
-        "poster": "https://image.tmdb.org/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-        "runtime": 144,
-        "title": "Spider-Man: Brand New Day",
-        "tmdb_id": 969681,
-        "type": "movie",
-        "vote": 8.4,
-        "vote_count": 8075,
+        "vote_count": 1561,
         "year": 2026
       }
     ],
@@ -2783,7 +2781,7 @@
         "tmdb_id": 637,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 14577,
+        "vote_count": 14578,
         "year": 1997
       },
       {
@@ -2830,7 +2828,7 @@
         "tmdb_id": 77338,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 19290,
+        "vote_count": 19291,
         "year": 2011
       },
       {
@@ -2880,7 +2878,7 @@
         "tmdb_id": 88329,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 3994,
+        "vote_count": 3995,
         "year": 2021
       },
       {
@@ -2962,7 +2960,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18983,
+        "vote_count": 18985,
         "year": 2016
       },
       {
@@ -2980,7 +2978,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24434,
+        "vote_count": 24435,
         "year": 2015
       },
       {
@@ -3013,7 +3011,7 @@
         "tmdb_id": 890,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2250,
+        "vote_count": 2251,
         "year": 1995
       },
       {
@@ -3048,7 +3046,7 @@
         "tmdb_id": 372058,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 13378,
+        "vote_count": 13380,
         "year": 2016
       },
       {
@@ -3097,7 +3095,7 @@
         "tmdb_id": 313369,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 18983,
+        "vote_count": 18985,
         "year": 2016
       },
       {
@@ -3115,7 +3113,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24434,
+        "vote_count": 24435,
         "year": 2015
       },
       {
@@ -3148,7 +3146,7 @@
         "tmdb_id": 890,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2250,
+        "vote_count": 2251,
         "year": 1995
       },
       {
@@ -3200,7 +3198,7 @@
         "tmdb_id": 890,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2250,
+        "vote_count": 2251,
         "year": 1995
       },
       {
@@ -3214,7 +3212,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 6071,
+        "vote_count": 6072,
         "year": 2020
       },
       {
@@ -3228,7 +3226,7 @@
         "tmdb_id": 85552,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 11230,
+        "vote_count": 11231,
         "year": 2019
       },
       {
@@ -3259,7 +3257,7 @@
         "tmdb_id": 84958,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13090,
+        "vote_count": 13093,
         "year": 2021
       },
       {
@@ -3274,7 +3272,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19904,
+        "vote_count": 19905,
         "year": 2017
       },
       {
@@ -3307,7 +3305,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13319,
+        "vote_count": 13324,
         "year": 2023
       },
       {
@@ -3323,7 +3321,7 @@
         "tmdb_id": 16869,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 25523,
+        "vote_count": 25526,
         "year": 2009
       },
       {
@@ -3371,7 +3369,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18891,
+        "vote_count": 18894,
         "year": 2014
       },
       {
@@ -3436,7 +3434,7 @@
         "tmdb_id": 68718,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 29305,
+        "vote_count": 29309,
         "year": 2012
       },
       {
@@ -3451,7 +3449,7 @@
         "tmdb_id": 63247,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 6602,
+        "vote_count": 6604,
         "year": 2016
       },
       {
@@ -3482,7 +3480,7 @@
         "tmdb_id": 281957,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 20168,
+        "vote_count": 20170,
         "year": 2015
       }
     ],
@@ -3501,7 +3499,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19528,
+        "vote_count": 19532,
         "year": 2001
       },
       {
@@ -3518,7 +3516,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1559,
+        "vote_count": 1561,
         "year": 2026
       },
       {
@@ -3536,7 +3534,7 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
+        "vote_count": 4136,
         "year": 2026
       },
       {
@@ -3570,7 +3568,7 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19864,
+        "vote_count": 19866,
         "year": 2001
       },
       {
@@ -3606,7 +3604,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11478,
+        "vote_count": 11479,
         "year": 2023
       },
       {
@@ -3733,7 +3731,7 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
+        "vote_count": 4136,
         "year": 2026
       },
       {
@@ -3751,7 +3749,7 @@
         "tmdb_id": 1084242,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 3851,
+        "vote_count": 3853,
         "year": 2025
       },
       {
@@ -3786,7 +3784,7 @@
         "tmdb_id": 419430,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 19928,
+        "vote_count": 19930,
         "year": 2017
       },
       {
@@ -3801,7 +3799,7 @@
         "tmdb_id": 694,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 19966,
+        "vote_count": 19968,
         "year": 1980
       },
       {
@@ -3816,7 +3814,7 @@
         "tmdb_id": 1339713,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 7250,
+        "vote_count": 7260,
         "year": 2026
       },
       {
@@ -3832,7 +3830,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 27178,
+        "vote_count": 27183,
         "year": 2010
       },
       {
@@ -3848,7 +3846,7 @@
         "tmdb_id": 1083381,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 4476,
+        "vote_count": 4479,
         "year": 2026
       },
       {
@@ -3896,7 +3894,7 @@
         "tmdb_id": 807,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 24612,
+        "vote_count": 24615,
         "year": 1995
       }
     ],
@@ -3913,7 +3911,7 @@
         "tmdb_id": 1438,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2985,
+        "vote_count": 2986,
         "year": 2002
       },
       {
@@ -3928,7 +3926,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19904,
+        "vote_count": 19905,
         "year": 2017
       },
       {
@@ -3945,7 +3943,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8133,
+        "vote_count": 8135,
         "year": 2017
       },
       {
@@ -3976,7 +3974,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 7020,
+        "vote_count": 7021,
         "year": 2010
       },
       {
@@ -3992,7 +3990,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 872,
+        "vote_count": 873,
         "year": 2025
       },
       {
@@ -4031,6 +4029,22 @@
     "movie:603": [
       {
         "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
+      },
+      {
+        "genres": [
           "Fantascienza",
           "Azione",
           "Avventura"
@@ -4042,7 +4056,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8075,
+        "vote_count": 8092,
         "year": 2026
       },
       {
@@ -4075,7 +4089,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18560,
+        "vote_count": 18562,
         "year": 2018
       },
       {
@@ -4091,7 +4105,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33854,
+        "vote_count": 33862,
         "year": 2018
       },
       {
@@ -4107,7 +4121,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40941,
+        "vote_count": 40951,
         "year": 2012
       },
       {
@@ -4123,7 +4137,7 @@
         "tmdb_id": 1242898,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 4072,
+        "vote_count": 4073,
         "year": 2025
       },
       {
@@ -4139,155 +4153,8 @@
         "tmdb_id": 11,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 23478,
+        "vote_count": 23479,
         "year": 1977
-      },
-      {
-        "genres": [
-          "Azione",
-          "Fantascienza"
-        ],
-        "overview": "Peter Parker è il tipico adolescente sfigato, segretamente innamorato fin da bambino della sua vicina di casa Mary Jane, rimasto orfano dei genitori e che vive con gli zii. Durante una gita scolastica a un laboratorio scientifico Peter viene morso da un ragno geneticamente modifi",
-        "poster": "https://image.tmdb.org/t/p/w342/A391726gbRaD1aqjLxkdKjjAtwu.jpg",
-        "runtime": 121,
-        "title": "Spider-Man",
-        "tmdb_id": 557,
-        "type": "movie",
-        "vote": 7.4,
-        "vote_count": 22086,
-        "year": 2002
-      }
-    ],
-    "movie:603692": [
-      {
-        "genres": [
-          "Azione",
-          "Thriller",
-          "Crime"
-        ],
-        "overview": "Da quando ha abbandonato la sua vita di assassino governativo, Robert McCall (Denzel Washington) ha lottato per rimediare alle orribili azioni compiute in passato e trova una strana consolazione nel perseguire la giustizia in favore degli oppressi. Sentendosi inaspettatamente a c",
-        "poster": "https://image.tmdb.org/t/p/w342/yH8UxT5OytOwA3Tu8GENrJI5Uwr.jpg",
-        "runtime": 109,
-        "title": "The Equalizer 3 - Senza tregua",
-        "tmdb_id": 926393,
-        "type": "movie",
-        "vote": 7.3,
-        "vote_count": 4116,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Azione",
-          "Crime",
-          "Thriller"
-        ],
-        "overview": "Nel corso di molte sfide, Dom Toretto e la sua famiglia hanno superato in astuzia, coraggio e abilità tutti i nemici che hanno incontrato sul loro cammino. Ora si trovano di fronte all'avversario più letale che abbiano mai affrontato: una minaccia terribile che emerge dalle ombre",
-        "poster": "https://image.tmdb.org/t/p/w342/hC6mLdlgpFU63FOduX80xaGevGj.jpg",
-        "runtime": 141,
-        "title": "Fast X",
-        "tmdb_id": 385687,
-        "type": "movie",
-        "vote": 6.9,
-        "vote_count": 6716,
-        "year": 2023
-      },
-      {
-        "genres": [
-          "Azione",
-          "Crime",
-          "Dramma",
-          "Thriller"
-        ],
-        "overview": "La polizia di Macao richiama in servizio un agente esperto nel tracciamento, attualmente in pensione, per aiutarli a catturare una pericolosa banda di ladri professionisti.",
-        "poster": "https://image.tmdb.org/t/p/w342/aTq2VZLuQzwfCPiBlWeJG8z6XKD.jpg",
-        "runtime": 142,
-        "title": "The Shadow's Edge - Colpo su colpo",
-        "tmdb_id": 1419406,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 1673,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Azione",
-          "Crime",
-          "Thriller"
-        ],
-        "overview": "La brutale campagna di vendetta di un uomo assume una portata nazionale dopo che si scopre che è un ex agente di una potente organizzazione clandestina nota come \"Apicoltori\".",
-        "poster": "https://image.tmdb.org/t/p/w342/ctJLZO2E4gWkSwXG06y9bE2jfTN.jpg",
-        "runtime": 106,
-        "title": "The Beekeeper",
-        "tmdb_id": 866398,
-        "type": "movie",
-        "vote": 7.3,
-        "vote_count": 4837,
-        "year": 2024
-      },
-      {
-        "genres": [
-          "Crime",
-          "Azione",
-          "Thriller"
-        ],
-        "overview": "Messico, 2016. Due poliziotti incrociano l'obiettivo di un'operazione militare finita male. Si tratta di uno dei killer più pericolosi al mondo al soldo di un cartello criminale.",
-        "poster": "https://image.tmdb.org/t/p/w342/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
-        "runtime": 91,
-        "title": "La captura",
-        "tmdb_id": 1621552,
-        "type": "movie",
-        "vote": 8.7,
-        "vote_count": 1032,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Thriller",
-          "Dramma",
-          "Azione",
-          "Crime"
-        ],
-        "overview": "Dopo il rapimento del figlio, un candidato a sindaco di Los Angeles e la moglie tentano di racimolare il riscatto affrontando scelte che rischiano di distruggere la loro vita.",
-        "poster": "https://image.tmdb.org/t/p/w342/2bSbPh4m29yW4vj3zLWFGou9E9K.jpg",
-        "runtime": 109,
-        "title": "Animals",
-        "tmdb_id": 1236045,
-        "type": "movie",
-        "vote": 6.8,
-        "vote_count": 785,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Azione",
-          "Crime",
-          "Thriller"
-        ],
-        "overview": "Sono passati otto anni da quando Batman è svanito nella notte, trasformandosi in un istante da eroe a fuggitivo. Prendendosi la colpa della morte del procuratore Harvey Dent, il Cavaliere oscuro ha sacrificato tutto per ciò che lui e il Commissario Gordon speravano fosse un bene ",
-        "poster": "https://image.tmdb.org/t/p/w342/p2JzxFRAlbxS4EvWMo4yiYZXu1W.jpg",
-        "runtime": 165,
-        "title": "Il cavaliere oscuro - Il ritorno",
-        "tmdb_id": 49026,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 25628,
-        "year": 2012
-      },
-      {
-        "genres": [
-          "Azione",
-          "Thriller",
-          "Crime"
-        ],
-        "overview": "Il crimine organizzato a Gotham City ha le ore contate. Batman, il tenente Gordon, il nuovo Procuratore Distrettuale e alcuni improbabili epigoni dell'Uomo Pipistrello in imbottiture da hockey hanno dichiarato guerra ai criminali. La loro fortuna e i loro dollari, accumulati in u",
-        "poster": "https://image.tmdb.org/t/p/w342/qIhsgno1mjbzUbs4H6DaRjhskAR.jpg",
-        "runtime": 146,
-        "title": "Il cavaliere oscuro",
-        "tmdb_id": 155,
-        "type": "movie",
-        "vote": 8.5,
-        "vote_count": 37875,
-        "year": 2008
       }
     ],
     "movie:687163": [
@@ -4304,7 +4171,7 @@
         "tmdb_id": 696506,
         "type": "movie",
         "vote": 6.8,
-        "vote_count": 4419,
+        "vote_count": 4421,
         "year": 2025
       },
       {
@@ -4337,7 +4204,7 @@
         "tmdb_id": 284053,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 23045,
+        "vote_count": 23048,
         "year": 2017
       },
       {
@@ -4353,7 +4220,7 @@
         "tmdb_id": 105,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 23104,
+        "vote_count": 23107,
         "year": 1985
       },
       {
@@ -4369,7 +4236,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8075,
+        "vote_count": 8092,
         "year": 2026
       },
       {
@@ -4387,8 +4254,24 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
+        "vote_count": 4136,
         "year": 2026
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
       },
       {
         "genres": [
@@ -4403,23 +4286,7 @@
         "tmdb_id": 83533,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4915,
-        "year": 2025
-      },
-      {
-        "genres": [
-          "Azione",
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "Nel futuro, su un pianeta remoto, un giovane Predatore, emarginato dal suo clan, trova un alleato improbabile in Thia e intraprende un viaggio pericoloso alla ricerca del nemico supremo.",
-        "poster": "https://image.tmdb.org/t/p/w342/zn14Felr0VlFg6A86IUx4PDt2E7.jpg",
-        "runtime": 107,
-        "title": "Predator: Badlands",
-        "tmdb_id": 1242898,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 4072,
+        "vote_count": 4917,
         "year": 2025
       }
     ],
@@ -4437,7 +4304,7 @@
         "tmdb_id": 281957,
         "type": "movie",
         "vote": 7.5,
-        "vote_count": 20168,
+        "vote_count": 20170,
         "year": 2015
       },
       {
@@ -4467,7 +4334,7 @@
         "tmdb_id": 77338,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 19290,
+        "vote_count": 19291,
         "year": 2011
       },
       {
@@ -4499,7 +4366,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 7020,
+        "vote_count": 7021,
         "year": 2010
       },
       {
@@ -4515,7 +4382,7 @@
         "tmdb_id": 11324,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 27178,
+        "vote_count": 27183,
         "year": 2010
       },
       {
@@ -4555,6 +4422,22 @@
     "movie:693134": [
       {
         "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
+      },
+      {
+        "genres": [
           "Fantascienza",
           "Avventura",
           "Fantasy"
@@ -4566,7 +4449,7 @@
         "tmdb_id": 83533,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 4915,
+        "vote_count": 4917,
         "year": 2025
       },
       {
@@ -4582,7 +4465,7 @@
         "tmdb_id": 1242898,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 4072,
+        "vote_count": 4073,
         "year": 2025
       },
       {
@@ -4598,7 +4481,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8075,
+        "vote_count": 8092,
         "year": 2026
       },
       {
@@ -4614,7 +4497,7 @@
         "tmdb_id": 687163,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 9593,
+        "vote_count": 9604,
         "year": 2026
       },
       {
@@ -4630,7 +4513,7 @@
         "tmdb_id": 823464,
         "type": "movie",
         "vote": 7.0,
-        "vote_count": 5080,
+        "vote_count": 5081,
         "year": 2024
       },
       {
@@ -4664,23 +4547,6 @@
         "vote": 7.0,
         "vote_count": 4673,
         "year": 2024
-      },
-      {
-        "genres": [
-          "Famiglia",
-          "Animazione",
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "L'epica avventura segue il viaggio di un robot - l'unità ROZZUM 7134, abbreviato Roz - che dopo un naufragio si ritrova su un'isola disabitata dove dovrà imparare ad adattarsi all’ostile ambiente circostante, costruendo gradualmente relazioni con gli altri animali dell’isola e ad",
-        "poster": "https://image.tmdb.org/t/p/w342/rTLuc7yMbrkl1V9uocfoRcjJqdm.jpg",
-        "runtime": 102,
-        "title": "Il robot selvaggio",
-        "tmdb_id": 1184918,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 7035,
-        "year": 2024
       }
     ],
     "movie:694": [
@@ -4712,7 +4578,7 @@
         "tmdb_id": 1339713,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 7250,
+        "vote_count": 7260,
         "year": 2026
       },
       {
@@ -4772,7 +4638,7 @@
         "tmdb_id": 507089,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 5362,
+        "vote_count": 5363,
         "year": 2023
       },
       {
@@ -4788,7 +4654,7 @@
         "tmdb_id": 419430,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 19928,
+        "vote_count": 19930,
         "year": 2017
       },
       {
@@ -4820,7 +4686,7 @@
         "tmdb_id": 37165,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 21574,
+        "vote_count": 21577,
         "year": 1998
       },
       {
@@ -4836,7 +4702,7 @@
         "tmdb_id": 98,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 22214,
+        "vote_count": 22215,
         "year": 2000
       },
       {
@@ -4852,7 +4718,7 @@
         "tmdb_id": 890,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2250,
+        "vote_count": 2251,
         "year": 1995
       },
       {
@@ -4898,7 +4764,7 @@
         "tmdb_id": 637,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 14577,
+        "vote_count": 14578,
         "year": 1997
       },
       {
@@ -4913,7 +4779,7 @@
         "tmdb_id": 597,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 28397,
+        "vote_count": 28400,
         "year": 1997
       },
       {
@@ -4928,7 +4794,7 @@
         "tmdb_id": 550,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 33756,
+        "vote_count": 33760,
         "year": 1999
       }
     ],
@@ -4993,7 +4859,7 @@
         "tmdb_id": 37165,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 21574,
+        "vote_count": 21577,
         "year": 1998
       },
       {
@@ -5009,7 +4875,7 @@
         "tmdb_id": 106646,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 27317,
+        "vote_count": 27319,
         "year": 2013
       },
       {
@@ -5042,7 +4908,7 @@
         "tmdb_id": 88329,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 3994,
+        "vote_count": 3995,
         "year": 2021
       },
       {
@@ -5076,7 +4942,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1559,
+        "vote_count": 1561,
         "year": 2026
       },
       {
@@ -5094,7 +4960,7 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
+        "vote_count": 4136,
         "year": 2026
       },
       {
@@ -5111,7 +4977,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2376,
+        "vote_count": 2377,
         "year": 2026
       },
       {
@@ -5127,7 +4993,7 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11863,
+        "vote_count": 11865,
         "year": 2004
       },
       {
@@ -5144,7 +5010,7 @@
         "tmdb_id": 129,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 19528,
+        "vote_count": 19532,
         "year": 2001
       },
       {
@@ -5162,7 +5028,7 @@
         "tmdb_id": 502356,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 11478,
+        "vote_count": 11479,
         "year": 2023
       },
       {
@@ -5198,11 +5064,27 @@
         "tmdb_id": 808,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 19864,
+        "vote_count": 19866,
         "year": 2001
       }
     ],
     "movie:83533": [
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
+      },
       {
         "genres": [
           "Azione",
@@ -5216,7 +5098,7 @@
         "tmdb_id": 1242898,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 4072,
+        "vote_count": 4073,
         "year": 2025
       },
       {
@@ -5233,7 +5115,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1559,
+        "vote_count": 1561,
         "year": 2026
       },
       {
@@ -5249,7 +5131,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8075,
+        "vote_count": 8092,
         "year": 2026
       },
       {
@@ -5264,7 +5146,7 @@
         "tmdb_id": 693134,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 9603,
+        "vote_count": 9610,
         "year": 2024
       },
       {
@@ -5280,7 +5162,7 @@
         "tmdb_id": 687163,
         "type": "movie",
         "vote": 8.6,
-        "vote_count": 9593,
+        "vote_count": 9604,
         "year": 2026
       },
       {
@@ -5296,7 +5178,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 6529,
+        "vote_count": 6548,
         "year": 2026
       },
       {
@@ -5314,23 +5196,7 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Fantasy",
-          "Avventura"
-        ],
-        "overview": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo",
-        "poster": "https://image.tmdb.org/t/p/w342/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
-        "runtime": 0,
-        "title": "Wildwood - I segreti del bosco proibito",
-        "tmdb_id": 791523,
-        "type": "movie",
-        "vote": 8.3,
-        "vote_count": 511,
+        "vote_count": 4136,
         "year": 2026
       }
     ],
@@ -5350,7 +5216,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24434,
+        "vote_count": 24435,
         "year": 2015
       },
       {
@@ -5366,7 +5232,7 @@
         "tmdb_id": 890,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2250,
+        "vote_count": 2251,
         "year": 1995
       },
       {
@@ -5399,7 +5265,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 21101,
+        "vote_count": 21103,
         "year": 1995
       },
       {
@@ -5501,7 +5367,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18891,
+        "vote_count": 18894,
         "year": 2014
       },
       {
@@ -5549,7 +5415,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4604,
+        "vote_count": 4605,
         "year": 2023
       },
       {
@@ -5613,7 +5479,7 @@
         "tmdb_id": 872585,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 13319,
+        "vote_count": 13324,
         "year": 2023
       },
       {
@@ -5629,7 +5495,7 @@
         "tmdb_id": 466420,
         "type": "movie",
         "vote": 7.4,
-        "vote_count": 4604,
+        "vote_count": 4605,
         "year": 2023
       },
       {
@@ -5662,7 +5528,7 @@
         "tmdb_id": 205596,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 18891,
+        "vote_count": 18894,
         "year": 2014
       },
       {
@@ -5711,7 +5577,7 @@
         "tmdb_id": 1010581,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 4267,
+        "vote_count": 4266,
         "year": 2023
       },
       {
@@ -5739,6 +5605,22 @@
           "Fantascienza",
           "Avventura"
         ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
         "overview": "Nel futuro, su un pianeta remoto, un giovane Predatore, emarginato dal suo clan, trova un alleato improbabile in Thia e intraprende un viaggio pericoloso alla ricerca del nemico supremo.",
         "poster": "https://image.tmdb.org/t/p/w342/zn14Felr0VlFg6A86IUx4PDt2E7.jpg",
         "runtime": 107,
@@ -5746,7 +5628,7 @@
         "tmdb_id": 1242898,
         "type": "movie",
         "vote": 7.8,
-        "vote_count": 4072,
+        "vote_count": 4073,
         "year": 2025
       },
       {
@@ -5778,7 +5660,7 @@
         "tmdb_id": 667538,
         "type": "movie",
         "vote": 7.1,
-        "vote_count": 5594,
+        "vote_count": 5595,
         "year": 2023
       },
       {
@@ -5795,7 +5677,7 @@
         "tmdb_id": 569094,
         "type": "movie",
         "vote": 8.3,
-        "vote_count": 9810,
+        "vote_count": 9814,
         "year": 2023
       },
       {
@@ -5811,7 +5693,7 @@
         "tmdb_id": 447365,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 9397,
+        "vote_count": 9400,
         "year": 2023
       },
       {
@@ -5826,7 +5708,7 @@
         "tmdb_id": 695721,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 4122,
+        "vote_count": 4127,
         "year": 2023
       },
       {
@@ -5842,23 +5724,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8075,
-        "year": 2026
-      },
-      {
-        "genres": [
-          "Horror",
-          "Mistero",
-          "Fantascienza"
-        ],
-        "overview": "Se non fai attenzione e superi la barriera della realtà, entrerai nelle backrooms. Se finisci lì dentro, resta vigile, perché i passi che echeggiano in quelle stanze potrebbero non essere solo i tuoi…",
-        "poster": "https://image.tmdb.org/t/p/w342/MIINS3Q31PEYGM7d3mwJE5mV4L.jpg",
-        "runtime": 127,
-        "title": "Backrooms",
-        "tmdb_id": 1083381,
-        "type": "movie",
-        "vote": 7.0,
-        "vote_count": 4476,
+        "vote_count": 8092,
         "year": 2026
       }
     ],
@@ -5876,7 +5742,7 @@
         "tmdb_id": 1010581,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 4267,
+        "vote_count": 4266,
         "year": 2023
       },
       {
@@ -5891,7 +5757,7 @@
         "tmdb_id": 1275779,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4361,
+        "vote_count": 4364,
         "year": 2026
       },
       {
@@ -5907,7 +5773,7 @@
         "tmdb_id": 792307,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 6103,
+        "vote_count": 6106,
         "year": 2023
       },
       {
@@ -5956,7 +5822,7 @@
         "tmdb_id": 70160,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 24439,
+        "vote_count": 24443,
         "year": 2012
       },
       {
@@ -5973,42 +5839,8 @@
         "tmdb_id": 198663,
         "type": "movie",
         "vote": 7.2,
-        "vote_count": 18840,
+        "vote_count": 18842,
         "year": 2014
-      },
-      {
-        "genres": [
-          "Fantascienza",
-          "Avventura",
-          "Fantasy"
-        ],
-        "overview": "In seguito alla devastante guerra contro la RDA e alla perdita del loro figlio maggiore, Jake Sully e Neytiri affrontano una nuova minaccia su Pandora: il Popolo della Cenere, una tribù Na'vi violenta e assetata di potere guidata dagli spietati Varang. La famiglia di Jake deve lo",
-        "poster": "https://image.tmdb.org/t/p/w342/kvivMhuEuzXuaj0UMjAAmrXVvWn.jpg",
-        "runtime": 197,
-        "title": "Avatar: Fuoco e cenere",
-        "tmdb_id": 83533,
-        "type": "movie",
-        "vote": 7.6,
-        "vote_count": 4915,
-        "year": 2025
-      }
-    ],
-    "movie:969681": [
-      {
-        "genres": [
-          "Azione",
-          "Fantascienza",
-          "Avventura"
-        ],
-        "overview": "Nel futuro, su un pianeta remoto, un giovane Predatore, emarginato dal suo clan, trova un alleato improbabile in Thia e intraprende un viaggio pericoloso alla ricerca del nemico supremo.",
-        "poster": "https://image.tmdb.org/t/p/w342/zn14Felr0VlFg6A86IUx4PDt2E7.jpg",
-        "runtime": 107,
-        "title": "Predator: Badlands",
-        "tmdb_id": 1242898,
-        "type": "movie",
-        "vote": 7.8,
-        "vote_count": 4072,
-        "year": 2025
       },
       {
         "genres": [
@@ -6023,7 +5855,41 @@
         "tmdb_id": 986056,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 4644,
+        "vote_count": 4648,
+        "year": 2025
+      }
+    ],
+    "movie:969681": [
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Nel futuro, su un pianeta remoto, un giovane Predatore, emarginato dal suo clan, trova un alleato improbabile in Thia e intraprende un viaggio pericoloso alla ricerca del nemico supremo.",
+        "poster": "https://image.tmdb.org/t/p/w342/zn14Felr0VlFg6A86IUx4PDt2E7.jpg",
+        "runtime": 107,
+        "title": "Predator: Badlands",
+        "tmdb_id": 1242898,
+        "type": "movie",
+        "vote": 7.8,
+        "vote_count": 4073,
         "year": 2025
       },
       {
@@ -6039,7 +5905,7 @@
         "tmdb_id": 617126,
         "type": "movie",
         "vote": 6.9,
-        "vote_count": 4479,
+        "vote_count": 4483,
         "year": 2025
       },
       {
@@ -6055,7 +5921,7 @@
         "tmdb_id": 1061474,
         "type": "movie",
         "vote": 7.3,
-        "vote_count": 6001,
+        "vote_count": 6002,
         "year": 2025
       },
       {
@@ -6072,7 +5938,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18560,
+        "vote_count": 18562,
         "year": 2018
       },
       {
@@ -6088,7 +5954,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33854,
+        "vote_count": 33862,
         "year": 2018
       },
       {
@@ -6104,7 +5970,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40941,
+        "vote_count": 40951,
         "year": 2012
       },
       {
@@ -6120,7 +5986,7 @@
         "tmdb_id": 11,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 23478,
+        "vote_count": 23479,
         "year": 1977
       }
     ],
@@ -6138,8 +6004,24 @@
         "tmdb_id": 120,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 29309,
+        "vote_count": 29314,
         "year": 2001
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+        "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+        "runtime": 126,
+        "title": "Thunderbolts*",
+        "tmdb_id": 986056,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 4648,
+        "year": 2025
       },
       {
         "genres": [
@@ -6155,7 +6037,7 @@
         "tmdb_id": 980431,
         "type": "movie",
         "vote": 8.9,
-        "vote_count": 1559,
+        "vote_count": 1561,
         "year": 2026
       },
       {
@@ -6171,7 +6053,7 @@
         "tmdb_id": 969681,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 8075,
+        "vote_count": 8092,
         "year": 2026
       },
       {
@@ -6188,7 +6070,7 @@
         "tmdb_id": 324857,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 18560,
+        "vote_count": 18562,
         "year": 2018
       },
       {
@@ -6204,7 +6086,7 @@
         "tmdb_id": 299536,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 33854,
+        "vote_count": 33862,
         "year": 2018
       },
       {
@@ -6220,7 +6102,7 @@
         "tmdb_id": 24428,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 40941,
+        "vote_count": 40951,
         "year": 2012
       },
       {
@@ -6236,25 +6118,8 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 6529,
+        "vote_count": 6548,
         "year": 2026
-      },
-      {
-        "genres": [
-          "Animazione",
-          "Azione",
-          "Fantasy",
-          "Dramma"
-        ],
-        "overview": "Tanjiro Kamado è un ragazzo unitosi a un’organizzazione dedita alla caccia dei demoni chiamata Squadra dei cacciatori di demoni dopo che la sorella minore Nezuko è diventata una di questi mostri. Acquisendo sempre più forza e approfondendo i legami di amicizia con i suoi compagni",
-        "poster": "https://image.tmdb.org/t/p/w342/bq88RHSdnT2rpt4ki9CJUxHz2gH.jpg",
-        "runtime": 0,
-        "title": "Demon Slayer: Il Castello dell'Infinito - Parte 1",
-        "tmdb_id": 1311031,
-        "type": "movie",
-        "vote": 8.8,
-        "vote_count": 2463,
-        "year": 2025
       }
     ],
     "movie:980431": [
@@ -6289,7 +6154,7 @@
         "tmdb_id": 1368337,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 6529,
+        "vote_count": 6548,
         "year": 2026
       },
       {
@@ -6307,7 +6172,7 @@
         "tmdb_id": 1226863,
         "type": "movie",
         "vote": 8.1,
-        "vote_count": 4132,
+        "vote_count": 4136,
         "year": 2026
       },
       {
@@ -6374,7 +6239,7 @@
         "tmdb_id": 1007757,
         "type": "movie",
         "vote": 8.8,
-        "vote_count": 2376,
+        "vote_count": 2377,
         "year": 2026
       },
       {
@@ -6390,8 +6255,139 @@
         "tmdb_id": 4935,
         "type": "movie",
         "vote": 8.4,
-        "vote_count": 11863,
+        "vote_count": 11865,
         "year": 2004
+      }
+    ],
+    "movie:986056": [
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Nel futuro, su un pianeta remoto, un giovane Predatore, emarginato dal suo clan, trova un alleato improbabile in Thia e intraprende un viaggio pericoloso alla ricerca del nemico supremo.",
+        "poster": "https://image.tmdb.org/t/p/w342/zn14Felr0VlFg6A86IUx4PDt2E7.jpg",
+        "runtime": 107,
+        "title": "Predator: Badlands",
+        "tmdb_id": 1242898,
+        "type": "movie",
+        "vote": 7.8,
+        "vote_count": 4073,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Fantascienza",
+          "Azione",
+          "Avventura"
+        ],
+        "overview": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato",
+        "poster": "https://image.tmdb.org/t/p/w342/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
+        "runtime": 144,
+        "title": "Spider-Man: Brand New Day",
+        "tmdb_id": 969681,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 8092,
+        "year": 2026
+      },
+      {
+        "genres": [
+          "Fantascienza",
+          "Avventura",
+          "Azione"
+        ],
+        "overview": "Sullo sfondo di un vivace mondo retro-futuristico ispirato agli anni ’60, ecco la Prima Famiglia Marvel composta da Reed Richards/Mister Fantastic, Sue Storm/Donna Invisibile, Johnny Storm/Torcia Umana e Ben Grimm/la Cosa alle prese con la sfida più difficile mai affrontata. Cost",
+        "poster": "https://image.tmdb.org/t/p/w342/lnatQ2ZgpTJet7jqjGPRo2h9Xuw.jpg",
+        "runtime": 130,
+        "title": "I Fantastici 4 - Gli inizi",
+        "tmdb_id": 617126,
+        "type": "movie",
+        "vote": 6.9,
+        "vote_count": 4483,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Fantascienza",
+          "Avventura",
+          "Azione"
+        ],
+        "overview": "Rivelatosi già tre anni prima a un mondo abitato da metaumani, Superman è intervenuto in un conflitto armato tra due nazioni, per fermare un massacro. Questo ha dato vita a un incidente geopolitico complesso: la nazione da lui ostacolata è storicamente alleata degli Stati Uniti, ",
+        "poster": "https://image.tmdb.org/t/p/w342/dsLFm6NtJJ8E2m9HAGXcxzHOmGg.jpg",
+        "runtime": 129,
+        "title": "Superman",
+        "tmdb_id": 1061474,
+        "type": "movie",
+        "vote": 7.3,
+        "vote_count": 6002,
+        "year": 2025
+      },
+      {
+        "genres": [
+          "Azione",
+          "Avventura",
+          "Fantascienza"
+        ],
+        "overview": "L'epica battaglia continua! Una nuovissima avventura che vedrà l'onnipotente Kong e il temibile Godzilla combattere fianco a fianco contro una colossale minaccia sconosciuta che si cela nel nostro mondo, mettendo a dura prova la loro stessa esistenza... e la nostra. \"Godzilla e K",
+        "poster": "https://image.tmdb.org/t/p/w342/bliMVin0cfdWAwOME4G1Se4b7hq.jpg",
+        "runtime": 115,
+        "title": "Godzilla e Kong - Il nuovo impero",
+        "tmdb_id": 823464,
+        "type": "movie",
+        "vote": 7.0,
+        "vote_count": 5081,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Azione",
+          "Fantascienza",
+          "Avventura"
+        ],
+        "overview": "Mentre il mondo va in rovina, la giovane Furiosa viene strappata dal Luogo Verde delle Molte Madri, e cade nelle mani di una grande Orda di Motociclisti guidata dal Signore della Guerra Dementus. Attraversando le Terre Desolate, si imbattono nella Cittadella presieduta da Immorta",
+        "poster": "https://image.tmdb.org/t/p/w342/fMG7ALVMYT8mVY9zQyVPIFCzQnN.jpg",
+        "runtime": 148,
+        "title": "Furiosa: A Mad Max Saga",
+        "tmdb_id": 786892,
+        "type": "movie",
+        "vote": 7.4,
+        "vote_count": 5554,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Fantascienza",
+          "Avventura",
+          "Azione"
+        ],
+        "overview": "Molti anni dopo il regno di Cesare, una giovane scimmia intraprende un viaggio che la porterà a mettere in discussione tutto ciò che le è stato insegnato sul passato e a prendere decisioni che definiranno il futuro delle scimmie e degli umani.",
+        "poster": "https://image.tmdb.org/t/p/w342/ppoEYACfhUkBQ2CQdZsAwz9PU1x.jpg",
+        "runtime": 145,
+        "title": "Il regno del pianeta delle scimmie",
+        "tmdb_id": 653346,
+        "type": "movie",
+        "vote": 7.0,
+        "vote_count": 4673,
+        "year": 2024
+      },
+      {
+        "genres": [
+          "Animazione",
+          "Azione",
+          "Avventura",
+          "Fantascienza"
+        ],
+        "overview": "Miles Morales è un ragazzo afro-ispanico di New York che è appena entrato in una scuola relativamente esclusiva, dove però si sente fuori luogo. Qui infatti non conosce nessuno e suo padre, un poliziotto che detesta Spider-Man, non lo aiuta mettendolo in imbarazzo. Miles si rifug",
+        "poster": "https://image.tmdb.org/t/p/w342/ps86PNqw9qCEA9eJD53t6RuiCkW.jpg",
+        "runtime": 117,
+        "title": "Spider-Man: Un nuovo universo",
+        "tmdb_id": 324857,
+        "type": "movie",
+        "vote": 8.4,
+        "vote_count": 18562,
+        "year": 2018
       }
     ],
     "tv:114410": [
@@ -6442,7 +6438,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6450,
+        "vote_count": 6452,
         "year": 2021
       },
       {
@@ -6614,7 +6610,7 @@
         "tmdb_id": 37854,
         "type": "tv",
         "vote": 8.8,
-        "vote_count": 5713,
+        "vote_count": 5714,
         "year": 1999
       },
       {
@@ -6649,7 +6645,7 @@
         "tmdb_id": 240411,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 1022,
+        "vote_count": 1023,
         "year": 2024
       },
       {
@@ -6771,7 +6767,7 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8926,
+        "vote_count": 8927,
         "year": 2005
       },
       {
@@ -6804,7 +6800,7 @@
         "tmdb_id": 890,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2250,
+        "vote_count": 2251,
         "year": 1995
       }
     ],
@@ -6852,7 +6848,7 @@
         "tmdb_id": 4607,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 5600,
+        "vote_count": 5601,
         "year": 2004
       },
       {
@@ -6900,7 +6896,7 @@
         "tmdb_id": 1622,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 8926,
+        "vote_count": 8927,
         "year": 2005
       },
       {
@@ -6914,7 +6910,7 @@
         "tmdb_id": 1416,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 11191,
+        "vote_count": 11192,
         "year": 2005
       },
       {
@@ -6930,7 +6926,7 @@
         "tmdb_id": 272,
         "type": "movie",
         "vote": 7.7,
-        "vote_count": 23840,
+        "vote_count": 23842,
         "year": 2005
       }
     ],
@@ -7001,7 +6997,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11734,
+        "vote_count": 11735,
         "year": 2013
       },
       {
@@ -7086,7 +7082,7 @@
         "tmdb_id": 680,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31738,
+        "vote_count": 31742,
         "year": 1994
       },
       {
@@ -7102,7 +7098,7 @@
         "tmdb_id": 13,
         "type": "movie",
         "vote": 8.5,
-        "vote_count": 31307,
+        "vote_count": 31311,
         "year": 1994
       },
       {
@@ -7119,7 +7115,7 @@
         "tmdb_id": 862,
         "type": "movie",
         "vote": 8.0,
-        "vote_count": 21101,
+        "vote_count": 21103,
         "year": 1995
       },
       {
@@ -7222,7 +7218,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8133,
+        "vote_count": 8135,
         "year": 2017
       },
       {
@@ -7238,7 +7234,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 872,
+        "vote_count": 873,
         "year": 2025
       },
       {
@@ -7254,7 +7250,7 @@
         "tmdb_id": 5920,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 5145,
+        "vote_count": 5149,
         "year": 2008
       },
       {
@@ -7286,7 +7282,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4245,
+        "vote_count": 4246,
         "year": 2018
       },
       {
@@ -7489,7 +7485,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 872,
+        "vote_count": 873,
         "year": 2025
       },
       {
@@ -7504,7 +7500,7 @@
         "tmdb_id": 249042,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 1971,
+        "vote_count": 1972,
         "year": 2025
       },
       {
@@ -7569,7 +7565,7 @@
         "tmdb_id": 226637,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 752,
+        "vote_count": 753,
         "year": 2024
       },
       {
@@ -7600,7 +7596,7 @@
         "tmdb_id": 194764,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 1661,
+        "vote_count": 1663,
         "year": 2024
       }
     ],
@@ -7618,7 +7614,7 @@
         "tmdb_id": 226637,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 752,
+        "vote_count": 753,
         "year": 2024
       },
       {
@@ -7651,7 +7647,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8133,
+        "vote_count": 8135,
         "year": 2017
       },
       {
@@ -7667,7 +7663,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 7020,
+        "vote_count": 7021,
         "year": 2010
       },
       {
@@ -7699,7 +7695,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4245,
+        "vote_count": 4246,
         "year": 2018
       },
       {
@@ -7749,7 +7745,7 @@
         "tmdb_id": 88329,
         "type": "tv",
         "vote": 7.8,
-        "vote_count": 3994,
+        "vote_count": 3995,
         "year": 2021
       },
       {
@@ -7798,7 +7794,7 @@
         "tmdb_id": 224372,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 1389,
+        "vote_count": 1391,
         "year": 2026
       },
       {
@@ -8121,7 +8117,7 @@
         "tmdb_id": 1402,
         "type": "tv",
         "vote": 8.1,
-        "vote_count": 18514,
+        "vote_count": 18517,
         "year": 2010
       },
       {
@@ -8137,7 +8133,7 @@
         "tmdb_id": 890,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 2250,
+        "vote_count": 2251,
         "year": 1995
       }
     ],
@@ -8277,7 +8273,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11734,
+        "vote_count": 11735,
         "year": 2013
       }
     ],
@@ -8367,7 +8363,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11734,
+        "vote_count": 11735,
         "year": 2013
       },
       {
@@ -8402,7 +8398,7 @@
         "tmdb_id": 1084242,
         "type": "movie",
         "vote": 7.6,
-        "vote_count": 3851,
+        "vote_count": 3853,
         "year": 2025
       },
       {
@@ -8507,7 +8503,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11734,
+        "vote_count": 11735,
         "year": 2013
       },
       {
@@ -8630,7 +8626,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11734,
+        "vote_count": 11735,
         "year": 2013
       },
       {
@@ -8664,7 +8660,7 @@
         "tmdb_id": 240411,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 1022,
+        "vote_count": 1023,
         "year": 2024
       },
       {
@@ -8719,7 +8715,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24434,
+        "vote_count": 24435,
         "year": 2015
       },
       {
@@ -8893,7 +8889,7 @@
         "tmdb_id": 60625,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 11734,
+        "vote_count": 11735,
         "year": 2013
       },
       {
@@ -8945,7 +8941,7 @@
         "tmdb_id": 240411,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 1022,
+        "vote_count": 1023,
         "year": 2024
       },
       {
@@ -9030,7 +9026,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4245,
+        "vote_count": 4246,
         "year": 2018
       },
       {
@@ -9078,7 +9074,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 7020,
+        "vote_count": 7021,
         "year": 2010
       },
       {
@@ -9094,7 +9090,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 872,
+        "vote_count": 873,
         "year": 2025
       },
       {
@@ -9128,7 +9124,7 @@
         "tmdb_id": 8587,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 20658,
+        "vote_count": 20660,
         "year": 1994
       },
       {
@@ -9162,7 +9158,7 @@
         "tmdb_id": 150540,
         "type": "movie",
         "vote": 7.9,
-        "vote_count": 24434,
+        "vote_count": 24435,
         "year": 2015
       },
       {
@@ -9228,7 +9224,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19904,
+        "vote_count": 19905,
         "year": 2017
       },
       {
@@ -9245,7 +9241,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8133,
+        "vote_count": 8135,
         "year": 2017
       }
     ],
@@ -9264,7 +9260,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8133,
+        "vote_count": 8135,
         "year": 2017
       },
       {
@@ -9296,7 +9292,7 @@
         "tmdb_id": 78191,
         "type": "tv",
         "vote": 8.0,
-        "vote_count": 4245,
+        "vote_count": 4246,
         "year": 2018
       },
       {
@@ -9343,7 +9339,7 @@
         "tmdb_id": 19885,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 7020,
+        "vote_count": 7021,
         "year": 2010
       },
       {
@@ -9374,7 +9370,7 @@
         "tmdb_id": 259909,
         "type": "tv",
         "vote": 8.6,
-        "vote_count": 872,
+        "vote_count": 873,
         "year": 2025
       }
     ],
@@ -9408,7 +9404,7 @@
         "tmdb_id": 76479,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 13863,
+        "vote_count": 13865,
         "year": 2019
       },
       {
@@ -9424,7 +9420,7 @@
         "tmdb_id": 75006,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 10280,
+        "vote_count": 10281,
         "year": 2019
       },
       {
@@ -9720,7 +9716,7 @@
         "tmdb_id": 124364,
         "type": "tv",
         "vote": 8.5,
-        "vote_count": 4600,
+        "vote_count": 4604,
         "year": 2022
       },
       {
@@ -9753,7 +9749,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8133,
+        "vote_count": 8135,
         "year": 2017
       },
       {
@@ -9785,7 +9781,7 @@
         "tmdb_id": 87739,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 6071,
+        "vote_count": 6072,
         "year": 2020
       },
       {
@@ -9833,7 +9829,7 @@
         "tmdb_id": 84958,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13090,
+        "vote_count": 13093,
         "year": 2021
       },
       {
@@ -9848,7 +9844,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19904,
+        "vote_count": 19905,
         "year": 2017
       },
       {
@@ -9880,7 +9876,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8133,
+        "vote_count": 8135,
         "year": 2017
       },
       {
@@ -9927,7 +9923,7 @@
         "tmdb_id": 85552,
         "type": "tv",
         "vote": 8.3,
-        "vote_count": 11230,
+        "vote_count": 11231,
         "year": 2019
       },
       {
@@ -9958,7 +9954,7 @@
         "tmdb_id": 84958,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13090,
+        "vote_count": 13093,
         "year": 2021
       },
       {
@@ -10018,7 +10014,7 @@
         "tmdb_id": 71446,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 19904,
+        "vote_count": 19905,
         "year": 2017
       }
     ],
@@ -10104,7 +10100,7 @@
         "tmdb_id": 8587,
         "type": "movie",
         "vote": 8.2,
-        "vote_count": 20658,
+        "vote_count": 20660,
         "year": 1994
       },
       {
@@ -10135,7 +10131,7 @@
         "tmdb_id": 84958,
         "type": "tv",
         "vote": 8.2,
-        "vote_count": 13090,
+        "vote_count": 13093,
         "year": 2021
       },
       {
@@ -10152,7 +10148,7 @@
         "tmdb_id": 70523,
         "type": "tv",
         "vote": 8.4,
-        "vote_count": 8133,
+        "vote_count": 8135,
         "year": 2017
       }
     ],
@@ -10220,7 +10216,7 @@
         "tmdb_id": 94605,
         "type": "tv",
         "vote": 8.7,
-        "vote_count": 6450,
+        "vote_count": 6452,
         "year": 2021
       },
       {
@@ -10306,7 +10302,7 @@
           "tmdb_id": 693134,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 9603,
+          "vote_count": 9610,
           "year": 2024
         },
         {
@@ -10322,7 +10318,7 @@
           "tmdb_id": 687163,
           "type": "movie",
           "vote": 8.6,
-          "vote_count": 9593,
+          "vote_count": 9604,
           "year": 2026
         },
         {
@@ -10338,7 +10334,7 @@
           "tmdb_id": 872585,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 13319,
+          "vote_count": 13324,
           "year": 2023
         },
         {
@@ -10355,7 +10351,7 @@
           "tmdb_id": 980431,
           "type": "movie",
           "vote": 8.9,
-          "vote_count": 1559,
+          "vote_count": 1561,
           "year": 2026
         },
         {
@@ -10373,7 +10369,7 @@
           "tmdb_id": 1226863,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 4132,
+          "vote_count": 4136,
           "year": 2026
         },
         {
@@ -10405,7 +10401,7 @@
           "tmdb_id": 969681,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 8075,
+          "vote_count": 8092,
           "year": 2026
         },
         {
@@ -10425,46 +10421,6 @@
         },
         {
           "genres": [
-            "Animazione",
-            "Azione",
-            "Romance",
-            "Fantasy"
-          ],
-          "overview": "In una brutale guerra tra diavoli, cacciatori e nemici segreti, una misteriosa ragazza di nome Reze è entrata nel mondo di Denji, che affronta la sua battaglia più mortale, alimentata dall'amore in un mondo in cui la sopravvivenza non conosce regole.",
-          "poster": "https://image.tmdb.org/t/p/w342/2tWxSWFoMdhUlzE9wVnPHr8rmED.jpg",
-          "runtime": 0,
-          "title": "Chainsaw Man: La storia di Reze",
-          "tmdb_id": 1218925,
-          "type": "movie",
-          "vote": 8.6,
-          "vote_count": 1407,
-          "year": 2025
-        },
-        {
-          "genres": [
-            "Azione",
-            "Thriller",
-            "Crime"
-          ],
-          "overview": "John Wick trova una via per sconfiggere la Gran Tavola. Ma prima di guadagnare la libertà, Wick deve affrontare un nuovo nemico che ha potenti alleanze in tutto il mondo e ha mezzi tali da tramutare vecchi amici in nuovi nemici.",
-          "poster": "https://image.tmdb.org/t/p/w342/uD6w5fB04cgYye6G8qJ7gPtDZFb.jpg",
-          "runtime": 169,
-          "title": "John Wick 4",
-          "tmdb_id": 603692,
-          "type": "movie",
-          "vote": 7.7,
-          "vote_count": 8731,
-          "year": 2023
-        }
-      ],
-      "subtitle": "Scelte basate su valutazioni affidabili, non solo sui trend",
-      "title": "Da vedere questa settimana"
-    },
-    {
-      "id": "hidden",
-      "items": [
-        {
-          "genres": [
             "Dramma",
             "Storia"
           ],
@@ -10480,6 +10436,30 @@
         },
         {
           "genres": [
+            "Animazione",
+            "Azione",
+            "Romance",
+            "Fantasy"
+          ],
+          "overview": "In una brutale guerra tra diavoli, cacciatori e nemici segreti, una misteriosa ragazza di nome Reze è entrata nel mondo di Denji, che affronta la sua battaglia più mortale, alimentata dall'amore in un mondo in cui la sopravvivenza non conosce regole.",
+          "poster": "https://image.tmdb.org/t/p/w342/2tWxSWFoMdhUlzE9wVnPHr8rmED.jpg",
+          "runtime": 0,
+          "title": "Chainsaw Man: La storia di Reze",
+          "tmdb_id": 1218925,
+          "type": "movie",
+          "vote": 8.6,
+          "vote_count": 1407,
+          "year": 2025
+        }
+      ],
+      "subtitle": "Scelte basate su valutazioni affidabili, non solo sui trend",
+      "title": "Da vedere questa settimana"
+    },
+    {
+      "id": "hidden",
+      "items": [
+        {
+          "genres": [
             "Azione",
             "Fantascienza",
             "Avventura"
@@ -10491,7 +10471,7 @@
           "tmdb_id": 1242898,
           "type": "movie",
           "vote": 7.8,
-          "vote_count": 4072,
+          "vote_count": 4073,
           "year": 2025
         },
         {
@@ -10507,7 +10487,7 @@
           "tmdb_id": 950396,
           "type": "movie",
           "vote": 7.7,
-          "vote_count": 4568,
+          "vote_count": 4570,
           "year": 2025
         },
         {
@@ -10523,7 +10503,7 @@
           "tmdb_id": 83533,
           "type": "movie",
           "vote": 7.6,
-          "vote_count": 4915,
+          "vote_count": 4917,
           "year": 2025
         },
         {
@@ -10539,7 +10519,7 @@
           "tmdb_id": 1010581,
           "type": "movie",
           "vote": 7.7,
-          "vote_count": 4267,
+          "vote_count": 4266,
           "year": 2023
         },
         {
@@ -10557,7 +10537,7 @@
           "tmdb_id": 1084242,
           "type": "movie",
           "vote": 7.6,
-          "vote_count": 3851,
+          "vote_count": 3853,
           "year": 2025
         },
         {
@@ -10573,7 +10553,7 @@
           "tmdb_id": 1062722,
           "type": "movie",
           "vote": 7.6,
-          "vote_count": 4268,
+          "vote_count": 4270,
           "year": 2025
         },
         {
@@ -10638,7 +10618,7 @@
           "tmdb_id": 1054867,
           "type": "movie",
           "vote": 7.3,
-          "vote_count": 4810,
+          "vote_count": 4811,
           "year": 2025
         },
         {
@@ -10656,6 +10636,22 @@
           "vote": 8.2,
           "vote_count": 4949,
           "year": 2019
+        },
+        {
+          "genres": [
+            "Azione",
+            "Fantascienza",
+            "Avventura"
+          ],
+          "overview": "Anche quando hanno affrontato i peggiori pericoli dell'universo, gli Avengers sono sempre stati una forza di speranza, dei benefattori che potevano fare questo tutto il giorno. Ma una cosa è certa: i Thunderbolts non sono gli Avengers. Il prossimo film dell'MCU riunisce un team n",
+          "poster": "https://image.tmdb.org/t/p/w342/2q16SeTsXCgigsl8uV85qDN4375.jpg",
+          "runtime": 126,
+          "title": "Thunderbolts*",
+          "tmdb_id": 986056,
+          "type": "movie",
+          "vote": 7.3,
+          "vote_count": 4648,
+          "year": 2025
         }
       ],
       "subtitle": "Film molto apprezzati, meno presenti nelle classifiche",
@@ -10709,7 +10705,7 @@
           "tmdb_id": 19885,
           "type": "tv",
           "vote": 8.5,
-          "vote_count": 7020,
+          "vote_count": 7021,
           "year": 2010
         },
         {
@@ -10741,7 +10737,7 @@
           "tmdb_id": 70523,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 8133,
+          "vote_count": 8135,
           "year": 2017
         },
         {
@@ -10756,7 +10752,7 @@
           "tmdb_id": 71446,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 19904,
+          "vote_count": 19905,
           "year": 2017
         },
         {
@@ -10770,7 +10766,7 @@
           "tmdb_id": 85552,
           "type": "tv",
           "vote": 8.3,
-          "vote_count": 11230,
+          "vote_count": 11231,
           "year": 2019
         },
         {
@@ -10785,7 +10781,7 @@
           "tmdb_id": 84958,
           "type": "tv",
           "vote": 8.2,
-          "vote_count": 13090,
+          "vote_count": 13093,
           "year": 2021
         },
         {
@@ -10815,7 +10811,7 @@
           "tmdb_id": 87739,
           "type": "tv",
           "vote": 8.4,
-          "vote_count": 6071,
+          "vote_count": 6072,
           "year": 2020
         },
         {
@@ -10892,7 +10888,7 @@
           "tmdb_id": 129,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 19528,
+          "vote_count": 19532,
           "year": 2001
         },
         {
@@ -10924,7 +10920,7 @@
           "tmdb_id": 890,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 2250,
+          "vote_count": 2251,
           "year": 1995
         },
         {
@@ -10972,7 +10968,7 @@
           "tmdb_id": 372058,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 13378,
+          "vote_count": 13380,
           "year": 2016
         },
         {
@@ -10988,7 +10984,7 @@
           "tmdb_id": 37854,
           "type": "tv",
           "vote": 8.8,
-          "vote_count": 5713,
+          "vote_count": 5714,
           "year": 1999
         },
         {
@@ -11069,7 +11065,7 @@
           "tmdb_id": 4935,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 11863,
+          "vote_count": 11865,
           "year": 2004
         },
         {
@@ -11085,7 +11081,7 @@
           "tmdb_id": 13916,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 5370,
+          "vote_count": 5371,
           "year": 2006
         }
       ],
@@ -11123,7 +11119,7 @@
           "tmdb_id": 324857,
           "type": "movie",
           "vote": 8.4,
-          "vote_count": 18560,
+          "vote_count": 18562,
           "year": 2018
         },
         {
@@ -11167,7 +11163,7 @@
           "tmdb_id": 429,
           "type": "movie",
           "vote": 8.5,
-          "vote_count": 10341,
+          "vote_count": 10343,
           "year": 1966
         },
         {
@@ -11198,7 +11194,7 @@
           "tmdb_id": 603,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 29705,
+          "vote_count": 29712,
           "year": 1999
         },
         {
@@ -11214,7 +11210,7 @@
           "tmdb_id": 299536,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 33854,
+          "vote_count": 33862,
           "year": 2018
         },
         {
@@ -11228,7 +11224,7 @@
           "tmdb_id": 73,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 13323,
+          "vote_count": 13324,
           "year": 1998
         },
         {
@@ -11243,7 +11239,7 @@
           "tmdb_id": 77338,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 19290,
+          "vote_count": 19291,
           "year": 2011
         },
         {
@@ -11310,7 +11306,7 @@
           "tmdb_id": 8587,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 20658,
+          "vote_count": 20660,
           "year": 1994
         },
         {
@@ -11324,7 +11320,7 @@
           "tmdb_id": 207,
           "type": "movie",
           "vote": 8.3,
-          "vote_count": 13416,
+          "vote_count": 13417,
           "year": 1989
         },
         {
@@ -11340,7 +11336,7 @@
           "tmdb_id": 98,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 22214,
+          "vote_count": 22215,
           "year": 2000
         },
         {
@@ -11356,7 +11352,7 @@
           "tmdb_id": 16869,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 25523,
+          "vote_count": 25526,
           "year": 2009
         },
         {
@@ -11371,7 +11367,7 @@
           "tmdb_id": 68718,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 29305,
+          "vote_count": 29309,
           "year": 2012
         },
         {
@@ -11387,7 +11383,7 @@
           "tmdb_id": 11,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 23478,
+          "vote_count": 23479,
           "year": 1977
         },
         {
@@ -11403,7 +11399,7 @@
           "tmdb_id": 11324,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 27178,
+          "vote_count": 27183,
           "year": 2010
         },
         {
@@ -11418,7 +11414,7 @@
           "tmdb_id": 694,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 19966,
+          "vote_count": 19968,
           "year": 1980
         },
         {
@@ -11433,7 +11429,7 @@
           "tmdb_id": 37165,
           "type": "movie",
           "vote": 8.2,
-          "vote_count": 21574,
+          "vote_count": 21577,
           "year": 1998
         },
         {
@@ -11449,7 +11445,7 @@
           "tmdb_id": 10681,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 21490,
+          "vote_count": 21494,
           "year": 2008
         },
         {
@@ -11465,7 +11461,7 @@
           "tmdb_id": 24428,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 40941,
+          "vote_count": 40951,
           "year": 2012
         }
       ],
@@ -11487,7 +11483,7 @@
           "tmdb_id": 1339713,
           "type": "movie",
           "vote": 8.1,
-          "vote_count": 7250,
+          "vote_count": 7260,
           "year": 2026
         },
         {
@@ -11503,7 +11499,7 @@
           "tmdb_id": 1368337,
           "type": "movie",
           "vote": 8.0,
-          "vote_count": 6529,
+          "vote_count": 6548,
           "year": 2026
         },
         {
@@ -11519,7 +11515,7 @@
           "tmdb_id": 1083381,
           "type": "movie",
           "vote": 7.0,
-          "vote_count": 4476,
+          "vote_count": 4479,
           "year": 2026
         },
         {
@@ -11535,7 +11531,7 @@
           "tmdb_id": 259909,
           "type": "tv",
           "vote": 8.6,
-          "vote_count": 872,
+          "vote_count": 873,
           "year": 2025
         },
         {
